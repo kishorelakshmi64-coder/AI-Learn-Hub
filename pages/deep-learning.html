@@ -1,0 +1,586 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Deep Learning | AI Learn Hub</title>
+<link rel="stylesheet" href="../style.css">
+
+<style>
+.deep-page {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 20px;
+    color: white;
+}
+
+.deep-hero {
+    padding: 40px 25px;
+    border: 1px solid #00f5ff;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #101528, #21143b);
+    text-align: center;
+}
+
+.deep-hero h1 {
+    color: #00f5ff;
+    font-size: 38px;
+}
+
+.deep-page section {
+    margin: 30px 0;
+    padding: 25px;
+    background: #101528;
+    border: 1px solid #26334f;
+    border-radius: 15px;
+}
+
+.deep-page h2 {
+    color: #00f5ff;
+}
+
+.deep-page h3 {
+    color: #a855f7;
+}
+
+.deep-page p,
+.deep-page li {
+    color: #cbd5e1;
+    line-height: 1.9;
+}
+
+.deep-page strong {
+    color: #00f5ff;
+}
+
+.deep-page .example {
+    background: #171f38;
+    border-left: 4px solid #a855f7;
+    padding: 15px;
+    margin: 18px 0;
+    border-radius: 8px;
+}
+
+.deep-page .next-btn {
+    display: inline-block;
+    padding: 13px 22px;
+    background: #00f5ff;
+    color: #050711;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="../index.html">AIHUB.</a>
+    <a href="../index.html">Home</a>
+</nav>
+
+<main class="deep-page">
+
+<div class="deep-hero">
+    <h1>DEEP LEARNING</h1>
+    <p>Understand how computers learn complex patterns using artificial neural networks.</p>
+    <p>Beginner Friendly | Complete Learning Guide</p>
+</div>
+
+<section>
+<h2>1. Introduction to Deep Learning</h2>
+
+<p>
+Deep Learning என்பது Artificial Intelligence உலகில் மிகவும்
+முக்கியமான தொழில்நுட்பமாகும். இது கணினிகள் பெரிய அளவிலான
+தரவுகளிலிருந்து சிக்கலான Patterns-ஐ கற்றுக்கொள்ள உதவுகிறது.
+</p>
+
+<p>
+இன்றைய காலத்தில் Face Recognition, Voice Assistants,
+Language Translation, Image Generation மற்றும் AI Chatbots
+போன்ற பல தொழில்நுட்பங்களில் Deep Learning பயன்படுத்தப்படுகிறது.
+</p>
+
+<div class="example">
+<strong>Simple Example:</strong>
+ஒரு குழந்தைக்கு பல பூனைகளின் படங்களைக் காட்டினால்,
+அது பூனையின் பொதுவான அம்சங்களைப் புரிந்துகொள்ளத் தொடங்கும்.
+அதேபோல் Deep Learning Model பல படங்களிலிருந்து Patterns-ஐ
+கற்றுக்கொண்டு புதிய படத்தில் பூனை இருக்கிறதா என்று கணிக்கிறது.
+</div>
+</section>
+
+<section>
+<h2>2. What is Deep Learning?</h2>
+
+<p>
+Deep Learning என்பது Machine Learning-ன் ஒரு பிரிவு.
+இது Artificial Neural Networks எனப்படும் கணினி மாதிரிகளைப்
+பயன்படுத்தி தரவுகளிலிருந்து கற்றுக்கொள்கிறது.
+</p>
+
+<p>
+இந்த Neural Networks-ல் பல Layers இருக்கும்.
+ஒவ்வொரு Layer-ம் தரவுகளில் உள்ள வெவ்வேறு அம்சங்களைக்
+கற்றுக்கொள்ள உதவும்.
+</p>
+
+<h3>Why is it called Deep Learning?</h3>
+
+<p>
+இங்கு பயன்படுத்தப்படும் Neural Network-ல் ஒன்றுக்கு மேற்பட்ட
+Hidden Layers இருக்கலாம். பல அடுக்குகள் வழியாகத் தரவுகளைச்
+செயலாக்குவதால் இதற்கு Deep Learning என்று பெயர் வந்தது.
+</p>
+
+<div class="example">
+<strong>Example:</strong>
+ஒரு முகத்தின் படத்தை AI பார்க்கும்போது, ஆரம்ப Layers
+எளிய கோடுகள் மற்றும் விளிம்புகளைக் கண்டறியலாம்.
+அடுத்த Layers கண்கள், மூக்கு போன்ற பகுதிகளையும்,
+மேலும் ஆழமான Layers முழு முக அமைப்பையும்
+அடையாளம் காண உதவலாம்.
+</div>
+</section>
+
+<section>
+<h2>3. AI vs Machine Learning vs Deep Learning</h2>
+
+<h3>Artificial Intelligence (AI)</h3>
+<p>
+கணினிகள் சில அறிவுசார் பணிகளைச் செய்ய உதவும்
+பரந்த தொழில்நுட்பத் துறை.
+</p>
+
+<h3>Machine Learning (ML)</h3>
+<p>
+தரவுகளிலிருந்து Patterns கற்றுக்கொண்டு கணிப்புகள்
+அல்லது முடிவுகளை உருவாக்கும் AI பிரிவு.
+</p>
+
+<h3>Deep Learning (DL)</h3>
+<p>
+பல அடுக்குகளைக் கொண்ட Neural Networks மூலம்
+சிக்கலான Patterns-ஐக் கற்றுக்கொள்ளும் Machine Learning பிரிவு.
+</p>
+
+<div class="example">
+<strong>நினைவில் வைத்துக்கொள்:</strong><br>
+AI → பெரிய துறை<br>
+Machine Learning → AI-ன் ஒரு பகுதி<br>
+Deep Learning → Machine Learning-ன் ஒரு பகுதி
+</div>
+</section>
+
+<section>
+<h2>4. Human Brain and Artificial Neural Networks</h2>
+
+<p>
+மனித மூளையில் Neurons எனப்படும் நரம்பு செல்கள் உள்ளன.
+இவை தகவல்களைப் பெற்று மற்ற செல்களுக்கு அனுப்புகின்றன.
+</p>
+
+<p>
+Artificial Neural Network (ANN) என்பது இதிலிருந்து
+உத்வேகம் பெற்ற கணினி மாதிரி. இதில் Artificial Neurons
+எனப்படும் கணித அலகுகள் ஒன்றுடன் ஒன்று இணைக்கப்பட்டிருக்கும்.
+</p>
+
+<p>
+ஆனால் Artificial Neural Network மனித மூளையைப் போலவே
+செயல்படுகிறது என்று நினைக்கக்கூடாது. இது கணிதம் மற்றும்
+கணினி கணக்கீடுகளைப் பயன்படுத்தும் ஒரு மாதிரி.
+</p>
+</section>
+
+<section>
+<h2>5. Neural Network Architecture</h2>
+
+<p>
+ஒரு அடிப்படை Neural Network பொதுவாக மூன்று முக்கிய
+வகையான Layers-ஐக் கொண்டிருக்கும்.
+</p>
+
+<h3>1. Input Layer</h3>
+<p>
+வெளியிலிருந்து வரும் Data-வைப் பெறும் முதல் Layer.
+உதாரணமாக ஒரு படத்தின் Pixel Values இங்கு Input ஆகலாம்.
+</p>
+
+<h3>2. Hidden Layers</h3>
+<p>
+Input Data-வைச் செயலாக்கி அதில் உள்ள Patterns-ஐக்
+கற்றுக்கொள்ள உதவும் நடு Layers.
+பல Hidden Layers இருப்பது Deep Neural Network-ன்
+முக்கிய அம்சமாகும்.
+</p>
+
+<h3>3. Output Layer</h3>
+<p>
+Model உருவாக்கும் இறுதி Prediction அல்லது Result-ஐ
+வழங்கும் Layer.
+</p>
+
+<div class="example">
+<strong>Example – Cat or Dog Classification:</strong>
+<br>Input Layer: ஒரு படத்தைப் பெறுகிறது.
+<br>Hidden Layers: படத்தின் அம்சங்களைக் கற்றுக்கொள்கின்றன.
+<br>Output Layer: Cat அல்லது Dog என்று கணிக்கிறது.
+</div>
+</section>
+
+<section>
+<h2>6. Neurons, Weights and Biases</h2>
+
+<h3>Neuron</h3>
+<p>
+Neural Network-ல் கணக்கீடுகளைச் செய்யும் அடிப்படை அலகு.
+இது Inputs-ஐப் பெற்று ஒரு Output-ஐ உருவாக்குகிறது.
+</p>
+
+<h3>Weights</h3>
+<p>
+ஒவ்வொரு Input-க்கும் எவ்வளவு முக்கியத்துவம் கொடுக்க வேண்டும்
+என்பதைத் தீர்மானிக்கும் கற்றுக்கொள்ளக்கூடிய மதிப்புகள்.
+</p>
+
+<h3>Bias</h3>
+<p>
+Neuron கணக்கீட்டில் சேர்க்கப்படும் கூடுதல் கற்றுக்கொள்ளக்கூடிய
+மதிப்பு. இது Model சிறப்பாகப் பொருந்த உதவுகிறது.
+</p>
+
+<div class="example">
+<strong>எளிய புரிதல்:</strong>
+ஒரு மாணவரின் தேர்வு முடிவைக் கணிக்கிறோம் என்று நினைத்துக்கொள்.
+படிப்பு நேரம், பயிற்சி மதிப்பெண் போன்ற Inputs இருக்கும்.
+ஒவ்வொன்றுக்கும் Model ஒரு Weight கொடுத்து,
+Bias உடன் கணக்கிட்டு முடிவை உருவாக்கும்.
+</div>
+</section>
+
+<section>
+<h2>7. How Deep Learning Works</h2>
+
+<p>
+Deep Learning Model பயிற்சி பெறும் பொதுவான செயல்முறையைப்
+பின்வருமாறு புரிந்துகொள்ளலாம்.
+</p>
+
+<ol>
+<li><strong>Data Collection:</strong> தேவையான தரவுகளைச் சேகரித்தல்.</li>
+<li><strong>Data Preparation:</strong> தரவுகளைச் சுத்தப்படுத்தி
+பயன்படுத்தத் தயாராக்குதல்.</li>
+<li><strong>Model Creation:</strong> Neural Network அமைப்பைத் தேர்வு செய்தல்.</li>
+<li><strong>Forward Propagation:</strong> Input மூலம் Prediction உருவாக்குதல்.</li>
+<li><strong>Loss Calculation:</strong> Prediction மற்றும் சரியான
+பதிலுக்கு இடையிலான பிழையை அளவிடுதல்.</li>
+<li><strong>Backpropagation:</strong> பிழையைப் பயன்படுத்தி
+Weights மற்றும் Biases-ஐ எவ்வாறு மாற்ற வேண்டும் என்று கணக்கிடுதல்.</li>
+<li><strong>Optimization:</strong> Model-ன் செயல்திறனை மேம்படுத்துதல்.</li>
+<li><strong>Testing:</strong> புதிய தரவுகளில் Model எப்படி
+செயல்படுகிறது என்று சோதித்தல்.</li>
+</ol>
+</section>
+
+<section>
+<h2>8. Forward Propagation</h2>
+
+<p>
+Forward Propagation என்பது Input Data Neural Network-ன்
+Layers வழியாக முன்னோக்கிச் சென்று Output உருவாக்கும் செயல்முறை.
+</p>
+
+<p>
+ஒவ்வொரு Neuron-மும் Input Values மற்றும் Weights-ஐப்
+பயன்படுத்திக் கணக்கீடு செய்து அடுத்த Layer-க்கு
+தகவலை அனுப்புகிறது.
+</p>
+
+<div class="example">
+<strong>Example:</strong>
+ஒரு படத்தை Model-க்கு Input ஆகக் கொடுக்கிறோம்.
+அது பல Layers வழியாகச் சென்று இறுதியில்
+"Cat" என்று ஒரு Prediction உருவாக்குகிறது.
+</div>
+</section>
+
+<section>
+<h2>9. Activation Functions</h2>
+
+<p>
+Activation Function என்பது ஒரு Neuron-ன் கணக்கிடப்பட்ட
+மதிப்பைச் செயலாக்கி அடுத்த கட்டத்திற்கு அனுப்ப உதவும்
+கணிதச் செயல்பாடு.
+</p>
+
+<p>
+இது Neural Network-க்கு Non-linear Patterns-ஐக்
+கற்றுக்கொள்ள உதவுகிறது.
+</p>
+
+<h3>ReLU</h3>
+<p>
+ReLU என்பது Rectified Linear Unit.
+பொதுவாக எதிர்மறை Input-க்கு 0 வழங்கும்;
+நேர்மறை Input-ஐ அப்படியே வெளியிடும்.
+</p>
+
+<h3>Sigmoid</h3>
+<p>
+Sigmoid Function ஒரு மதிப்பை 0 முதல் 1 வரையிலான
+அளவிற்கு மாற்றுகிறது. சில Binary Classification
+பணிகளில் பயன்படுகிறது.
+</p>
+
+<h3>Softmax</h3>
+<p>
+பல வகைகளில் ஒன்றைத் தேர்வு செய்யும் Classification
+பணிகளில் ஒவ்வொரு வகைக்கும் Probability போன்ற
+மதிப்புகளை உருவாக்கப் பயன்படுகிறது.
+</p>
+</section>
+
+<section>
+<h2>10. Loss Function</h2>
+
+<p>
+Loss Function என்பது Model உருவாக்கிய Prediction
+எவ்வளவு தவறாக இருக்கிறது என்பதை அளவிட உதவும்
+கணிதச் செயல்பாடு.
+</p>
+
+<p>
+Loss அதிகமாக இருந்தால் Prediction-ல் அதிக பிழை
+இருப்பதைக் குறிக்கலாம். Training போது Loss-ஐக்
+குறைக்க Model முயற்சி செய்கிறது.
+</p>
+
+<div class="example">
+<strong>Example:</strong>
+சரியான Answer: Cat<br>
+Model Prediction: Dog<br>
+இந்த Prediction தவறானது. Loss Function
+அந்தப் பிழையை அளவிட உதவும்.
+</div>
+</section>
+
+<section>
+<h2>11. Backpropagation</h2>
+
+<p>
+Backpropagation என்பது Model உருவாக்கிய பிழையின்
+அடிப்படையில் Weights மற்றும் Biases எவ்வாறு மாற்றப்பட
+வேண்டும் என்பதைக் கணக்கிடும் செயல்முறை.
+</p>
+
+<p>
+இந்த செயல்முறையில் Calculus-ல் உள்ள Chain Rule
+பயன்படுத்தப்படுகிறது. பிழை எவ்வாறு ஒவ்வொரு Weight-ஐப்
+பொறுத்து மாறுகிறது என்பதை Gradient மூலம் கணக்கிடுகிறது.
+</p>
+
+<p>
+பின்னர் Optimizer இந்த Gradient தகவலைப் பயன்படுத்தி
+Model Parameters-ஐ புதுப்பிக்கிறது.
+</p>
+
+<div class="example">
+<strong>Easy Example:</strong>
+ஒரு தேர்வில் தவறு செய்தால், எந்தப் பகுதியில் தவறு
+ஏற்பட்டது என்று கண்டுபிடித்து அடுத்த முறை திருத்துகிறோம்.
+அதேபோல் Model தனது Prediction பிழையைப் பயன்படுத்தி
+Weights-ஐ மேம்படுத்துகிறது.
+</div>
+</section>
+
+<section>
+<h2>12. Gradient Descent</h2>
+
+<p>
+Gradient Descent என்பது Model-ன் Loss-ஐக் குறைக்க
+உதவும் Optimization Algorithm.
+</p>
+
+<p>
+இது Gradient-ஐப் பயன்படுத்தி Model-ன் Weights மற்றும்
+Biases-ஐ ஒரு குறிப்பிட்ட அளவு மாற்றுகிறது.
+இந்த மாற்றத்தின் அளவு Learning Rate எனப்படும்.
+</p>
+
+<h3>Learning Rate</h3>
+<p>
+Learning Rate என்பது ஒவ்வொரு Update-லும் Model
+Parameters எவ்வளவு மாற்றப்பட வேண்டும் என்பதைக்
+கட்டுப்படுத்தும் மதிப்பு.
+</p>
+
+<p>
+மிக அதிகமான Learning Rate இருந்தால் Training
+நிலையற்றதாகலாம். மிகக் குறைவான Learning Rate
+இருந்தால் Training மெதுவாகலாம்.
+</p>
+</section>
+
+<section>
+<h2>13. Epochs, Batch Size and Iterations</h2>
+
+<h3>Epoch</h3>
+<p>
+Training Dataset முழுவதையும் Model ஒருமுறை
+பயன்படுத்திக் கற்றுக்கொள்வது ஒரு Epoch.
+</p>
+
+<h3>Batch Size</h3>
+<p>
+ஒரு Training Step-ல் Model செயலாக்கும் Data Samples
+எண்ணிக்கை Batch Size எனப்படும்.
+</p>
+
+<h3>Iteration</h3>
+<p>
+ஒரு Batch-ஐச் செயலாக்கி Model Parameters-ஐ
+ஒருமுறை Update செய்வது பொதுவாக ஒரு Iteration.
+</p>
+
+<div class="example">
+<strong>Example:</strong>
+1000 Images இருக்கின்றன என்று வைத்துக்கொள்.
+Batch Size = 100 என்றால் ஒரு Epoch-ல்
+10 Batches செயலாக்கப்படும்.
+அதாவது பொதுவான Training முறையில்
+10 Iterations தேவைப்படும்.
+</div>
+</section>
+
+<section>
+<h2>14. Types of Neural Networks</h2>
+
+<h3>1. Artificial Neural Network (ANN)</h3>
+<p>
+அடிப்படை Neural Network அமைப்பு. பல வகையான
+Structured Data பணிகளுக்குப் பயன்படுத்தப்படுகிறது.
+</p>
+
+<h3>2. Convolutional Neural Network (CNN)</h3>
+<p>
+படங்கள் மற்றும் Visual Data-வில் உள்ள அம்சங்களைக்
+கண்டறியப் பயன்படும் Neural Network.
+</p>
+
+<h3>3. Recurrent Neural Network (RNN)</h3>
+<p>
+வரிசையாக வரும் Data-வைச் செயலாக்க வடிவமைக்கப்பட்ட
+Neural Network. உதாரணமாக Text மற்றும் Time Series.
+</p>
+
+<h3>4. Transformer Network</h3>
+<p>
+Attention Mechanism-ஐப் பயன்படுத்தி Data-வில் உள்ள
+தொடர்புகளை அறியும் Network Architecture.
+இது நவீன Language Models-ல் முக்கியமாகப் பயன்படுத்தப்படுகிறது.
+</p>
+</section>
+
+<section>
+<h2>15. Real-Life Applications of Deep Learning</h2>
+
+<ul>
+<li><strong>Healthcare:</strong> மருத்துவப் படங்களைப்
+பகுப்பாய்வு செய்ய உதவுகிறது.</li>
+<li><strong>Education:</strong> கற்றல் உள்ளடக்கங்களை
+தனிப்பயனாக்க உதவுகிறது.</li>
+<li><strong>Voice Assistants:</strong> பேச்சை அடையாளம்
+காணவும் மொழியைப் புரிந்துகொள்ளவும் உதவுகிறது.</li>
+<li><strong>Translation:</strong> ஒரு மொழியிலிருந்து
+மற்றொரு மொழிக்கு மாற்ற உதவுகிறது.</li>
+<li><strong>Computer Vision:</strong> படங்கள் மற்றும்
+வீடியோக்களில் உள்ள பொருட்களை அடையாளம் காண உதவுகிறது.</li>
+<li><strong>Generative AI:</strong> புதிய Text, Images,
+Audio போன்றவற்றை உருவாக்கும் அமைப்புகளுக்கு ஆதரவளிக்கிறது.</li>
+</ul>
+</section>
+
+<section>
+<h2>16. Advantages of Deep Learning</h2>
+
+<ul>
+<li>சிக்கலான Patterns-ஐக் கற்றுக்கொள்ள முடியும்.</li>
+<li>படம் மற்றும் ஒலி போன்ற தரவுகளில் சிறப்பாகப் பயன்படுகிறது.</li>
+<li>பெரிய தரவுகளில் இருந்து அம்சங்களைக் கற்றுக்கொள்ள உதவுகிறது.</li>
+<li>பல நவீன AI பயன்பாடுகளுக்கு அடிப்படையாக உள்ளது.</li>
+</ul>
+
+<h2>Disadvantages of Deep Learning</h2>
+
+<ul>
+<li>அதிகமான Training Data தேவைப்படலாம்.</li>
+<li>பயிற்சிக்கு அதிக கணினி வளங்கள் தேவைப்படலாம்.</li>
+<li>Training நேரம் அதிகமாக இருக்கலாம்.</li>
+<li>சில Models ஏன் ஒரு முடிவை எடுத்தன என்பதைப் புரிந்துகொள்வது கடினம்.</li>
+<li>தவறான அல்லது Bias கொண்ட Data தவறான முடிவுகளை ஏற்படுத்தலாம்.</li>
+</ul>
+</section>
+
+<section>
+<h2>17. Important Deep Learning Terminology</h2>
+
+<ul>
+<li><strong>Dataset:</strong> பயிற்சிக்குப் பயன்படுத்தப்படும் தரவுகளின் தொகுப்பு.</li>
+<li><strong>Neuron:</strong> Neural Network-ன் அடிப்படை கணக்கீட்டு அலகு.</li>
+<li><strong>Layer:</strong> Neurons அமைந்துள்ள ஒரு அடுக்கு.</li>
+<li><strong>Weight:</strong> Input-ன் முக்கியத்துவத்தைக் குறிக்கும் கற்றுக்கொள்ளக்கூடிய மதிப்பு.</li>
+<li><strong>Bias:</strong> Neuron கணக்கீட்டில் சேர்க்கப்படும் கூடுதல் மதிப்பு.</li>
+<li><strong>Training:</strong> Model தரவுகளிலிருந்து கற்றுக்கொள்ளும் செயல்முறை.</li>
+<li><strong>Prediction:</strong> Model உருவாக்கும் கணிப்பு.</li>
+<li><strong>Loss:</strong> Prediction பிழையை அளவிடும் மதிப்பு.</li>
+<li><strong>Optimizer:</strong> Model Parameters-ஐ மேம்படுத்த உதவும் முறை.</li>
+<li><strong>Overfitting:</strong> Training Data-வை Model மிக அதிகமாக மனப்பாடம் செய்து, புதிய Data-வில் சரியாகச் செயல்படாமல் போவது.</li>
+</ul>
+</section>
+
+<section>
+<h2>18. Complete Summary</h2>
+
+<p>
+Deep Learning என்பது Neural Networks மூலம்
+தரவுகளிலிருந்து சிக்கலான Patterns-ஐக் கற்றுக்கொள்ளும்
+Machine Learning தொழில்நுட்பமாகும்.
+</p>
+
+<p>
+இதில் Input Layer, Hidden Layers மற்றும் Output Layer
+போன்ற அமைப்புகள் பயன்படுகின்றன.
+</p>
+
+<p>
+Forward Propagation மூலம் Prediction உருவாக்கப்படுகிறது.
+Loss Function மூலம் பிழை கணக்கிடப்படுகிறது.
+Backpropagation மற்றும் Optimization மூலம் Model
+Parameters மேம்படுத்தப்படுகின்றன.
+</p>
+
+<p>
+இதன் மூலம் Image Recognition, Speech Recognition,
+Language Processing மற்றும் Generative AI போன்ற
+பயன்பாடுகள் உருவாக்கப்படுகின்றன.
+</p>
+
+<div class="example">
+<strong>Remember:</strong>
+Deep Learning = Neural Networks + Multiple Layers
++ Data + Training + Optimization.
+</div>
+
+<a class="next-btn" href="../index.html">Back to Home ↗</a>
+
+</section>
+
+</main>
+
+</body>
+</html>

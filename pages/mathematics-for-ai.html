@@ -1,0 +1,1601 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematics for AI | AI Learn Hub</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .math-page {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+            color: #e5e7eb;
+        }
+
+        .math-hero {
+            text-align: center;
+            padding: 45px 20px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, #102b3f, #164e63);
+            margin-bottom: 35px;
+        }
+
+        .math-hero h1 {
+            color: #67e8f9;
+            font-size: 36px;
+        }
+
+        .math-topic {
+            background: #111827;
+            border: 1px solid #263449;
+            border-radius: 14px;
+            padding: 24px;
+            margin-bottom: 22px;
+            line-height: 1.8;
+        }
+
+        .math-topic h2 {
+            color: #67e8f9;
+        }
+
+        .math-example {
+            background: #172b3d;
+            border-left: 4px solid #22d3ee;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .math-page .next-btn {
+            display: inline-block;
+            background: #0891b2;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="math-page">
+
+        <section class="math-hero">
+            <h1>Mathematics for AI</h1>
+            <p>Understand the Mathematics Behind Artificial Intelligence</p>
+            <p>Learn mathematical concepts step by step with examples and practical applications.</p>
+        </section>
+
+        <a href="../index.html" class="next-btn">← Back to Home</a>
+
+        
+<section class="math-topic">
+    <h2>1. Introduction to Mathematics for AI</h2>
+
+    <h3>What is Mathematics for AI?</h3>
+    <p>
+        Mathematics for AI என்பது Artificial Intelligence systems எவ்வாறு
+        கணக்கிடுகின்றன, Data-வைப் புரிந்துகொள்கின்றன, Predictions உருவாக்குகின்றன
+        என்பதைப் புரிந்துகொள்ள உதவும் கணிதப் பிரிவு ஆகும்.
+    </p>
+
+    <p>
+        AI என்பது வெறும் Programming மட்டும் கிடையாது. ஒரு AI system
+        Data-வில் உள்ள Patterns-ஐ கண்டுபிடிக்கவும், எதிர்கால முடிவுகளைக்
+        கணிக்கவும் Mathematics-ஐப் பயன்படுத்துகிறது.
+    </p>
+
+    <h3>Why is Mathematics Important in AI?</h3>
+    <p>
+        Mathematics இல்லாமல் பல AI algorithms எவ்வாறு செயல்படுகின்றன
+        என்பதை ஆழமாகப் புரிந்துகொள்வது கடினம். Machine Learning models
+        Training செய்யும்போதும், தவறுகளைக் குறைக்கும்போதும் Mathematical
+        calculations பயன்படுத்தப்படுகின்றன.
+    </p>
+
+    <div class="math-example">
+        <h3>Real-Life Example</h3>
+        <p>
+            ஒரு AI system ஒரு வீட்டின் விலையைக் கணிக்கிறது என்று வைத்துக்கொள்.
+            வீட்டின் பரப்பளவு, அறைகளின் எண்ணிக்கை, இடம் போன்ற Data-வை
+            கணித முறையில் பகுப்பாய்வு செய்து விலையை Predict செய்கிறது.
+        </p>
+    </div>
+
+    <h3>Where is Mathematics Used in AI?</h3>
+    <ul>
+        <li>Machine Learning – Data-வில் இருந்து கற்றுக்கொள்ள.</li>
+        <li>Deep Learning – Neural Networks-ஐப் பயிற்றுவிக்க.</li>
+        <li>Computer Vision – Images-ஐப் பகுப்பாய்வு செய்ய.</li>
+        <li>NLP – மொழி சார்ந்த Data-வைப் புரிந்துகொள்ள.</li>
+        <li>Generative AI – புதிய Content உருவாக்கும் Models-ஐப் பயிற்றுவிக்க.</li>
+    </ul>
+</section>
+
+<section class="math-topic">
+    <h2>2. Basic Mathematics</h2>
+
+    <h3>What is Basic Mathematics?</h3>
+    <p>
+        Basic Mathematics என்பது AI கற்றுக்கொள்வதற்குத் தேவையான
+        அடிப்படைக் கணித அறிவாகும். Addition, Subtraction, Multiplication,
+        Division, Fractions, Percentages போன்றவை இதில் அடங்கும்.
+    </p>
+
+    <h3>1. Addition (கூட்டல்)</h3>
+    <p>
+        இரண்டு அல்லது அதற்கு மேற்பட்ட எண்களை ஒன்றாகச் சேர்ப்பது Addition
+        எனப்படும்.
+    </p>
+    <div class="math-example">
+        <p>Example: 10 + 20 = 30</p>
+        <p>AI Example: இரண்டு Data values-ஐச் சேர்த்து Total கணக்கிடுதல்.</p>
+    </div>
+
+    <h3>2. Subtraction (கழித்தல்)</h3>
+    <p>
+        ஒரு எண்ணிலிருந்து மற்றொரு எண்ணைக் குறைப்பது Subtraction எனப்படும்.
+    </p>
+    <div class="math-example">
+        <p>Example: 50 - 20 = 30</p>
+        <p>AI Example: ஒரு Model-ன் Predicted Value மற்றும் Actual Value
+        இடையிலான வித்தியாசத்தைக் கணக்கிடுதல்.</p>
+    </div>
+
+    <h3>3. Multiplication (பெருக்கல்)</h3>
+    <p>
+        ஒரே எண்ணை மீண்டும் மீண்டும் கூட்டுவதற்குப் பதிலாகப் பயன்படுத்தப்படும்
+        கணிதச் செயல் Multiplication ஆகும்.
+    </p>
+    <div class="math-example">
+        <p>Example: 5 × 4 = 20</p>
+        <p>AI Example: ஒரு Data value-ஐ அதன் Weight உடன் பெருக்குதல்.</p>
+    </div>
+
+    <h3>4. Division (வகுத்தல்)</h3>
+    <p>
+        ஒரு எண்ணைச் சமமான பகுதிகளாகப் பிரிப்பது Division எனப்படும்.
+    </p>
+    <div class="math-example">
+        <p>Example: 20 ÷ 4 = 5</p>
+        <p>AI Example: Total Data-வின் Average கணக்கிடுதல்.</p>
+    </div>
+
+    <h3>5. Percentage (சதவீதம்)</h3>
+    <p>
+        ஒரு மதிப்பு 100-ல் எவ்வளவு என்பதைக் காட்டுவது Percentage ஆகும்.
+    </p>
+    <div class="math-example">
+        <p>Formula: Percentage = (Part / Total) × 100</p>
+        <p>Example: 80 / 100 × 100 = 80%</p>
+        <p>AI Example: ஒரு Classification Model-ன் Accuracy-ஐ
+        சதவீதமாகக் காட்டலாம்.</p>
+    </div>
+
+    <h3>6. Fractions (பின்னங்கள்)</h3>
+    <p>
+        ஒரு முழுப் பொருளின் ஒரு பகுதியைக் குறிப்பிட Fractions பயன்படுகின்றன.
+        உதாரணமாக 1/2 என்பது ஒரு முழுமையின் பாதியைக் குறிக்கிறது.
+    </p>
+    <div class="math-example">
+        <p>Example: 1/2 = 0.5 = 50%</p>
+        <p>AI Example: Data-வை Training மற்றும் Testing பகுதிகளாகப்
+        பிரிக்கும்போது Fractions புரிந்துகொள்ள உதவும்.</p>
+    </div>
+</section>
+
+<section class="math-topic">
+    <h2>3. Number Systems</h2>
+
+    <h3>What is a Number System?</h3>
+    <p>
+        எண்களை எழுதவும், குறிப்பிடவும் பயன்படுத்தப்படும் முறையே Number System.
+        கணினிகள் தகவல்களைச் செயலாக்க Binary Number System-ஐப் பயன்படுத்துகின்றன.
+    </p>
+
+    <h3>1. Decimal Number System</h3>
+    <p>
+        நாம் அன்றாட வாழ்க்கையில் பயன்படுத்தும் Number System Decimal ஆகும்.
+        இதில் 0 முதல் 9 வரை பத்து இலக்கங்கள் உள்ளன. இதன் Base 10.
+    </p>
+    <div class="math-example">
+        <p>Example: 245</p>
+        <p>2 × 100 + 4 × 10 + 5 × 1 = 245</p>
+    </div>
+
+    <h3>2. Binary Number System</h3>
+    <p>
+        Binary Number System-ல் 0 மற்றும் 1 ஆகிய இரண்டு இலக்கங்கள் மட்டுமே
+        உள்ளன. இதன் Base 2. கணினியின் Digital Circuits இரண்டு நிலைகளைப்
+        பயன்படுத்துவதால் Binary முக்கியமானது.
+    </p>
+    <div class="math-example">
+        <p>Example: Binary 101</p>
+        <p>1 × 4 + 0 × 2 + 1 × 1 = 5</p>
+        <p>Therefore, (101)₂ = (5)₁₀</p>
+    </div>
+
+    <h3>3. Octal Number System</h3>
+    <p>
+        Octal Number System-ல் 0 முதல் 7 வரை எட்டு இலக்கங்கள் உள்ளன.
+        இதன் Base 8.
+    </p>
+    <div class="math-example">
+        <p>Example: (17)₈</p>
+        <p>1 × 8 + 7 × 1 = 15</p>
+        <p>Therefore, (17)₈ = (15)₁₀</p>
+    </div>
+
+    <h3>4. Hexadecimal Number System</h3>
+    <p>
+        Hexadecimal Number System-ல் 0 முதல் 9 வரை எண்களும் A முதல் F
+        வரையிலான எழுத்துகளும் பயன்படுகின்றன. இதன் Base 16.
+    </p>
+    <div class="math-example">
+        <p>Example: (1A)₁₆</p>
+        <p>1 × 16 + 10 × 1 = 26</p>
+        <p>Therefore, (1A)₁₆ = (26)₁₀</p>
+    </div>
+
+    <h3>Why are Number Systems Important in AI?</h3>
+    <p>
+        AI இயங்கும் கணினிகள் Binary வடிவத்தில் Data-வைச் சேமித்து
+        செயலாக்குகின்றன. எனவே Number Systems பற்றிய அடிப்படை அறிவு
+        Computer Science மற்றும் AI-க்கு உதவுகிறது.
+    </p>
+</section>
+
+<section class="math-topic">
+    <h2>4. Algebra</h2>
+
+    <h3>What is Algebra?</h3>
+    <p>
+        Algebra என்பது எண்களுடன் சேர்த்து x, y, z போன்ற எழுத்துகளைப்
+        பயன்படுத்திக் கணக்கிடும் Mathematics பிரிவு ஆகும்.
+        இந்த எழுத்துகள் Variables என்று அழைக்கப்படுகின்றன.
+    </p>
+
+    <p>
+        சாதாரண Arithmetic-ல் எண்களின் மதிப்பு நமக்குத் தெரியும்.
+        ஆனால் Algebra-வில் தெரியாத மதிப்புகளைக் கண்டுபிடிக்கிறோம்.
+        AI மற்றும் Machine Learning-ல் Data மற்றும் Model parameters
+        தொடர்பான கணக்குகளில் Algebra பயன்படுகிறது.
+    </p>
+
+    <h3>1. Algebraic Expressions</h3>
+    <p>
+        எண்கள், Variables மற்றும் Mathematical Operations ஆகியவை
+        சேர்ந்த அமைப்பு Algebraic Expression எனப்படும்.
+    </p>
+
+    <div class="math-example">
+        <h3>Example: 3x + 5</h3>
+        <p>இங்கே x என்பது Variable.</p>
+        <p>3 என்பது Coefficient.</p>
+        <p>5 என்பது Constant.</p>
+        <p>x = 2 என வைத்துக்கொண்டால்:</p>
+        <p>3 × 2 + 5 = 6 + 5 = 11</p>
+        <p>Answer = 11</p>
+    </div>
+
+    <h3>2. Algebraic Equations</h3>
+    <p>
+        இரண்டு Mathematical Expressions சமமாக இருக்கும்போது
+        Equation உருவாகிறது. பொதுவாக இதில் Equal (=) symbol இருக்கும்.
+    </p>
+
+    <div class="math-example">
+        <h3>Example: x + 5 = 12</h3>
+        <p>Step 1: x + 5 = 12</p>
+        <p>Step 2: x = 12 - 5</p>
+        <p>Step 3: x = 7</p>
+        <p>Answer: x = 7</p>
+    </div>
+
+    <h3>3. Linear Algebraic Expression</h3>
+    <p>
+        ஒரு Variable-ன் Highest Power 1 ஆக இருக்கும் Equation,
+        Linear Equation எனப்படும்.
+    </p>
+
+    <div class="math-example">
+        <p>Example: 2x + 4 = 10</p>
+        <p>2x = 10 - 4</p>
+        <p>2x = 6</p>
+        <p>x = 6 / 2</p>
+        <p>Answer: x = 3</p>
+    </div>
+
+    <h3>4. Algebra in AI</h3>
+    <p>
+        Machine Learning Models-ல் Input Data மற்றும் Model Parameters
+        இடையிலான தொடர்புகளை Algebra மூலம் கணக்கிடலாம்.
+        ஒரு Model எவ்வாறு Prediction உருவாக்குகிறது என்பதைப் புரிந்துகொள்ள
+        Algebra உதவுகிறது.
+    </p>
+
+    <div class="math-example">
+        <h3>AI Example: Simple Prediction</h3>
+        <p>ஒரு Model-ன் Formula: y = 2x + 3</p>
+        <p>Input x = 4</p>
+        <p>y = 2 × 4 + 3</p>
+        <p>y = 8 + 3</p>
+        <p>Predicted Output = 11</p>
+    </div>
+</section>
+
+
+<section class="math-topic">
+    <h2>5. Variables and Equations</h2>
+
+    <h3>What is a Variable?</h3>
+    <p>
+        Variable என்பது மாறக்கூடிய மதிப்பைக் குறிக்கும் ஒரு பெயர் அல்லது
+        Symbol ஆகும். Mathematics-ல் x, y, z போன்ற எழுத்துகள் Variables-ஆக
+        பயன்படுத்தப்படுகின்றன.
+    </p>
+
+    <p>
+        ஒரே Variable வெவ்வேறு சூழ்நிலைகளில் வெவ்வேறு மதிப்புகளைக்
+        கொண்டிருக்கலாம். Programming மற்றும் AI-யிலும் Variables
+        Data மற்றும் Values-ஐக் குறிப்பிடப் பயன்படுகின்றன.
+    </p>
+
+    <div class="math-example">
+        <h3>Example</h3>
+        <p>x = 10</p>
+        <p>y = 20</p>
+        <p>x + y = 10 + 20 = 30</p>
+        <p>இங்கே x மற்றும் y ஆகியவை Variables.</p>
+    </div>
+
+    <h3>Types of Variables</h3>
+
+    <p><b>1. Independent Variable:</b> மற்றொரு Variable-ஐச் சாராமல்
+    நாம் மாற்றக்கூடிய Input Variable.</p>
+
+    <p><b>2. Dependent Variable:</b> Independent Variable-ன் மதிப்பைப்
+    பொறுத்து மாறும் Output Variable.</p>
+
+    <div class="math-example">
+        <h3>Example</h3>
+        <p>y = 2x + 1</p>
+        <p>x = 3 எனில், y = 2(3) + 1 = 7</p>
+        <p>இங்கே x என்பது Independent Variable.</p>
+        <p>y என்பது Dependent Variable.</p>
+    </div>
+
+    <h3>What is an Equation?</h3>
+    <p>
+        இரண்டு கணித மதிப்புகள் சமமானவை என்பதை Equal Symbol (=)
+        மூலம் காட்டுவது Equation எனப்படும்.
+        Equation பயன்படுத்தி தெரியாத மதிப்புகளைக் கண்டுபிடிக்கலாம்.
+    </p>
+
+    <div class="math-example">
+        <h3>Example: 3x = 15</h3>
+        <p>Step 1: 3x = 15</p>
+        <p>Step 2: x = 15 / 3</p>
+        <p>Step 3: x = 5</p>
+        <p>Answer: x = 5</p>
+    </div>
+
+    <h3>Equations in AI</h3>
+    <p>
+        Machine Learning-ல் ஒரு Model Input-ஐ Output-ஆக மாற்ற
+        Mathematical Equations பயன்படுத்தலாம். Model-ன் Parameters
+        மாறும்போது Prediction-ம் மாறலாம்.
+    </p>
+
+    <div class="math-example">
+        <h3>AI Example</h3>
+        <p>Prediction Formula: y = wx + b</p>
+        <p>w = 2, x = 5, b = 1</p>
+        <p>y = (2 × 5) + 1</p>
+        <p>y = 11</p>
+        <p>இது ஒரு எளிய Linear Model-ன் Prediction.</p>
+    </div>
+</section>
+
+
+<section class="math-topic">
+    <h2>6. Functions and Graphs</h2>
+
+    <h3>What is a Function?</h3>
+    <p>
+        Function என்பது ஒரு Input Value-ஐப் பெற்று அதற்கேற்ற Output
+        Value-ஐ வழங்கும் Mathematical Rule ஆகும்.
+        ஒவ்வொரு Input-க்கும் ஒரே ஒரு Output மட்டுமே இருக்கும்.
+    </p>
+
+    <p>
+        AI-ல் Functions மிகவும் முக்கியமானவை. ஒரு Machine Learning
+        Model Input Data-வைப் பெற்று Prediction உருவாக்குவதை
+        Function மூலம் விளக்கலாம்.
+    </p>
+
+    <div class="math-example">
+        <h3>Example: f(x) = 2x + 3</h3>
+        <p>Input x = 1</p>
+        <p>f(1) = 2(1) + 3 = 5</p>
+        <p>Input x = 2</p>
+        <p>f(2) = 2(2) + 3 = 7</p>
+        <p>Input x = 3</p>
+        <p>f(3) = 2(3) + 3 = 9</p>
+    </div>
+
+    <h3>Parts of a Function</h3>
+    <p><b>Input:</b> Function-க்கு வழங்கப்படும் மதிப்பு.</p>
+    <p><b>Function Rule:</b> Input-ஐ Output-ஆக மாற்றும் விதி.</p>
+    <p><b>Output:</b> Function வழங்கும் முடிவு.</p>
+
+    <h3>What is a Graph?</h3>
+    <p>
+        Mathematical Values-ஐ Visual வடிவத்தில் காட்டுவது Graph எனப்படும்.
+        பொதுவாக இரண்டு முக்கியமான Axes பயன்படுத்தப்படுகின்றன:
+    </p>
+
+    <ul>
+        <li>X-axis – Horizontal Axis.</li>
+        <li>Y-axis – Vertical Axis.</li>
+        <li>Origin – X-axis மற்றும் Y-axis சந்திக்கும் புள்ளி (0,0).</li>
+    </ul>
+
+    <h3>Types of Graphs</h3>
+
+    <p><b>1. Linear Graph:</b> நேர்கோடு வடிவத்தில் இருக்கும் Graph.</p>
+    <p><b>2. Quadratic Graph:</b> பொதுவாக வளைந்த Parabola வடிவத்தில் இருக்கும் Graph.</p>
+    <p><b>3. Exponential Graph:</b> மதிப்பு வேகமாக அதிகரிக்கவோ குறையவோ காட்டும் Graph.</p>
+
+    <div class="math-example">
+        <h3>Example: Linear Function</h3>
+        <p>y = 2x</p>
+        <p>x = 1 → y = 2</p>
+        <p>x = 2 → y = 4</p>
+        <p>x = 3 → y = 6</p>
+        <p>இந்த புள்ளிகளை Graph-ல் குறித்தால் நேர்கோடு கிடைக்கும்.</p>
+    </div>
+
+    <h3>Functions and Graphs in AI</h3>
+    <p>
+        Machine Learning-ல் Input மற்றும் Output இடையிலான தொடர்பைப்
+        புரிந்துகொள்ள Functions பயன்படுகின்றன. Graphs மூலம் Data Patterns,
+        Trends மற்றும் Model Performance-ஐ Visual-ஆகப் புரிந்துகொள்ளலாம்.
+    </p>
+
+    <div class="math-example">
+        <h3>Real-Life Example</h3>
+        <p>
+            ஒரு வீட்டின் பரப்பளவு அதிகரிக்கும்போது அதன் விலையும்
+            அதிகரிக்கலாம். Area என்பது Input; Predicted Price என்பது Output.
+            இவற்றின் தொடர்பை Function மற்றும் Graph மூலம் விளக்கலாம்.
+        </p>
+    </div>
+</section>
+
+<section class="math-topic">
+    <h2>7. Linear Algebra</h2>
+
+    <h3>What is Linear Algebra?</h3>
+    <p>
+        Linear Algebra என்பது Vectors, Matrices, Linear Equations
+        போன்றவற்றைப் பற்றிப் படிக்கும் Mathematics பிரிவு ஆகும்.
+        AI மற்றும் Machine Learning-ல் அதிக அளவிலான Data-வை
+        கணக்கிடுவதற்கு இது மிகவும் முக்கியமானது.
+    </p>
+
+    <p>
+        ஒரு AI Model பல Inputs-ஐ ஒரே நேரத்தில் Process செய்ய வேண்டியிருக்கும்.
+        அந்த Inputs-ஐ ஒழுங்காகக் கணக்கிட Linear Algebra உதவுகிறது.
+    </p>
+
+    <h3>Why is Linear Algebra Important in AI?</h3>
+    <ul>
+        <li>Large datasets-ஐ கணித வடிவில் கையாள உதவுகிறது.</li>
+        <li>Neural Networks-ல் Calculations செய்ய உதவுகிறது.</li>
+        <li>Images மற்றும் Text Data-வை Represent செய்ய உதவுகிறது.</li>
+        <li>Machine Learning Algorithms-ல் பயன்படுகிறது.</li>
+    </ul>
+
+    <h3>Basic Concepts of Linear Algebra</h3>
+
+    <p><b>1. Scalar:</b> ஒரு தனி Number. உதாரணம்: 5, 10, 2.5.</p>
+
+    <p><b>2. Vector:</b> எண்களின் வரிசை. உதாரணம்: [2, 4, 6].</p>
+
+    <p><b>3. Matrix:</b> Rows மற்றும் Columns வடிவில் அமைக்கப்பட்ட எண்கள்.</p>
+
+    <p><b>4. Matrix Operations:</b> Matrices-ஐ Addition, Subtraction,
+    Multiplication போன்ற செயல்களால் கணக்கிடுதல்.</p>
+
+    <div class="math-example">
+        <h3>Real-Life AI Example</h3>
+        <p>
+            ஒரு மாணவரின் Study Data-வில் Study Hours, Attendance,
+            Practice Score போன்ற மதிப்புகள் உள்ளன என்று வைத்துக்கொள்.
+            இந்த Values-ஐ Vector வடிவில் Represent செய்யலாம்.
+            பல மாணவர்களின் Data-வை Matrix வடிவில் சேமிக்கலாம்.
+        </p>
+    </div>
+
+    <h3>Linear Algebra in Deep Learning</h3>
+    <p>
+        Neural Networks-ல் Inputs மற்றும் Weights ஒன்றுடன் ஒன்று
+        கணக்கிடப்படுகின்றன. இந்த கணக்குகளில் Matrix Multiplication
+        முக்கியப் பங்கு வகிக்கிறது.
+    </p>
+
+    <div class="math-example">
+        <p>Input Vector: [2, 3]</p>
+        <p>Weight Vector: [4, 5]</p>
+        <p>Calculation: (2 × 4) + (3 × 5)</p>
+        <p>Output = 8 + 15 = 23</p>
+        <p>இது ஒரு எளிய Weighted Sum எடுத்துக்காட்டு.</p>
+    </div>
+</section>
+
+
+<section class="math-topic">
+    <h2>8. Vectors</h2>
+
+    <h3>What is a Vector?</h3>
+    <p>
+        Vector என்பது ஒன்றுக்கு மேற்பட்ட Numerical Values-ஐ
+        ஒரு குறிப்பிட்ட வரிசையில் வைத்திருக்கும் Mathematical
+        Structure ஆகும். ஒவ்வொரு Value-க்கும் ஒரு Position இருக்கும்.
+    </p>
+
+    <p>
+        AI-ல் ஒரு Data Point-ன் Features-ஐ Vector மூலம் Represent
+        செய்யலாம். இதனால் பல Data Values-ஐ ஒரே அமைப்பில்
+        கணக்கிட முடியும்.
+    </p>
+
+    <h3>Scalar vs Vector</h3>
+
+    <div class="math-example">
+        <p><b>Scalar:</b> 10 – ஒரே ஒரு மதிப்பு.</p>
+        <p><b>Vector:</b> [10, 20, 30] – பல மதிப்புகளின் வரிசை.</p>
+    </div>
+
+    <h3>Types of Vectors</h3>
+    <p><b>1. Row Vector:</b> Horizontal-ஆக எழுதப்படும் Vector.</p>
+    <p>Example: [2, 4, 6]</p>
+
+    <p><b>2. Column Vector:</b> Vertical-ஆக எழுதப்படும் Vector.</p>
+    <div class="math-example">
+        <p>[2]</p>
+        <p>[4]</p>
+        <p>[6]</p>
+    </div>
+
+    <h3>Vector Addition</h3>
+    <p>
+        ஒரே அளவு கொண்ட இரண்டு Vectors-ன் தொடர்புடைய Values-ஐ
+        கூட்டுவது Vector Addition ஆகும்.
+    </p>
+
+    <div class="math-example">
+        <h3>Example</h3>
+        <p>A = [2, 4]</p>
+        <p>B = [3, 5]</p>
+        <p>A + B = [2 + 3, 4 + 5]</p>
+        <p>Answer = [5, 9]</p>
+    </div>
+
+    <h3>Vector Subtraction</h3>
+    <p>
+        இரண்டு Vectors-ன் தொடர்புடைய Values-ஐக் கழிப்பது
+        Vector Subtraction ஆகும்.
+    </p>
+
+    <div class="math-example">
+        <p>A = [8, 6]</p>
+        <p>B = [3, 2]</p>
+        <p>A - B = [8 - 3, 6 - 2]</p>
+        <p>Answer = [5, 4]</p>
+    </div>
+
+    <h3>Dot Product</h3>
+    <p>
+        இரண்டு Vectors-ன் தொடர்புடைய Values-ஐப் பெருக்கி,
+        கிடைக்கும் முடிவுகளை ஒன்றாகக் கூட்டுவது Dot Product ஆகும்.
+    </p>
+
+    <div class="math-example">
+        <h3>Step-by-Step Example</h3>
+        <p>A = [2, 3]</p>
+        <p>B = [4, 5]</p>
+        <p>Step 1: 2 × 4 = 8</p>
+        <p>Step 2: 3 × 5 = 15</p>
+        <p>Step 3: 8 + 15 = 23</p>
+        <p>Dot Product = 23</p>
+    </div>
+
+    <h3>Vectors in AI</h3>
+    <p>
+        NLP-ல் Words மற்றும் Sentences-ஐ Numerical Vectors-ஆக
+        மாற்றலாம். இதனால் கணினி அவற்றின் Mathematical
+        Relationships-ஐக் கணக்கிட முடியும்.
+    </p>
+
+    <div class="math-example">
+        <h3>Real-Life Example</h3>
+        <p>
+            ஒரு மாணவரின் Features:
+            Study Hours = 4, Attendance = 90, Practice Score = 80.
+        </p>
+        <p>Feature Vector = [4, 90, 80]</p>
+        <p>
+            இந்த Vector-ஐ ஒரு Machine Learning Model-க்கு
+            Input-ஆக வழங்க முடியும்.
+        </p>
+    </div>
+</section>
+
+
+<section class="math-topic">
+    <h2>9. Matrices</h2>
+
+    <h3>What is a Matrix?</h3>
+    <p>
+        Matrix என்பது Numbers அல்லது Values-ஐ Rows மற்றும் Columns
+        வடிவில் ஒழுங்காக அமைக்கும் Mathematical Structure ஆகும்.
+        பல Data Values-ஐ ஒரே இடத்தில் Represent செய்ய இது உதவுகிறது.
+    </p>
+
+    <div class="math-example">
+        <h3>Example Matrix</h3>
+        <p>[ 1   2   3 ]</p>
+        <p>[ 4   5   6 ]</p>
+        <p>இந்த Matrix-ல் 2 Rows மற்றும் 3 Columns உள்ளன.</p>
+        <p>அதன் Order = 2 × 3</p>
+    </div>
+
+    <h3>Rows and Columns</h3>
+    <p><b>Rows:</b> Matrix-ல் கிடைமட்டமாக அமைந்திருக்கும் Values.</p>
+    <p><b>Columns:</b> Matrix-ல் செங்குத்தாக அமைந்திருக்கும் Values.</p>
+
+    <h3>Types of Matrices</h3>
+
+    <p><b>1. Row Matrix:</b> ஒரே ஒரு Row கொண்ட Matrix.</p>
+    <div class="math-example">
+        <p>[1  2  3]</p>
+    </div>
+
+    <p><b>2. Column Matrix:</b> ஒரே ஒரு Column கொண்ட Matrix.</p>
+    <div class="math-example">
+        <p>[1]</p>
+        <p>[2]</p>
+        <p>[3]</p>
+    </div>
+
+    <p><b>3. Square Matrix:</b> Rows மற்றும் Columns எண்ணிக்கை சமமாக இருக்கும் Matrix.</p>
+    <div class="math-example">
+        <p>[1  2]</p>
+        <p>[3  4]</p>
+        <p>Order = 2 × 2</p>
+    </div>
+
+    <p><b>4. Identity Matrix:</b> Main Diagonal-ல் 1-களும்
+    மற்ற இடங்களில் 0-களும் இருக்கும் Square Matrix.</p>
+    <div class="math-example">
+        <p>[1  0]</p>
+        <p>[0  1]</p>
+    </div>
+
+    <h3>Matrix Addition</h3>
+    <p>
+        ஒரே Order கொண்ட இரண்டு Matrices-ன் தொடர்புடைய
+        Values-ஐக் கூட்டுவது Matrix Addition ஆகும்.
+    </p>
+
+    <div class="math-example">
+        <p>A = [1  2]    B = [3  4]</p>
+        <p>    [3  4]        [5  6]</p>
+        <p>A + B = [1+3   2+4]</p>
+        <p>       [3+5   4+6]</p>
+        <p>Answer = [4  6]</p>
+        <p>         [8  10]</p>
+    </div>
+
+    <h3>Matrix Multiplication</h3>
+    <p>
+        Matrix Multiplication செய்யும்போது முதல் Matrix-ன்
+        Columns எண்ணிக்கை இரண்டாவது Matrix-ன் Rows
+        எண்ணிக்கைக்குச் சமமாக இருக்க வேண்டும்.
+    </p>
+
+    <div class="math-example">
+        <h3>Example</h3>
+        <p>A = [1  2]</p>
+        <p>B = [3]</p>
+        <p>    [4]</p>
+        <p>A × B = (1 × 3) + (2 × 4)</p>
+        <p>       = 3 + 8</p>
+        <p>Answer = [11]</p>
+    </div>
+
+    <h3>Transpose of a Matrix</h3>
+    <p>
+        Matrix-ல் Rows-ஐ Columns-ஆகவும் Columns-ஐ Rows-ஆகவும்
+        மாற்றுவது Transpose எனப்படும்.
+    </p>
+
+    <div class="math-example">
+        <p>A = [1  2  3]</p>
+        <p>    [4  5  6]</p>
+        <p>Aᵀ = [1  4]</p>
+        <p>     [2  5]</p>
+        <p>     [3  6]</p>
+    </div>
+
+    <h3>Matrices in AI</h3>
+    <p>
+        Machine Learning-ல் Datasets-ஐ Matrix வடிவில் Represent
+        செய்யலாம். Deep Learning-ல் Neural Network Layers,
+        Weights மற்றும் Inputs ஆகியவற்றின் கணக்குகளில்
+        Matrix Operations அதிகமாகப் பயன்படுத்தப்படுகின்றன.
+    </p>
+
+    <div class="math-example">
+        <h3>Real-Life Example</h3>
+        <p>
+            மூன்று மாணவர்களின் Study Hours மற்றும் Test Scores
+            ஆகியவற்றை Matrix வடிவில் சேமிக்கலாம்.
+        </p>
+        <p>[2  70]</p>
+        <p>[4  85]</p>
+        <p>[5  90]</p>
+        <p>
+            இங்கே முதல் Column Study Hours; இரண்டாவது
+            Column Test Scores.
+        </p>
+    </div>
+</section>
+
+<!-- TOPIC 10 -->
+<section class="math-topic">
+    <h2>10. Matrix Operations</h2>
+
+    <h3>Introduction</h3>
+    <p>
+        Matrix Operations என்பது இரண்டு அல்லது அதற்கு மேற்பட்ட
+        Matrices மீது செய்யப்படும் Mathematical Calculations ஆகும்.
+        Machine Learning மற்றும் Deep Learning-ல் அதிக அளவிலான
+        Data-வை வேகமாக Process செய்ய Matrix Operations பயன்படுகின்றன.
+    </p>
+
+    <h3>1. Matrix Addition</h3>
+    <p>
+        இரண்டு Matrices-ன் ஒரே Position-ல் இருக்கும் Values-ஐக்
+        கூட்டுவது Matrix Addition எனப்படும். இரண்டு Matrices-க்கும்
+        ஒரே Order இருக்க வேண்டும்.
+    </p>
+    <div class="math-example">
+        <p>A = [1  2] &nbsp; B = [3  4]</p>
+        <p>    [3  4] &nbsp;     [5  6]</p>
+        <p>A + B = [1+3  2+4]</p>
+        <p>         [3+5  4+6]</p>
+        <p>Answer = [4  6]</p>
+        <p>          [8  10]</p>
+    </div>
+
+    <h3>2. Matrix Subtraction</h3>
+    <p>
+        ஒரே Order கொண்ட Matrices-ன் தொடர்புடைய Values-ஐக்
+        கழிப்பது Matrix Subtraction ஆகும்.
+    </p>
+    <div class="math-example">
+        <p>A = [8  7] &nbsp; B = [3  2]</p>
+        <p>    [6  5] &nbsp;     [1  4]</p>
+        <p>A - B = [8-3  7-2]</p>
+        <p>         [6-1  5-4]</p>
+        <p>Answer = [5  5]</p>
+        <p>          [5  1]</p>
+    </div>
+
+    <h3>3. Scalar Multiplication</h3>
+    <p>
+        ஒரு Matrix-ல் உள்ள ஒவ்வொரு Value-வையும் ஒரே எண்ணால்
+        பெருக்குவது Scalar Multiplication எனப்படும்.
+    </p>
+    <div class="math-example">
+        <p>A = [1  2]</p>
+        <p>    [3  4]</p>
+        <p>2A = [2×1  2×2]</p>
+        <p>     [2×3  2×4]</p>
+        <p>Answer = [2  4]</p>
+        <p>          [6  8]</p>
+    </div>
+
+    <h3>4. Matrix Multiplication</h3>
+    <p>
+        Matrix Multiplication-ல் முதல் Matrix-ன் ஒவ்வொரு Row-வும்
+        இரண்டாவது Matrix-ன் ஒவ்வொரு Column-உடனும் கணக்கிடப்படும்.
+        முதல் Matrix-ன் Columns எண்ணிக்கையும் இரண்டாவது Matrix-ன்
+        Rows எண்ணிக்கையும் சமமாக இருக்க வேண்டும்.
+    </p>
+    <div class="math-example">
+        <p>A = [1  2]</p>
+        <p>B = [3]</p>
+        <p>    [4]</p>
+        <p>A × B = (1×3) + (2×4)</p>
+        <p>       = 3 + 8</p>
+        <p>Answer = [11]</p>
+    </div>
+
+    <h3>5. Transpose</h3>
+    <p>
+        ஒரு Matrix-ன் Rows-ஐ Columns-ஆகவும் Columns-ஐ Rows-ஆகவும்
+        மாற்றுவது Transpose எனப்படும். இதைக் குறிக்க Aᵀ என்று எழுதுவோம்.
+    </p>
+    <div class="math-example">
+        <p>A = [1  2  3]</p>
+        <p>    [4  5  6]</p>
+        <p>Aᵀ = [1  4]</p>
+        <p>     [2  5]</p>
+        <p>     [3  6]</p>
+    </div>
+
+    <h3>6. Determinant</h3>
+    <p>
+        Square Matrix-க்கு ஒரு குறிப்பிட்ட Numerical Value-ஐ
+        வழங்கும் கணக்கே Determinant ஆகும். 2 × 2 Matrix-க்கு
+        இதன் Formula ad - bc ஆகும்.
+    </p>
+    <div class="math-example">
+        <p>A = [2  3]</p>
+        <p>    [1  4]</p>
+        <p>Det(A) = (2×4) - (3×1)</p>
+        <p>        = 8 - 3</p>
+        <p>Answer = 5</p>
+    </div>
+
+    <h3>7. Inverse Matrix</h3>
+    <p>
+        ஒரு Square Matrix-ஐ அதன் Inverse Matrix-உடன் பெருக்கினால்
+        Identity Matrix கிடைக்கும். Inverse Matrix இருப்பதற்கு
+        அதன் Determinant பூஜ்ஜியமாக இருக்கக்கூடாது.
+    </p>
+    <div class="math-example">
+        <p>2 × 2 Matrix A = [a  b]</p>
+        <p>                  [c  d]</p>
+        <p>Inverse Formula:</p>
+        <p>A⁻¹ = 1/(ad-bc) × [d  -b]</p>
+        <p>                     [-c  a]</p>
+    </div>
+
+    <h3>Matrix Operations in AI</h3>
+    <p>
+        Neural Networks-ல் பல Inputs மற்றும் Weights ஒன்றாகக்
+        கணக்கிடப்படுகின்றன. Matrix Multiplication மூலம்
+        பல Neurons-க்கான Calculations-ஐ ஒரே செயல்முறையில்
+        செய்ய முடியும்.
+    </p>
+    <div class="math-example">
+        <h3>Real-Life Example</h3>
+        <p>
+            ஒரு Image பல Pixels-ஐக் கொண்டுள்ளது. அந்த Pixels-ன்
+            Numerical Values-ஐ Matrix வடிவில் Represent செய்யலாம்.
+            Computer Vision Systems இந்த Values-ஐ Process செய்கின்றன.
+        </p>
+    </div>
+</section>
+
+
+<!-- TOPIC 11 -->
+<section class="math-topic">
+    <h2>11. Calculus</h2>
+
+    <h3>What is Calculus?</h3>
+    <p>
+        Calculus என்பது ஒரு Quantity எவ்வாறு மாறுகிறது,
+        ஒரு Function-ன் மதிப்பு எவ்வாறு அதிகரிக்கிறது அல்லது
+        குறைகிறது என்பதைப் படிக்கும் Mathematics பிரிவு ஆகும்.
+    </p>
+    <p>
+        Calculus-ல் இரண்டு முக்கியப் பகுதிகள் உள்ளன:
+        Differential Calculus மற்றும் Integral Calculus.
+        Machine Learning Models-ன் Training செயல்முறையில்
+        Differential Calculus மிகவும் முக்கியமானது.
+    </p>
+
+    <h3>1. Differential Calculus</h3>
+    <p>
+        ஒரு Function-ன் மதிப்பு மாறும்போது அதன் Rate of Change
+        என்ன என்பதை Differential Calculus மூலம் அறியலாம்.
+        Derivatives இதன் முக்கியமான கருத்தாகும்.
+    </p>
+    <div class="math-example">
+        <p>Function: f(x) = x²</p>
+        <p>x = 2 எனில் f(2) = 4</p>
+        <p>இந்த Function-ன் Derivative: f'(x) = 2x</p>
+        <p>x = 2 எனில் f'(2) = 4</p>
+    </div>
+
+    <h3>2. Integral Calculus</h3>
+    <p>
+        Integral Calculus என்பது சிறிய அளவிலான மாற்றங்களை
+        ஒன்றாகச் சேர்த்து Total Value அல்லது Area போன்றவற்றைக்
+        கணக்கிட உதவும் Mathematics பிரிவு ஆகும்.
+    </p>
+    <div class="math-example">
+        <p>Example: ∫ 2x dx = x² + C</p>
+        <p>
+            இங்கே C என்பது Integration Constant.
+            Integration என்பது Differentiation-க்கு
+            தொடர்புடைய எதிர்மறையான செயல்முறை.
+        </p>
+    </div>
+
+    <h3>3. Limits</h3>
+    <p>
+        ஒரு Variable ஒரு குறிப்பிட்ட மதிப்பை நெருங்கும்போது
+        Function எந்த மதிப்பை நெருங்குகிறது என்பதை Limits
+        மூலம் படிக்கிறோம்.
+    </p>
+    <div class="math-example">
+        <p>lim (x → 2) x² = 4</p>
+        <p>x, 2-ஐ நெருங்கும்போது x², 4-ஐ நெருங்குகிறது.</p>
+    </div>
+
+    <h3>Why is Calculus Important in AI?</h3>
+    <ul>
+        <li>Machine Learning Model-ன் Error-ஐக் குறைக்க உதவுகிறது.</li>
+        <li>Neural Network Training-ல் பயன்படுகிறது.</li>
+        <li>Gradient Descent-ன் அடிப்படையைப் புரிய உதவுகிறது.</li>
+        <li>Model Parameters எவ்வாறு மாற வேண்டும் என்பதை அறிய உதவுகிறது.</li>
+    </ul>
+
+    <div class="math-example">
+        <h3>Real-Life Example</h3>
+        <p>
+            ஒரு AI Model முதலில் தவறான Prediction கொடுக்கலாம்.
+            Training செய்யும்போது அதன் Error எவ்வாறு மாறுகிறது
+            என்பதை Calculus சார்ந்த கருத்துகள் மூலம் கணக்கிட்டு
+            Model-ஐ மேம்படுத்தலாம்.
+        </p>
+    </div>
+</section>
+
+
+<!-- TOPIC 12 -->
+<section class="math-topic">
+    <h2>12. Derivatives</h2>
+
+    <h3>What is a Derivative?</h3>
+    <p>
+        Derivative என்பது ஒரு Function-ன் மதிப்பு எவ்வளவு வேகமாக
+        மாறுகிறது என்பதை அளவிடும் Mathematical Concept ஆகும்.
+        இது Rate of Change என்றும் அழைக்கப்படுகிறது.
+    </p>
+    <p>
+        உதாரணமாக, ஒரு வாகனத்தின் Position நேரத்திற்கு ஏற்ப
+        மாறும்போது அதன் Derivative வேகத்தைக் குறிக்கிறது.
+    </p>
+
+    <h3>Basic Derivative Rules</h3>
+
+    <p><b>1. Constant Rule:</b> ஒரு Constant-ன் Derivative பூஜ்ஜியம்.</p>
+    <div class="math-example">
+        <p>f(x) = 5</p>
+        <p>f'(x) = 0</p>
+    </div>
+
+    <p><b>2. Power Rule:</b> xⁿ-ன் Derivative = n × xⁿ⁻¹.</p>
+    <div class="math-example">
+        <p>f(x) = x³</p>
+        <p>f'(x) = 3x²</p>
+    </div>
+
+    <p><b>3. Sum Rule:</b> இரண்டு Functions-ன் கூட்டுத்தொகையின்
+    Derivative என்பது அவற்றின் Derivatives-ன் கூட்டுத்தொகை.</p>
+    <div class="math-example">
+        <p>f(x) = x² + x</p>
+        <p>f'(x) = 2x + 1</p>
+    </div>
+
+    <h3>Step-by-Step Derivative Example</h3>
+    <div class="math-example">
+        <p>Given: f(x) = 3x² + 2x + 5</p>
+        <p>Step 1: 3x²-ன் Derivative = 6x</p>
+        <p>Step 2: 2x-ன் Derivative = 2</p>
+        <p>Step 3: 5-ன் Derivative = 0</p>
+        <p>Final Answer: f'(x) = 6x + 2</p>
+    </div>
+
+    <h3>Derivative and Slope</h3>
+    <p>
+        Graph-ல் ஒரு குறிப்பிட்ட புள்ளியில் Function-ன்
+        Instantaneous Rate of Change-ஐ Derivative காட்டுகிறது.
+        அந்தப் புள்ளியில் வரையப்படும் Tangent Line-ன் Slope
+        இதன் மூலம் அறியப்படுகிறது.
+    </p>
+
+    <h3>Derivatives in AI</h3>
+    <p>
+        Machine Learning-ல் Loss Function-ன் Derivative மூலம்
+        Model Parameters மாற்றப்பட வேண்டிய திசையை அறியலாம்.
+        Neural Networks-ல் Backpropagation செய்ய Derivatives
+        மிகவும் முக்கியமானவை.
+    </p>
+
+    <div class="math-example">
+        <h3>AI Example</h3>
+        <p>Loss Function: L(w) = w²</p>
+        <p>Derivative: dL/dw = 2w</p>
+        <p>w = 3 எனில் Derivative = 2 × 3 = 6</p>
+        <p>
+            இந்த 6 என்பது அந்தப் புள்ளியில் Loss Function
+            எவ்வாறு மாறுகிறது என்பதைக் காட்டுகிறது.
+        </p>
+    </div>
+</section>
+
+
+<!-- TOPIC 13 -->
+<section class="math-topic">
+    <h2>13. Gradients and Gradient Descent</h2>
+
+    <h3>What is a Gradient?</h3>
+    <p>
+        ஒரு Function பல Variables-ஐக் கொண்டிருக்கும்போது,
+        ஒவ்வொரு Variable-ஐப் பொறுத்தும் அதன் Rate of Change
+        என்ன என்பதை Gradients மூலம் அறியலாம்.
+    </p>
+    <p>
+        Gradient என்பது Partial Derivatives-ன் தொகுப்பாகும்.
+        இது Function எந்தத் திசையில் அதிகரிக்கிறது என்பதை
+        கணித ரீதியாகக் காட்டுகிறது.
+    </p>
+
+    <div class="math-example">
+        <h3>Example</h3>
+        <p>f(x,y) = x² + y²</p>
+        <p>∂f/∂x = 2x</p>
+        <p>∂f/∂y = 2y</p>
+        <p>Gradient = [2x, 2y]</p>
+        <p>x = 2, y = 3 எனில் Gradient = [4, 6]</p>
+    </div>
+
+    <h3>What is Gradient Descent?</h3>
+    <p>
+        Gradient Descent என்பது ஒரு Model-ன் Loss அல்லது Error-ஐக்
+        குறைக்க உதவும் Optimization Algorithm ஆகும்.
+        இது Gradient-ஐப் பயன்படுத்தி Model Parameters-ஐ
+        படிப்படியாக மாற்றுகிறது.
+    </p>
+
+    <h3>Gradient Descent Formula</h3>
+    <div class="math-example">
+        <p>New Weight = Old Weight - Learning Rate × Gradient</p>
+        <p>w(new) = w(old) - α × gradient</p>
+        <p>α என்பது Learning Rate.</p>
+    </div>
+
+    <h3>Step-by-Step Example</h3>
+    <div class="math-example">
+        <p>Old Weight = 10</p>
+        <p>Learning Rate = 0.1</p>
+        <p>Gradient = 4</p>
+        <p>New Weight = 10 - (0.1 × 4)</p>
+        <p>New Weight = 10 - 0.4</p>
+        <p>Answer = 9.6</p>
+    </div>
+
+    <h3>What is Learning Rate?</h3>
+    <p>
+        Learning Rate என்பது ஒவ்வொரு Training Step-லும்
+        Model Parameters எவ்வளவு மாற்றப்பட வேண்டும் என்பதை
+        நிர்ணயிக்கும் Value ஆகும்.
+    </p>
+    <ul>
+        <li>மிக அதிக Learning Rate இருந்தால் Training சரியாக அமையாமல் போகலாம்.</li>
+        <li>மிகக் குறைந்த Learning Rate இருந்தால் Training மெதுவாகலாம்.</li>
+        <li>சரியான Learning Rate Model Training-க்கு உதவும்.</li>
+    </ul>
+
+    <h3>Types of Gradient Descent</h3>
+    <p><b>1. Batch Gradient Descent:</b> ஒவ்வொரு Update-க்கும் முழு Training Dataset-ஐப் பயன்படுத்தும்.</p>
+    <p><b>2. Stochastic Gradient Descent:</b> ஒவ்வொரு Update-க்கும் ஒரு Training Example-ஐப் பயன்படுத்தும்.</p>
+    <p><b>3. Mini-Batch Gradient Descent:</b> சிறிய Data Groups-ஐப் பயன்படுத்தி Updates செய்யும்.</p>
+
+    <h3>Gradient Descent in Deep Learning</h3>
+    <p>
+        Neural Network Training-ல் Loss Function கணக்கிடப்படுகிறது.
+        Backpropagation மூலம் Gradients பெறப்படுகின்றன.
+        Gradient Descent அந்த Gradients-ஐப் பயன்படுத்தி
+        Weights மற்றும் Biases-ஐ Update செய்கிறது.
+    </p>
+</section>
+
+
+<!-- TOPIC 14 -->
+<section class="math-topic">
+    <h2>14. Probability</h2>
+
+    <h3>What is Probability?</h3>
+    <p>
+        Probability என்பது ஒரு நிகழ்வு நடைபெறுவதற்கான வாய்ப்பை
+        0 முதல் 1 வரையிலான மதிப்பில் அளவிடும் Mathematics பிரிவு ஆகும்.
+        0 என்றால் நிகழ்வு நடைபெற வாய்ப்பில்லை; 1 என்றால்
+        நிகழ்வு நிச்சயமாக நடைபெறும்.
+    </p>
+
+    <h3>Probability Formula</h3>
+    <div class="math-example">
+        <p>Probability = Favorable Outcomes / Total Outcomes</p>
+    </div>
+
+    <h3>Step-by-Step Example</h3>
+    <div class="math-example">
+        <p>ஒரு சாதாரண Dice-ல் 6 பக்கங்கள் உள்ளன.</p>
+        <p>Even Number வரக்கூடிய மதிப்புகள் = 2, 4, 6</p>
+        <p>Favorable Outcomes = 3</p>
+        <p>Total Outcomes = 6</p>
+        <p>P(Even) = 3/6 = 1/2 = 0.5</p>
+        <p>Probability = 50%</p>
+    </div>
+
+    <h3>Types of Probability</h3>
+
+    <p><b>1. Theoretical Probability:</b> கணித விதிகளைப் பயன்படுத்தி
+    கணக்கிடப்படும் Probability.</p>
+
+    <p><b>2. Experimental Probability:</b> ஒரு நிகழ்வை பலமுறை
+    செய்து கிடைக்கும் முடிவுகளின் அடிப்படையில் கணக்கிடப்படும் Probability.</p>
+
+    <p><b>3. Conditional Probability:</b> ஒரு நிகழ்வு ஏற்கெனவே
+    நடந்திருக்கிறது என்ற நிபந்தனையின் அடிப்படையில் மற்றொரு
+    நிகழ்வின் Probability-ஐக் கணக்கிடுவது.</p>
+
+    <div class="math-example">
+        <h3>Conditional Probability Formula</h3>
+        <p>P(A | B) = P(A ∩ B) / P(B)</p>
+        <p>
+            P(A | B) என்பது B நிகழ்ந்திருக்கும்போது A நிகழ்வதற்கான
+            Probability ஆகும்; P(B) பூஜ்ஜியமாக இருக்கக்கூடாது.
+        </p>
+    </div>
+
+    <h3>Bayes' Theorem</h3>
+    <p>
+        புதிய தகவல் கிடைத்த பிறகு ஒரு நிகழ்வின் Probability-ஐ
+        புதுப்பிக்க Bayes' Theorem பயன்படுகிறது.
+    </p>
+    <div class="math-example">
+        <p>P(A | B) = [P(B | A) × P(A)] / P(B)</p>
+    </div>
+
+    <h3>Probability in AI</h3>
+    <ul>
+        <li>Spam Email Detection.</li>
+        <li>Weather Prediction.</li>
+        <li>Speech Recognition.</li>
+        <li>Recommendation Systems.</li>
+        <li>Uncertainty Estimation.</li>
+    </ul>
+
+    <div class="math-example">
+        <h3>AI Example</h3>
+        <p>
+            ஒரு Email Spam ஆக இருப்பதற்கான Probability 0.9 என
+            ஒரு Model கணித்தால், அந்த Email Spam ஆக இருக்கலாம்
+            என்ற அதிகமான மதிப்பீட்டை Model வழங்கியுள்ளது.
+            இது உறுதியான முடிவு அல்ல; Model-ன் Probability Estimate.
+        </p>
+    </div>
+</section>
+
+
+<!-- TOPIC 15 -->
+<section class="math-topic">
+    <h2>15. Statistics</h2>
+
+    <h3>What is Statistics?</h3>
+    <p>
+        Statistics என்பது Data-வைச் சேகரித்தல், ஒழுங்குபடுத்துதல்,
+        பகுப்பாய்வு செய்தல் மற்றும் அதன் அடிப்படையில் முடிவுகளை
+        புரிந்துகொள்ளுதல் ஆகியவற்றைப் படிக்கும் Mathematics பிரிவு ஆகும்.
+    </p>
+
+    <p>
+        AI Systems அதிக அளவிலான Data-வைப் பயன்படுத்துகின்றன.
+        அந்த Data-வில் உள்ள Patterns, Trends மற்றும் Differences-ஐ
+        புரிந்துகொள்ள Statistics உதவுகிறது.
+    </p>
+
+    <h3>1. Population</h3>
+    <p>
+        ஒரு ஆய்வில் ஆராய விரும்பும் முழு குழுவும் Population எனப்படும்.
+    </p>
+    <div class="math-example">
+        <p>Example: ஒரு கல்லூரியில் உள்ள அனைத்து மாணவர்களும்.</p>
+    </div>
+
+    <h3>2. Sample</h3>
+    <p>
+        முழு Population-லிருந்து தேர்ந்தெடுக்கப்படும் ஒரு சிறிய
+        பகுதி Sample எனப்படும்.
+    </p>
+    <div class="math-example">
+        <p>Example: அந்தக் கல்லூரியில் தேர்ந்தெடுக்கப்பட்ட 100 மாணவர்கள்.</p>
+    </div>
+
+    <h3>3. Data Collection</h3>
+    <p>
+        ஒரு குறிப்பிட்ட நோக்கத்திற்காக தகவல்களைச் சேகரிப்பது
+        Data Collection ஆகும். Surveys, Measurements மற்றும்
+        Records போன்றவை Data Sources ஆக இருக்கலாம்.
+    </p>
+
+    <h3>4. Data Distribution</h3>
+    <p>
+        Data Values எவ்வாறு பரவியுள்ளன என்பதை Data Distribution
+        காட்டுகிறது. இதன் மூலம் Values அதிகமாகக் காணப்படும்
+        பகுதிகளையும் அவற்றின் பரவலையும் புரிந்துகொள்ளலாம்.
+    </p>
+
+    <h3>5. Variance</h3>
+    <p>
+        Data Values அவற்றின் Mean-ஐச் சுற்றி எவ்வளவு பரவியுள்ளன
+        என்பதை Variance அளவிடுகிறது.
+    </p>
+    <div class="math-example">
+        <p>Population Variance Formula:</p>
+        <p>σ² = Σ(x - μ)² / N</p>
+        <p>μ = Mean; N = Number of Values.</p>
+    </div>
+
+    <h3>6. Standard Deviation</h3>
+    <p>
+        Standard Deviation என்பது Variance-ன் Square Root ஆகும்.
+        Data Values Mean-இலிருந்து பொதுவாக எவ்வளவு விலகியுள்ளன
+        என்பதைப் புரிந்துகொள்ள உதவுகிறது.
+    </p>
+    <div class="math-example">
+        <p>Standard Deviation = √Variance</p>
+    </div>
+
+    <h3>Statistics in AI</h3>
+    <p>
+        AI-ல் Data Quality-ஐ ஆய்வு செய்யவும், Missing Values-ஐப்
+        புரிந்துகொள்ளவும், Model Performance-ஐ மதிப்பிடவும்
+        Statistics பயன்படுகிறது.
+    </p>
+
+    <div class="math-example">
+        <h3>Real-Life Example</h3>
+        <p>
+            ஒரு மாணவரின் ஐந்து தேர்வு மதிப்பெண்களைப் பயன்படுத்தி
+            Average, Variance மற்றும் Standard Deviation கணக்கிடலாம்.
+            இதன் மூலம் மதிப்பெண்களின் பொதுவான நிலை மற்றும் பரவலை
+            புரிந்துகொள்ள முடியும்.
+        </p>
+    </div>
+</section>
+
+
+<!-- TOPIC 16 -->
+<section class="math-topic">
+    <h2>16. Mean, Median and Mode</h2>
+
+    <h3>Introduction</h3>
+    <p>
+        Mean, Median மற்றும் Mode ஆகியவை Measures of Central
+        Tendency எனப்படும். ஒரு Data Set-ன் மையப் போக்கை
+        அல்லது பொதுவான மதிப்பைச் சுருக்கமாகப் புரிந்துகொள்ள
+        இவை உதவுகின்றன.
+    </p>
+
+    <h3>1. Mean (Average)</h3>
+    <p>
+        அனைத்து Values-ஐயும் கூட்டி, மொத்த Values எண்ணிக்கையால்
+        வகுத்தால் கிடைப்பது Mean ஆகும்.
+    </p>
+    <div class="math-example">
+        <p>Data: 10, 20, 30, 40, 50</p>
+        <p>Step 1: Total = 10 + 20 + 30 + 40 + 50 = 150</p>
+        <p>Step 2: Number of Values = 5</p>
+        <p>Step 3: Mean = 150 / 5</p>
+        <p>Answer = 30</p>
+    </div>
+
+    <h3>2. Median</h3>
+    <p>
+        Data Values-ஐ சிறியது முதல் பெரியது வரை வரிசைப்படுத்திய
+        பிறகு நடுவில் இருக்கும் மதிப்பு Median எனப்படும்.
+        Values எண்ணிக்கை Even ஆக இருந்தால் நடுவிலுள்ள
+        இரண்டு Values-ன் Average எடுக்க வேண்டும்.
+    </p>
+    <div class="math-example">
+        <h3>Odd Number of Values</h3>
+        <p>Data: 10, 20, 30, 40, 50</p>
+        <p>Middle Value = 30</p>
+        <p>Median = 30</p>
+    </div>
+    <div class="math-example">
+        <h3>Even Number of Values</h3>
+        <p>Data: 10, 20, 30, 40</p>
+        <p>Middle Values = 20, 30</p>
+        <p>Median = (20 + 30) / 2</p>
+        <p>Answer = 25</p>
+    </div>
+
+    <h3>3. Mode</h3>
+    <p>
+        ஒரு Data Set-ல் அதிகமுறை தோன்றும் Value Mode எனப்படும்.
+    </p>
+    <div class="math-example">
+        <p>Data: 10, 20, 20, 30, 40</p>
+        <p>20 இரண்டு முறை வருகிறது.</p>
+        <p>Mode = 20</p>
+    </div>
+
+    <h3>Comparison</h3>
+    <div class="math-example">
+        <p>Data: 10, 20, 20, 30, 40</p>
+        <p>Mean = 120 / 5 = 24</p>
+        <p>Median = 20</p>
+        <p>Mode = 20</p>
+    </div>
+
+    <h3>When to Use Each Measure?</h3>
+    <ul>
+        <li>Mean – பொதுவான Average அறிய.</li>
+        <li>Median – மிக அதிகமான அல்லது குறைவான Values உள்ள Data-வில் மைய மதிப்பைக் காண.</li>
+        <li>Mode – அதிகம் தோன்றும் Value அல்லது Category-ஐக் கண்டறிய.</li>
+    </ul>
+
+    <h3>Mean, Median and Mode in AI</h3>
+    <p>
+        Data Preprocessing செய்யும்போது Missing Values-ஐ நிரப்ப
+        Mean அல்லது Median பயன்படுத்தப்படலாம். Categorical Data-வில்
+        Mode பயன்படலாம். ஆனால் எந்த முறையைத் தேர்வு செய்வது என்பது
+        Data-வின் தன்மையைப் பொறுத்தது.
+    </p>
+</section>
+
+
+<!-- TOPIC 17 -->
+<section class="math-topic">
+    <h2>17. Mathematical Optimization</h2>
+
+    <h3>What is Optimization?</h3>
+    <p>
+        ஒரு குறிப்பிட்ட நோக்கத்திற்கான சிறந்த முடிவைக் கண்டுபிடிப்பதே
+        Optimization ஆகும். AI மற்றும் Machine Learning-ல்
+        ஒரு Model-ன் Loss அல்லது Error-ஐக் குறைப்பது முக்கியமான
+        Optimization Goal ஆகும்.
+    </p>
+
+    <h3>Objective Function</h3>
+    <p>
+        Optimization செய்ய வேண்டிய இலக்கை கணித வடிவில்
+        குறிப்பிடும் Function Objective Function எனப்படும்.
+        இது Minimize அல்லது Maximize செய்யப்படலாம்.
+    </p>
+
+    <div class="math-example">
+        <p>Example: f(x) = (x - 3)²</p>
+        <p>x = 3 எனில் f(3) = (3 - 3)² = 0</p>
+        <p>இதன் Minimum Value = 0</p>
+    </div>
+
+    <h3>Minimization</h3>
+    <p>
+        ஒரு Function-ன் மதிப்பை முடிந்தவரை குறைப்பது
+        Minimization ஆகும். Machine Learning-ல் Loss Function-ஐ
+        குறைப்பது இதற்கு ஒரு உதாரணம்.
+    </p>
+
+    <h3>Maximization</h3>
+    <p>
+        ஒரு Function-ன் மதிப்பை முடிந்தவரை அதிகரிப்பது
+        Maximization ஆகும். சில AI Problems-ல் Reward அல்லது
+        Performance-ஐ அதிகரிப்பதே இலக்காக இருக்கும்.
+    </p>
+
+    <h3>Local Minimum and Global Minimum</h3>
+    <p>
+        <b>Local Minimum:</b> அருகிலுள்ள பகுதிக்குள் குறைந்த
+        மதிப்பைக் கொண்ட புள்ளி.
+    </p>
+    <p>
+        <b>Global Minimum:</b> முழு Function-ல் கிடைக்கும்
+        மிகக் குறைந்த மதிப்பைக் கொண்ட புள்ளி.
+    </p>
+
+    <h3>Optimization Algorithms</h3>
+    <ul>
+        <li>Gradient Descent</li>
+        <li>Stochastic Gradient Descent</li>
+        <li>Adam Optimizer</li>
+        <li>RMSprop</li>
+    </ul>
+
+    <h3>Learning Rate and Optimization</h3>
+    <p>
+        Learning Rate என்பது ஒவ்வொரு Update-லும் Model எவ்வளவு
+        மாற்றம் செய்ய வேண்டும் என்பதை நிர்ணயிக்கிறது.
+        சரியான Learning Rate Training-ஐச் சிறப்பாகச் செய்ய உதவும்.
+    </p>
+
+    <div class="math-example">
+        <h3>Simple Example</h3>
+        <p>Old Weight = 5</p>
+        <p>Learning Rate = 0.1</p>
+        <p>Gradient = 2</p>
+        <p>New Weight = 5 - (0.1 × 2)</p>
+        <p>New Weight = 4.8</p>
+    </div>
+
+    <h3>Optimization in AI</h3>
+    <p>
+        Neural Network Training-ல் பல Weights மற்றும் Biases
+        உள்ளன. Optimization Algorithms அவற்றைச் சரிசெய்து
+        Training Data-வில் Model-ன் Loss-ஐக் குறைக்க உதவுகின்றன.
+        ஆனால் புதிய Data-விலும் Model நன்றாகச் செயல்படுகிறதா
+        என்பதைத் தனியாகச் சோதிக்க வேண்டும்.
+    </p>
+</section>
+
+
+<!-- TOPIC 18 -->
+<section class="math-topic">
+    <h2>18. Mathematics in Machine Learning and Deep Learning</h2>
+
+    <h3>Introduction</h3>
+    <p>
+        Mathematics என்பது Machine Learning மற்றும் Deep Learning-ன்
+        அடிப்படை அறிவியல் கருவிகளில் ஒன்று. Data-வை Represent செய்வது,
+        Model Predictions கணக்கிடுவது, Error-ஐ அளவிடுவது மற்றும்
+        Training செய்யும்போது Parameters-ஐ Update செய்வது போன்ற
+        செயல்களில் Mathematics பயன்படுகிறது.
+    </p>
+
+    <h3>1. Mathematics in Machine Learning</h3>
+    <p>
+        Machine Learning Model-க்கு Input Data வழங்கப்படுகிறது.
+        Model ஒரு Mathematical Relationship-ஐக் கற்றுக்கொண்டு
+        புதிய Input-களுக்கு Prediction உருவாக்குகிறது.
+    </p>
+
+    <div class="math-example">
+        <h3>Linear Regression Example</h3>
+        <p>Formula: y = mx + b</p>
+        <p>m = 2, x = 5, b = 3</p>
+        <p>y = (2 × 5) + 3</p>
+        <p>Predicted Output = 13</p>
+        <p>
+            இது Input மற்றும் Output இடையிலான Linear
+            Relationship-ஐக் காட்டும் எளிய Model.
+        </p>
+    </div>
+
+    <h3>2. Mathematics in Deep Learning</h3>
+    <p>
+        Deep Learning என்பது பல Layers கொண்ட Neural Networks-ஐப்
+        பயன்படுத்துகிறது. ஒவ்வொரு Layer-லும் Weights, Biases,
+        Matrix Operations மற்றும் Activation Functions போன்றவை
+        கணித அடிப்படையில் செயல்படுகின்றன.
+    </p>
+
+    <div class="math-example">
+        <h3>Simple Neuron Calculation</h3>
+        <p>Inputs: x1 = 2, x2 = 3</p>
+        <p>Weights: w1 = 4, w2 = 5</p>
+        <p>Bias = 1</p>
+        <p>Weighted Sum = (2 × 4) + (3 × 5) + 1</p>
+        <p>Weighted Sum = 8 + 15 + 1</p>
+        <p>Output Before Activation = 24</p>
+    </div>
+
+    <h3>3. Loss Function</h3>
+    <p>
+        Model Prediction மற்றும் Actual Value இடையிலான
+        வேறுபாட்டை அளவிட Loss Function பயன்படுகிறது.
+        Loss குறைவாக இருப்பது அந்த குறிப்பிட்ட Loss Measure-ல்
+        Prediction சிறப்பாக இருப்பதைக் குறிக்கலாம்.
+    </p>
+
+    <div class="math-example">
+        <h3>Mean Squared Error (MSE)</h3>
+        <p>MSE = Σ(y - ŷ)² / n</p>
+        <p>Actual Value = 10</p>
+        <p>Predicted Value = 8</p>
+        <p>Error = 10 - 8 = 2</p>
+        <p>Squared Error = 2² = 4</p>
+    </div>
+
+    <h3>4. Backpropagation</h3>
+    <p>
+        Neural Network-ன் Output-ல் கிடைக்கும் Error-ஐப் பயன்படுத்தி
+        Network-ன் Weights எவ்வாறு மாற்றப்பட வேண்டும் என்பதை
+        கணக்கிடும் செயல்முறை Backpropagation ஆகும்.
+        இதில் Chain Rule மற்றும் Derivatives பயன்படுத்தப்படுகின்றன.
+    </p>
+
+    <h3>5. Probability in Machine Learning</h3>
+    <p>
+        சில Machine Learning Models ஒரு குறிப்பிட்ட Class-க்கு
+        ஒரு Input சேர்ந்திருக்கக்கூடிய Probability-ஐ கணக்கிடுகின்றன.
+        Classification மற்றும் Uncertainty Estimation-ல்
+        Probability முக்கியமானது.
+    </p>
+
+    <h3>6. Statistics in Machine Learning</h3>
+    <p>
+        Statistics மூலம் Dataset-ன் Mean, Median, Variance,
+        Standard Deviation மற்றும் Distribution ஆகியவற்றை
+        ஆய்வு செய்யலாம். Model Evaluation-க்கும் இது உதவுகிறது.
+    </p>
+
+    <h3>7. Mathematics in AI Applications</h3>
+    <ul>
+        <li>Image Recognition – Linear Algebra மற்றும் Calculus.</li>
+        <li>Speech Recognition – Probability மற்றும் Statistics.</li>
+        <li>Recommendation Systems – Linear Algebra மற்றும் Statistics.</li>
+        <li>Language Models – Probability, Linear Algebra மற்றும் Calculus.</li>
+        <li>Robotics – Geometry, Linear Algebra மற்றும் Calculus.</li>
+    </ul>
+
+    <h3>Final Understanding</h3>
+    <div class="math-example">
+        <p><b>Linear Algebra:</b> Data மற்றும் Vectors-ஐக் கணக்கிட.</p>
+        <p><b>Calculus:</b> Rate of Change மற்றும் Derivatives புரிந்துகொள்ள.</p>
+        <p><b>Probability:</b> நிகழ்வுகளின் வாய்ப்பைக் கணக்கிட.</p>
+        <p><b>Statistics:</b> Data-வைப் பகுப்பாய்வு செய்ய.</p>
+        <p><b>Optimization:</b> Model Parameters-ஐ மேம்படுத்த.</p>
+        <p>
+            இவை அனைத்தும் சேர்ந்து AI மற்றும் Machine Learning
+            Systems எவ்வாறு செயல்படுகின்றன என்பதைப் புரிந்துகொள்ள உதவுகின்றன.
+        </p>
+    </div>
+</section>
+
+
+<section class="math-topic">
+    <h2>Mathematics for AI – Course Summary</h2>
+
+    <h3>What Have We Learned?</h3>
+    <p>
+        இந்த Course-ல் Artificial Intelligence-க்குத் தேவையான
+        முக்கியமான Mathematical Concepts-ஐப் பார்த்தோம்.
+    </p>
+
+    <ul>
+        <li>Basic Mathematics – அடிப்படைக் கணக்குகள்.</li>
+        <li>Algebra – Variables மற்றும் Equations.</li>
+        <li>Functions – Input மற்றும் Output Relationships.</li>
+        <li>Linear Algebra – Vectors மற்றும் Matrices.</li>
+        <li>Calculus – Rate of Change.</li>
+        <li>Derivatives – Function-ன் மாற்றம்.</li>
+        <li>Gradient Descent – Loss-ஐக் குறைத்தல்.</li>
+        <li>Probability – நிகழ்வுகளின் வாய்ப்பு.</li>
+        <li>Statistics – Data Analysis.</li>
+        <li>Optimization – சிறந்த Model Parameters கண்டறிதல்.</li>
+    </ul>
+
+    <h3>Important Mathematical Terms</h3>
+    <p><b>Scalar:</b> ஒரு தனி Numerical Value.</p>
+    <p><b>Vector:</b> வரிசைப்படுத்தப்பட்ட Numerical Values.</p>
+    <p><b>Matrix:</b> Rows மற்றும் Columns கொண்ட அமைப்பு.</p>
+    <p><b>Derivative:</b> Rate of Change.</p>
+    <p><b>Gradient:</b> பல Variables கொண்ட Function-ன் Partial Derivatives.</p>
+    <p><b>Probability:</b> நிகழ்வின் வாய்ப்பு.</p>
+    <p><b>Variance:</b> Data-வின் பரவலை அளவிடும் மதிப்பு.</p>
+    <p><b>Optimization:</b> சிறந்த முடிவைக் கண்டறியும் செயல்முறை.</p>
+</section>
+
+
+
+    </main>
+
+</body>
+</html>

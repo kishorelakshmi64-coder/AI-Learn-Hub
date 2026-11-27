@@ -1,0 +1,1913 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Vision - AI Learn Hub</title>
+    <link rel="stylesheet" href="../style.css">
+
+    <style>
+        .cv-page {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+            color: #e5e7eb;
+        }
+
+        .cv-hero {
+            text-align: center;
+            padding: 45px 20px;
+            border-radius: 18px;
+            background: linear-gradient(135deg, #172554, #312e81);
+            margin-bottom: 35px;
+        }
+
+        .cv-hero h1 {
+            color: #a5b4fc;
+            font-size: 36px;
+        }
+
+        .cv-topic {
+            background: #111827;
+            border: 1px solid #374151;
+            border-radius: 14px;
+            padding: 25px;
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+
+        .cv-topic h2 {
+            color: #a5b4fc;
+            margin-bottom: 15px;
+        }
+
+        .cv-topic h3 {
+            color: #c4b5fd;
+            margin-top: 20px;
+        }
+
+        .cv-topic pre {
+            background: #030712;
+            padding: 16px;
+            border-radius: 10px;
+            overflow-x: auto;
+            color: #86efac;
+        }
+
+        .cv-topic code {
+            font-family: Consolas, monospace;
+        }
+
+        .cv-example {
+            background: #1e293b;
+            padding: 15px;
+            border-left: 4px solid #818cf8;
+            border-radius: 8px;
+            margin-top: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="cv-page">
+
+    <section class="cv-hero">
+        <h1>Computer Vision</h1>
+        <p>Teach Computers to See and Understand Images</p>
+        <p>Learn how AI analyses images, videos and visual information.</p>
+    </section>
+
+    
+<!-- TOPIC 1: INTRODUCTION TO COMPUTER VISION -->
+<section class="cv-topic">
+    <h2>1. Introduction to Computer Vision</h2>
+
+    <h3>What is Computer Vision?</h3>
+    <p>
+        Computer Vision என்பது Artificial Intelligence-ன் ஒரு முக்கியமான field.
+        இது computers-க்கு images மற்றும் videos-ஐ பார்க்கவும்,
+        analyse செய்யவும், அவற்றில் உள்ள objects மற்றும் activities-ஐ
+        புரிந்துகொள்ளவும் உதவுகிறது.
+    </p>
+
+    <p>
+        மனிதர்கள் கண்களால் உலகத்தைப் பார்க்கிறார்கள். ஆனால் computer,
+        camera அல்லது image file மூலம் visual data-ஐப் பெற்று
+        algorithms மற்றும் AI models பயன்படுத்தி அதைப் புரிந்துகொள்கிறது.
+    </p>
+
+    <h3>How Does Computer Vision Work?</h3>
+    <ol>
+        <li><b>Image Acquisition:</b> Camera அல்லது image file மூலம் image பெறப்படுகிறது.</li>
+        <li><b>Preprocessing:</b> Image resize, noise reduction போன்ற processing செய்யப்படுகிறது.</li>
+        <li><b>Feature Extraction:</b> Edges, shapes, colors போன்ற features கண்டறியப்படுகின்றன.</li>
+        <li><b>Model Analysis:</b> AI model image-ல் உள்ள patterns-ஐ analyse செய்கிறது.</li>
+        <li><b>Prediction:</b> Object அல்லது image பற்றிய result வழங்கப்படுகிறது.</li>
+    </ol>
+
+    <div class="cv-example">
+        <b>Example:</b>
+        ஒரு cat image-ஐ computer-க்கு கொடுத்தால்,
+        அது image-ல் உள்ள patterns-ஐ analyse செய்து
+        "Cat" என்று identify செய்யலாம்.
+    </div>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Face recognition</li>
+        <li>Medical image analysis</li>
+        <li>Self-driving vehicle research</li>
+        <li>Security camera analysis</li>
+        <li>Industrial quality inspection</li>
+    </ul>
+
+    <h3>Challenges</h3>
+    <p>
+        Poor lighting, image quality, different angles, background objects
+        மற்றும் similar-looking objects ஆகியவை Computer Vision systems-க்கு
+        challenges ஆக இருக்கலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 2: DIGITAL IMAGE PROCESSING -->
+<section class="cv-topic">
+    <h2>2. Digital Image Processing</h2>
+
+    <h3>What is Digital Image Processing?</h3>
+    <p>
+        Digital Image Processing என்பது digital images-ஐ computer மூலம்
+        மாற்றுதல், மேம்படுத்துதல் மற்றும் analyse செய்தல் ஆகும்.
+        இது Computer Vision-ன் அடிப்படை பகுதிகளில் ஒன்று.
+    </p>
+
+    <h3>How is an Image Represented?</h3>
+    <p>
+        Computer ஒரு image-ஐ pixels எனப்படும் சிறிய elements-ஆகப் பிரித்து
+        சேமிக்கிறது. ஒவ்வொரு pixel-க்கும் ஒரு color அல்லது intensity value இருக்கும்.
+    </p>
+
+    <h3>Important Concepts</h3>
+    <ul>
+        <li><b>Pixel:</b> Digital image-ன் smallest picture element.</li>
+        <li><b>Resolution:</b> Image-ல் உள்ள pixel dimensions. உதாரணம்: 1920 × 1080.</li>
+        <li><b>Grayscale:</b> Black, white மற்றும் gray shades கொண்ட image.</li>
+        <li><b>RGB:</b> Red, Green, Blue color channels மூலம் உருவாக்கப்படும் image.</li>
+        <li><b>Contrast:</b> Image-ல் light மற்றும் dark பகுதிகளுக்கு இடையிலான வேறுபாடு.</li>
+    </ul>
+
+    <h3>Common Image Processing Operations</h3>
+    <ol>
+        <li>Resizing - image size மாற்றுதல்.</li>
+        <li>Cropping - தேவையான பகுதியை மட்டும் தேர்ந்தெடுத்தல்.</li>
+        <li>Blurring - image-ஐ smooth செய்தல்.</li>
+        <li>Sharpening - details தெளிவாகத் தெரியச் செய்தல்.</li>
+        <li>Thresholding - pixel values அடிப்படையில் image-ஐ பிரித்தல்.</li>
+    </ol>
+
+    <h3>Python Example</h3>
+    <p>OpenCV library பயன்படுத்தி image-ஐ grayscale-ஆக மாற்றலாம்.</p>
+
+    <pre><code>import cv2
+
+image = cv2.imread("sample.jpg")
+
+gray_image = cv2.cvtColor(
+    image,
+    cv2.COLOR_BGR2GRAY
+)
+
+cv2.imwrite("gray_image.jpg", gray_image)
+
+print("Image converted successfully")</code></pre>
+
+    <h3>Expected Output</h3>
+    <pre><code>Image converted successfully</code></pre>
+
+    <p>
+        இந்த code sample.jpg என்ற image-ஐ read செய்து grayscale-ஆக மாற்றி
+        gray_image.jpg என்ற பெயரில் save செய்கிறது.
+    </p>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Photo enhancement</li>
+        <li>Medical image processing</li>
+        <li>Document scanning</li>
+        <li>Satellite image analysis</li>
+    </ul>
+</section>
+
+<!-- TOPIC 3: IMAGE CLASSIFICATION -->
+<section class="cv-topic">
+    <h2>3. Image Classification</h2>
+
+    <h3>What is Image Classification?</h3>
+    <p>
+        Image Classification என்பது ஒரு image எந்த category அல்லது class-ஐ
+        சேர்ந்தது என்பதை AI model கண்டறியும் process ஆகும்.
+    </p>
+
+    <p>
+        Model-க்கு பல labelled images கொடுத்து train செய்கிறோம்.
+        அதன் மூலம் image-களில் உள்ள patterns-ஐ கற்றுக்கொண்டு
+        புதிய image-களுக்கு prediction வழங்குகிறது.
+    </p>
+
+    <h3>Example</h3>
+    <ul>
+        <li>Cat image → Cat</li>
+        <li>Dog image → Dog</li>
+        <li>Car image → Vehicle</li>
+        <li>Flower image → Flower</li>
+    </ul>
+
+    <h3>How Does It Work?</h3>
+    <ol>
+        <li>Training images collect செய்யப்படுகின்றன.</li>
+        <li>ஒவ்வொரு image-க்கும் correct label வழங்கப்படுகிறது.</li>
+        <li>Images preprocessing செய்யப்படுகின்றன.</li>
+        <li>AI model image patterns-ஐ கற்றுக்கொள்கிறது.</li>
+        <li>New image கொடுக்கும்போது அதன் class predict செய்யப்படுகிறது.</li>
+    </ol>
+
+    <h3>Python Example</h3>
+    <p>ஒரு trained image classification model பயன்படுத்தும் அடிப்படை உதாரணம்:</p>
+
+    <pre><code>from tensorflow.keras.applications.mobilenet_v2 import (
+    MobileNetV2,
+    preprocess_input,
+    decode_predictions
+)
+from tensorflow.keras.preprocessing import image
+import numpy as np
+
+model = MobileNetV2(weights="imagenet")
+
+img = image.load_img(
+    "sample.jpg",
+    target_size=(224, 224)
+)
+
+data = image.img_to_array(img)
+data = np.expand_dims(data, axis=0)
+data = preprocess_input(data)
+
+predictions = model.predict(data)
+
+results = decode_predictions(predictions, top=3)
+
+for result in results[0]:
+    print(result[1], result[2])</code></pre>
+
+    <h3>Explanation</h3>
+    <ul>
+        <li>MobileNetV2 ஒரு pre-trained image classification model.</li>
+        <li>Image 224 × 224 size-க்கு மாற்றப்படுகிறது.</li>
+        <li>Preprocessing model எதிர்பார்க்கும் format-ல் image-ஐ மாற்றுகிறது.</li>
+        <li>Model prediction வழங்குகிறது.</li>
+        <li>Top 3 predicted labels மற்றும் scores காட்டப்படுகின்றன.</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Plant identification</li>
+        <li>Animal classification</li>
+        <li>Medical image categories</li>
+        <li>Product categorization</li>
+    </ul>
+
+    <h3>Limitations</h3>
+    <p>
+        Training data-வில் இல்லாத objects, poor image quality மற்றும்
+        similar-looking categories காரணமாக தவறான predictions வரலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 4: OBJECT DETECTION -->
+<section class="cv-topic">
+    <h2>4. Object Detection</h2>
+
+    <h3>What is Object Detection?</h3>
+    <p>
+        Object Detection என்பது ஒரு image அல்லது video-வில் உள்ள objects
+        என்னென்ன என்பதை கண்டறிந்து, அவை இருக்கும் இடத்தையும் குறிப்பிடும்
+        Computer Vision task ஆகும்.
+    </p>
+
+    <h3>Image Classification vs Object Detection</h3>
+    <ul>
+        <li><b>Image Classification:</b> Image-ல் என்ன இருக்கிறது என்று கூறும்.</li>
+        <li><b>Object Detection:</b> என்ன இருக்கிறது, எங்கே இருக்கிறது என்றும் கூறும்.</li>
+    </ul>
+
+    <div class="cv-example">
+        <b>Example:</b>
+        ஒரு road image-ல் 2 cars மற்றும் 3 people இருந்தால்,
+        Object Detection ஒவ்வொரு object-ஐயும் identify செய்து
+        bounding boxes மூலம் அதன் location-ஐக் காட்டும்.
+    </div>
+
+    <h3>Important Concepts</h3>
+    <ul>
+        <li><b>Bounding Box:</b> Object இருக்கும் இடத்தைச் சுற்றி வரையப்படும் rectangle.</li>
+        <li><b>Class Label:</b> Detected object-ன் பெயர்.</li>
+        <li><b>Confidence Score:</b> Prediction மீது model கொண்டுள்ள confidence அளவு.</li>
+        <li><b>IoU:</b> Predicted box மற்றும் actual box இடையிலான overlap-ஐ அளவிடும் metric.</li>
+    </ul>
+
+    <h3>Popular Object Detection Models</h3>
+    <ul>
+        <li>YOLO</li>
+        <li>Faster R-CNN</li>
+        <li>SSD</li>
+        <li>RetinaNet</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Traffic monitoring</li>
+        <li>Retail product detection</li>
+        <li>Sports video analysis</li>
+        <li>Industrial inspection</li>
+    </ul>
+
+    <h3>Challenges</h3>
+    <p>
+        Overlapping objects, small objects, poor lighting மற்றும் crowded
+        scenes ஆகியவை detection accuracy-ஐ பாதிக்கலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 5: IMAGE SEGMENTATION -->
+<section class="cv-topic">
+    <h2>5. Image Segmentation</h2>
+
+    <h3>What is Image Segmentation?</h3>
+    <p>
+        Image Segmentation என்பது ஒரு image-ஐ தனித்தனி meaningful regions
+        அல்லது groups-ஆகப் பிரிக்கும் Computer Vision technique ஆகும்.
+    </p>
+
+    <p>
+        Object Detection ஒரு object இருக்கும் இடத்தை bounding box மூலம் காட்டும்.
+        Segmentation அதைவிடத் துல்லியமாக object-ன் ஒவ்வொரு pixel-ஐயும்
+        identify செய்ய உதவும்.
+    </p>
+
+    <h3>Types of Segmentation</h3>
+    <ul>
+        <li><b>Semantic Segmentation:</b> ஒரே category-ஐச் சேர்ந்த pixels-க்கு ஒரே class label வழங்கும்.</li>
+        <li><b>Instance Segmentation:</b> ஒரே category-ல் உள்ள ஒவ்வொரு object-ஐயும் தனித்தனியாக identify செய்யும்.</li>
+        <li><b>Panoptic Segmentation:</b> Semantic மற்றும் Instance Segmentation இரண்டையும் இணைக்கும்.</li>
+    </ul>
+
+    <h3>Example</h3>
+    <p>
+        ஒரு road image-ல் road, cars, trees மற்றும் people ஆகியவற்றை
+        தனித்தனி pixel regions-ஆகப் பிரிக்கலாம்.
+    </p>
+
+    <h3>Popular Models</h3>
+    <ul>
+        <li>U-Net</li>
+        <li>Mask R-CNN</li>
+        <li>DeepLab</li>
+        <li>Segment Anything Model (SAM)</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Medical image analysis</li>
+        <li>Satellite image analysis</li>
+        <li>Autonomous vehicle research</li>
+        <li>Background removal</li>
+    </ul>
+
+    <h3>Challenges</h3>
+    <p>
+        Pixel-level labelling-க்கு அதிகமான training data தேவைப்படலாம்.
+        Complex backgrounds மற்றும் object boundaries-ஐ துல்லியமாக
+        கண்டறிவதும் கடினமாக இருக்கலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 6: FACE DETECTION AND RECOGNITION -->
+<section class="cv-topic">
+    <h2>6. Face Detection and Face Recognition</h2>
+
+    <h3>What is Face Detection?</h3>
+    <p>
+        Face Detection என்பது image அல்லது video-வில் மனித முகம் இருக்கும்
+        இடத்தைக் கண்டறியும் Computer Vision task ஆகும்.
+    </p>
+
+    <h3>What is Face Recognition?</h3>
+    <p>
+        Face Recognition என்பது முகத்தின் visual features-ஐ analyse செய்து,
+        அனுமதிக்கப்பட்ட reference data-வுடன் ஒப்பிட்டு ஒருவரின் identity-ஐ
+        verify அல்லது identify செய்ய முயலும் technology ஆகும்.
+    </p>
+
+    <h3>Difference</h3>
+    <ul>
+        <li><b>Face Detection:</b> முகம் இருக்கிறதா? எங்கே இருக்கிறது?</li>
+        <li><b>Face Recognition:</b> Reference data-வுடன் ஒப்பிடும்போது இது யாருடைய முகம்?</li>
+    </ul>
+
+    <h3>How Does It Work?</h3>
+    <ol>
+        <li>Camera அல்லது image மூலம் face data பெறப்படுகிறது.</li>
+        <li>Face region கண்டறியப்படுகிறது.</li>
+        <li>Visual features extract செய்யப்படுகின்றன.</li>
+        <li>Recognition system reference data-வுடன் ஒப்பிடுகிறது.</li>
+        <li>System match result அல்லது uncertainty-ஐ வழங்குகிறது.</li>
+    </ol>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Photo organization</li>
+        <li>Device identity verification</li>
+        <li>Access management systems</li>
+        <li>Photo tagging features</li>
+    </ul>
+
+    <h3>Privacy and Limitations</h3>
+    <p>
+        Face data என்பது sensitive biometric information.
+        இதைப் பயன்படுத்தும்போது consent, privacy, data security மற்றும்
+        applicable laws ஆகியவற்றை மதிக்க வேண்டும்.
+    </p>
+    <p>
+        Lighting, camera angle, image quality மற்றும் training data bias
+        காரணமாக தவறான results கிடைக்கலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 7: CONVOLUTIONAL NEURAL NETWORK -->
+<section class="cv-topic">
+    <h2>7. Convolutional Neural Networks (CNN)</h2>
+
+    <h3>What is CNN?</h3>
+    <p>
+        Convolutional Neural Network (CNN) என்பது images போன்ற visual data-ஐ
+        analyse செய்யப் பயன்படும் Deep Learning neural network architecture ஆகும்.
+    </p>
+
+    <p>
+        CNN image-ல் உள்ள edges, textures, shapes மற்றும் complex patterns
+        போன்ற features-ஐ training மூலம் கற்றுக்கொள்ளும்.
+    </p>
+
+    <h3>Main Layers of CNN</h3>
+    <ol>
+        <li><b>Input Layer:</b> Image input பெறப்படுகிறது.</li>
+        <li><b>Convolution Layer:</b> Filters பயன்படுத்தி image features கண்டறியப்படுகின்றன.</li>
+        <li><b>Activation Function:</b> ReLU போன்ற functions non-linearity வழங்குகின்றன.</li>
+        <li><b>Pooling Layer:</b> Feature map dimensions-ஐ குறைக்க உதவுகிறது.</li>
+        <li><b>Flatten Layer:</b> Feature maps-ஐ one-dimensional form-ஆக மாற்றுகிறது.</li>
+        <li><b>Dense Layer:</b> Extracted features அடிப்படையில் prediction செய்கிறது.</li>
+        <li><b>Output Layer:</b> Final class prediction வழங்குகிறது.</li>
+    </ol>
+
+    <h3>What is Convolution?</h3>
+    <p>
+        Convolution என்பது image-ன் சிறிய பகுதிகளின் மீது filter அல்லது kernel
+        நகர்ந்து calculations செய்து useful features கண்டறியும் operation ஆகும்.
+    </p>
+
+    <h3>Python Example</h3>
+    <pre><code>from tensorflow.keras import Sequential
+from tensorflow.keras.layers import (
+    Conv2D,
+    MaxPooling2D,
+    Flatten,
+    Dense
+)
+
+model = Sequential([
+    Conv2D(
+        32,
+        (3, 3),
+        activation="relu",
+        input_shape=(64, 64, 3)
+    ),
+
+    MaxPooling2D((2, 2)),
+
+    Flatten(),
+
+    Dense(64, activation="relu"),
+
+    Dense(10, activation="softmax")
+])
+
+model.summary()</code></pre>
+
+    <h3>Explanation</h3>
+    <ul>
+        <li>Conv2D image features-ஐ extract செய்கிறது.</li>
+        <li>MaxPooling2D feature map size-ஐக் குறைக்கிறது.</li>
+        <li>Flatten data-ஐ one-dimensional form-ஆக மாற்றுகிறது.</li>
+        <li>Dense layers classification செய்ய உதவுகின்றன.</li>
+        <li>Softmax 10 classes-க்கான probability distribution வழங்குகிறது.</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Image classification</li>
+        <li>Object detection</li>
+        <li>Medical image analysis</li>
+        <li>Handwriting recognition</li>
+    </ul>
+
+    <h3>Limitations</h3>
+    <p>
+        CNN models train செய்ய அதிகமான labelled data மற்றும் computational
+        resources தேவைப்படலாம். Image size மற்றும் training quality-யும்
+        performance-ஐ பாதிக்கலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 8: FEATURE EXTRACTION -->
+<section class="cv-topic">
+    <h2>8. Feature Extraction in Computer Vision</h2>
+
+    <h3>What is Feature Extraction?</h3>
+    <p>
+        Feature Extraction என்பது image-ல் உள்ள முக்கியமான visual information-ஐ
+        கண்டறிந்து useful numerical representations-ஆக மாற்றும் process ஆகும்.
+    </p>
+
+    <p>
+        Computer ஒரு image-ஐ மனிதர்களைப் போல நேரடியாகப் புரிந்துகொள்வதில்லை.
+        அதனால் edges, corners, colors மற்றும் textures போன்ற patterns
+        மூலம் image பற்றிய information-ஐப் பெறுகிறது.
+    </p>
+
+    <h3>Types of Image Features</h3>
+    <ul>
+        <li><b>Edges:</b> ஒரு object-ன் boundaries அல்லது outlines.</li>
+        <li><b>Corners:</b> இரண்டு அல்லது அதற்கு மேற்பட்ட edges சந்திக்கும் பகுதிகள்.</li>
+        <li><b>Textures:</b> Surface-ல் காணப்படும் repeated patterns.</li>
+        <li><b>Colors:</b> Image-ல் உள்ள color information.</li>
+        <li><b>Shapes:</b> Objects-ன் geometric structure.</li>
+    </ul>
+
+    <h3>Traditional Feature Extraction Methods</h3>
+    <ul>
+        <li><b>HOG:</b> Histogram of Oriented Gradients; object shape மற்றும் edge directions-ஐ represent செய்கிறது.</li>
+        <li><b>SIFT:</b> Scale-Invariant Feature Transform; பல scales மற்றும் angles-ல் useful keypoints கண்டறிய உதவுகிறது.</li>
+        <li><b>ORB:</b> Oriented FAST and Rotated BRIEF; efficient feature detection மற்றும் description வழங்குகிறது.</li>
+    </ul>
+
+    <h3>Deep Learning Feature Extraction</h3>
+    <p>
+        CNN போன்ற neural networks training மூலம் image features-ஐ தானாகவே
+        கற்றுக்கொள்கின்றன. ஆரம்ப layers simple edges மற்றும் textures-ஐ
+        கண்டறியலாம். ஆழமான layers complex patterns மற்றும் object parts-ஐ
+        கற்றுக்கொள்ளலாம்.
+    </p>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Image matching</li>
+        <li>Object recognition</li>
+        <li>Image search</li>
+        <li>Medical image analysis</li>
+    </ul>
+
+    <h3>Why Is It Important?</h3>
+    <p>
+        Useful features மூலம் image data-ஐச் சுருக்கமாக represent செய்ய முடியும்.
+        இதனால் classification, detection மற்றும் recognition போன்ற tasks
+        எளிதாகின்றன.
+    </p>
+</section>
+
+<!-- TOPIC 9: OPENCV -->
+<section class="cv-topic">
+    <h2>9. OpenCV – Computer Vision Library</h2>
+
+    <h3>What is OpenCV?</h3>
+    <p>
+        OpenCV (Open Source Computer Vision Library) என்பது images மற்றும்
+        videos-ஐ process மற்றும் analyse செய்யப் பயன்படும் open-source library ஆகும்.
+        Python, C++ போன்ற programming languages-ல் பயன்படுத்தலாம்.
+    </p>
+
+    <h3>Why Use OpenCV?</h3>
+    <ul>
+        <li>Image reading and saving</li>
+        <li>Image resizing and cropping</li>
+        <li>Color conversion</li>
+        <li>Edge detection</li>
+        <li>Video processing</li>
+        <li>Object tracking</li>
+    </ul>
+
+    <h3>Installation</h3>
+    <pre><code>pip install opencv-python</code></pre>
+
+    <h3>Example 1: Read and Display an Image</h3>
+    <pre><code>import cv2
+
+image = cv2.imread("sample.jpg")
+
+if image is None:
+    print("Image not found")
+else:
+    cv2.imshow("My Image", image)
+
+    cv2.waitKey(0)
+    cv2.destroyAllWindows()</code></pre>
+
+    <h3>Explanation</h3>
+    <ul>
+        <li>cv2.imread() image-ஐ read செய்கிறது.</li>
+        <li>Image கிடைக்கவில்லை என்றால் None return ஆகும்.</li>
+        <li>cv2.imshow() image window-ல் காட்டுகிறது.</li>
+        <li>cv2.waitKey(0) key press செய்யும் வரை காத்திருக்கும்.</li>
+        <li>cv2.destroyAllWindows() OpenCV windows-ஐ close செய்கிறது.</li>
+    </ul>
+
+    <h3>Example 2: Resize an Image</h3>
+    <pre><code>import cv2
+
+image = cv2.imread("sample.jpg")
+
+if image is not None:
+    resized = cv2.resize(image, (300, 200))
+
+    cv2.imwrite("resized.jpg", resized)
+
+    print("Image resized successfully")</code></pre>
+
+    <h3>Expected Output</h3>
+    <pre><code>Image resized successfully</code></pre>
+
+    <h3>Example 3: Edge Detection</h3>
+    <pre><code>import cv2
+
+image = cv2.imread("sample.jpg")
+
+if image is not None:
+    edges = cv2.Canny(image, 100, 200)
+
+    cv2.imwrite("edges.jpg", edges)
+
+    print("Edges detected successfully")</code></pre>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Image processing applications</li>
+        <li>Robotics research</li>
+        <li>Industrial inspection</li>
+        <li>Video analysis</li>
+        <li>Computer Vision learning projects</li>
+    </ul>
+
+    <h3>Important Note</h3>
+    <p>
+        இந்த Python examples-ஐ website-ல் காட்டுவது மட்டும் போதாது.
+        அவற்றை run செய்ய Python மற்றும் தேவையான libraries install செய்திருக்க வேண்டும்.
+        sample.jpg என்ற image file-யும் Python script இருக்கும் folder-ல் இருக்க வேண்டும்.
+    </p>
+</section>
+
+<!-- TOPIC 10: IMAGE FILTERS -->
+<section class="cv-topic">
+    <h2>10. Image Filters and Convolution</h2>
+
+    <h3>What are Image Filters?</h3>
+    <p>
+        Image Filters என்பது image-ன் appearance மற்றும் features-ஐ மாற்றப்
+        பயன்படும் mathematical operations ஆகும். Noise reduction, sharpening,
+        edge detection போன்ற tasks-க்கு filters பயன்படுகின்றன.
+    </p>
+
+    <h3>How Do Filters Work?</h3>
+    <p>
+        Filter அல்லது Kernel என்பது சிறிய matrix ஆகும். இந்த matrix image-ன்
+        ஒவ்வொரு local region மீதும் நகர்ந்து pixel values-ஐக் கொண்டு
+        புதிய output values கணக்கிடுகிறது. இந்த process Convolution எனப்படும்.
+    </p>
+
+    <h3>Common Image Filters</h3>
+    <ul>
+        <li><b>Blur Filter:</b> Image-ல் உள்ள small details மற்றும் noise-ஐ smooth செய்கிறது.</li>
+        <li><b>Gaussian Filter:</b> Gaussian function அடிப்படையில் image noise-ஐக் குறைக்கிறது.</li>
+        <li><b>Median Filter:</b> Salt-and-pepper noise-ஐக் குறைக்க உதவுகிறது.</li>
+        <li><b>Sharpening Filter:</b> Image edges மற்றும் details-ஐ வலுப்படுத்துகிறது.</li>
+        <li><b>Edge Filter:</b> Image-ல் உள்ள boundaries-ஐ கண்டறிய உதவுகிறது.</li>
+    </ul>
+
+    <h3>Python Example: Gaussian Blur</h3>
+    <pre><code>import cv2
+
+image = cv2.imread("sample.jpg")
+
+if image is not None:
+    blurred = cv2.GaussianBlur(
+        image,
+        (5, 5),
+        0
+    )
+
+    cv2.imwrite("blurred.jpg", blurred)
+
+    print("Gaussian blur applied")</code></pre>
+
+    <h3>Code Explanation</h3>
+    <ul>
+        <li>cv2.imread() image-ஐ load செய்கிறது.</li>
+        <li>GaussianBlur() image-ஐ smooth செய்கிறது.</li>
+        <li>(5, 5) என்பது kernel size.</li>
+        <li>cv2.imwrite() processed image-ஐ save செய்கிறது.</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Image enhancement</li>
+        <li>Noise reduction</li>
+        <li>Object detection preprocessing</li>
+        <li>Medical image processing</li>
+    </ul>
+</section>
+
+<!-- TOPIC 11: EDGE DETECTION -->
+<section class="cv-topic">
+    <h2>11. Edge Detection Techniques</h2>
+
+    <h3>What is Edge Detection?</h3>
+    <p>
+        Edge Detection என்பது image-ல் உள்ள objects-ன் boundaries மற்றும்
+        sharp intensity changes-ஐ கண்டறியும் image processing technique ஆகும்.
+    </p>
+
+    <p>
+        ஒரு object-ன் background மற்றும் object region இடையே brightness
+        மாறும்போது edge உருவாகலாம். இந்த edges object shapes-ஐப் புரிந்துகொள்ள
+        உதவுகின்றன.
+    </p>
+
+    <h3>Popular Edge Detection Methods</h3>
+    <ul>
+        <li><b>Sobel Operator:</b> Horizontal மற்றும் vertical intensity changes-ஐ கணக்கிடுகிறது.</li>
+        <li><b>Prewitt Operator:</b> Image gradient-ஐ கண்டறியப் பயன்படுகிறது.</li>
+        <li><b>Laplacian Operator:</b> Second-order intensity changes-ஐப் பயன்படுத்துகிறது.</li>
+        <li><b>Canny Edge Detector:</b> Multi-stage process மூலம் edges-ஐ கண்டறிகிறது.</li>
+    </ul>
+
+    <h3>How Canny Edge Detection Works</h3>
+    <ol>
+        <li>Image grayscale-ஆக மாற்றப்படுகிறது.</li>
+        <li>Gaussian filter மூலம் noise குறைக்கப்படுகிறது.</li>
+        <li>Image gradients கணக்கிடப்படுகின்றன.</li>
+        <li>Non-maximum suppression மூலம் edges மெல்லியதாக மாற்றப்படுகின்றன.</li>
+        <li>Double threshold மற்றும் edge tracking மூலம் முக்கியமான edges தேர்ந்தெடுக்கப்படுகின்றன.</li>
+    </ol>
+
+    <h3>Python Example</h3>
+    <pre><code>import cv2
+
+image = cv2.imread("sample.jpg")
+
+if image is not None:
+    edges = cv2.Canny(image, 100, 200)
+
+    cv2.imwrite("canny_edges.jpg", edges)
+
+    print("Edge detection completed")</code></pre>
+
+    <h3>Parameters</h3>
+    <ul>
+        <li><b>100:</b> Lower threshold.</li>
+        <li><b>200:</b> Upper threshold.</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Shape detection</li>
+        <li>Object boundary identification</li>
+        <li>Road lane analysis</li>
+        <li>Industrial inspection</li>
+    </ul>
+
+    <h3>Limitations</h3>
+    <p>
+        Noise, low contrast மற்றும் complex backgrounds காரணமாக unwanted
+        edges கண்டறியப்படலாம். Threshold values-ஐ சரியாகத் தேர்வு செய்வதும் முக்கியம்.
+    </p>
+</section>
+
+<!-- TOPIC 12: IMAGE AUGMENTATION -->
+<section class="cv-topic">
+    <h2>12. Image Augmentation</h2>
+
+    <h3>What is Image Augmentation?</h3>
+    <p>
+        Image Augmentation என்பது ஏற்கனவே உள்ள training images-ஐ பல்வேறு
+        transformations மூலம் மாற்றி கூடுதல் training examples உருவாக்கும்
+        technique ஆகும்.
+    </p>
+
+    <p>
+        Deep Learning model ஒரு குறிப்பிட்ட image arrangement-ஐ மட்டும்
+        மனப்பாடம் செய்யாமல், பல்வேறு variations-ஐ கற்றுக்கொள்ள இது உதவுகிறது.
+    </p>
+
+    <h3>Common Augmentation Techniques</h3>
+    <ul>
+        <li><b>Rotation:</b> Image-ஐ குறிப்பிட்ட angle-ல் சுழற்றுதல்.</li>
+        <li><b>Flipping:</b> Horizontal அல்லது vertical direction-ல் மாற்றுதல்.</li>
+        <li><b>Zooming:</b> Image-ஐ பெரிதாக்குதல் அல்லது சிறிதாக்குதல்.</li>
+        <li><b>Cropping:</b> Image-ன் ஒரு பகுதியை மட்டும் தேர்வு செய்தல்.</li>
+        <li><b>Brightness Adjustment:</b> Light intensity-ஐ மாற்றுதல்.</li>
+        <li><b>Translation:</b> Image position-ஐ மாற்றுதல்.</li>
+    </ul>
+
+    <h3>Python Example</h3>
+    <pre><code>import tensorflow as tf
+
+augmentation = tf.keras.Sequential([
+    tf.keras.layers.RandomFlip("horizontal"),
+    tf.keras.layers.RandomRotation(0.1),
+    tf.keras.layers.RandomZoom(0.1)
+])
+
+print("Augmentation pipeline created")</code></pre>
+
+    <h3>Explanation</h3>
+    <ul>
+        <li>RandomFlip image-ஐ randomly flip செய்யும்.</li>
+        <li>RandomRotation சிறிய rotation மாற்றங்களை உருவாக்கும்.</li>
+        <li>RandomZoom image zoom variation உருவாக்கும்.</li>
+        <li>இந்த layers பொதுவாக model training நேரத்தில் பயன்படுத்தப்படுகின்றன.</li>
+    </ul>
+
+    <h3>Advantages</h3>
+    <ul>
+        <li>Training data variations அதிகரிக்கும்.</li>
+        <li>Overfitting குறைய உதவலாம்.</li>
+        <li>Model புதிய image variations-க்கு generalize செய்ய உதவும்.</li>
+    </ul>
+
+    <h3>Important Limitation</h3>
+    <p>
+        எல்லா transformations-ம் எல்லா datasets-க்கும் பொருத்தமானவை அல்ல.
+        உதாரணமாக, text images-ஐ தவறாக rotate செய்வது அதன் meaning-ஐ பாதிக்கலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 13: TRANSFER LEARNING -->
+<section class="cv-topic">
+    <h2>13. Transfer Learning in Computer Vision</h2>
+
+    <h3>What is Transfer Learning?</h3>
+    <p>
+        Transfer Learning என்பது ஏற்கனவே ஒரு பெரிய dataset-ல் train செய்யப்பட்ட
+        model-ன் knowledge-ஐ புதிய related task-க்கு பயன்படுத்தும் Deep Learning
+        technique ஆகும்.
+    </p>
+
+    <p>
+        ஆரம்பத்திலிருந்து ஒரு பெரிய model-ஐ train செய்வதற்குப் பதிலாக,
+        pre-trained model-ஐ பயன்படுத்தி புதிய dataset-க்கு adapt செய்யலாம்.
+    </p>
+
+    <h3>How Does It Work?</h3>
+    <ol>
+        <li>Pre-trained model தேர்வு செய்யப்படுகிறது.</li>
+        <li>அதன் learned feature extraction layers பயன்படுத்தப்படுகின்றன.</li>
+        <li>புதிய task-க்கு ஏற்ற classification layer சேர்க்கப்படுகிறது.</li>
+        <li>புதிய dataset மூலம் model train செய்யப்படுகிறது.</li>
+        <li>தேவைப்பட்டால் சில பழைய layers fine-tune செய்யப்படுகின்றன.</li>
+    </ol>
+
+    <h3>Popular Pre-trained Models</h3>
+    <ul>
+        <li>MobileNet</li>
+        <li>VGG16</li>
+        <li>ResNet</li>
+        <li>EfficientNet</li>
+        <li>Inception</li>
+    </ul>
+
+    <h3>Python Example</h3>
+    <pre><code>from tensorflow.keras.applications import MobileNetV2
+
+base_model = MobileNetV2(
+    weights="imagenet",
+    include_top=False,
+    input_shape=(224, 224, 3)
+)
+
+base_model.trainable = False
+
+print("Pre-trained model loaded")
+print("Base model layers are frozen")</code></pre>
+
+    <h3>Explanation</h3>
+    <ul>
+        <li>MobileNetV2 pre-trained model load செய்யப்படுகிறது.</li>
+        <li>weights="imagenet" என்பது ImageNet-ல் கற்ற weights-ஐப் பயன்படுத்துகிறது.</li>
+        <li>include_top=False என்பது original classification head-ஐ நீக்குகிறது.</li>
+        <li>trainable=False என்பது base model layers-ஐ freeze செய்கிறது.</li>
+    </ul>
+
+    <h3>Advantages</h3>
+    <ul>
+        <li>Training time குறையலாம்.</li>
+        <li>குறைந்த dataset-ல் useful results கிடைக்க உதவும்.</li>
+        <li>Already learned visual features-ஐ பயன்படுத்தலாம்.</li>
+    </ul>
+
+    <h3>Limitations</h3>
+    <p>
+        Source task மற்றும் target task மிகவும் வேறுபட்டிருந்தால் transfer
+        learning பயன் குறையலாம். Model-ன் size மற்றும் license-ஐயும் கவனிக்க வேண்டும்.
+    </p>
+</section>
+
+<!-- TOPIC 14: IMAGE GENERATION -->
+<section class="cv-topic">
+    <h2>14. AI Image Generation</h2>
+
+    <h3>What is AI Image Generation?</h3>
+    <p>
+        AI Image Generation என்பது text prompt அல்லது other inputs அடிப்படையில்
+        புதிய images உருவாக்கும் Artificial Intelligence technology ஆகும்.
+    </p>
+
+    <p>
+        Generative models training data-ல் உள்ள visual patterns மற்றும்
+        structures-ஐக் கற்றுக்கொண்டு புதிய image content உருவாக்குகின்றன.
+    </p>
+
+    <h3>Popular Image Generation Approaches</h3>
+    <ul>
+        <li><b>GAN:</b> Generator மற்றும் Discriminator என்ற இரண்டு networks போட்டியிட்டு கற்றுக்கொள்கின்றன.</li>
+        <li><b>VAE:</b> Data-ஐ latent representation-ஆக encode செய்து புதிய samples உருவாக்குகிறது.</li>
+        <li><b>Diffusion Models:</b> Noise-ல் இருந்து படிப்படியாக image உருவாக்கக் கற்றுக்கொள்கின்றன.</li>
+    </ul>
+
+    <h3>How Text-to-Image Generation Works</h3>
+    <ol>
+        <li>User text prompt வழங்குகிறார்.</li>
+        <li>Text encoder prompt-ஐ numerical representation-ஆக மாற்றுகிறது.</li>
+        <li>Generative model prompt-க்கு தொடர்புடைய visual patterns உருவாக்குகிறது.</li>
+        <li>Image processing steps மூலம் final image உருவாக்கப்படுகிறது.</li>
+    </ol>
+
+    <h3>Example Prompt</h3>
+    <div class="cv-example">
+        "A futuristic city at sunset with flying vehicles and glowing buildings"
+    </div>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Digital art creation</li>
+        <li>Game asset design</li>
+        <li>Concept visualization</li>
+        <li>Advertising design</li>
+        <li>Creative education</li>
+    </ul>
+
+    <h3>Challenges and Responsible Use</h3>
+    <p>
+        Generated images உண்மையான photographs போலத் தோன்றலாம்.
+        Copyright, bias, inaccurate details மற்றும் misleading images போன்ற
+        பிரச்சினைகளைக் கவனிக்க வேண்டும்.
+    </p>
+</section>
+
+<!-- TOPIC 15: VIDEO ANALYSIS -->
+<section class="cv-topic">
+    <h2>15. Video Analysis and Computer Vision</h2>
+
+    <h3>What is Video Analysis?</h3>
+    <p>
+        Video Analysis என்பது video-வில் உள்ள frames-ஐ analyse செய்து
+        objects, movements மற்றும் activities பற்றிய information கண்டறியும்
+        Computer Vision process ஆகும்.
+    </p>
+
+    <h3>What is a Frame?</h3>
+    <p>
+        Video என்பது தொடர்ச்சியாகக் காட்டப்படும் பல individual images-ன்
+        தொகுப்பாகும். ஒவ்வொரு individual image-ம் Frame எனப்படும்.
+    </p>
+
+    <h3>How Does Video Analysis Work?</h3>
+    <ol>
+        <li>Video file அல்லது camera stream பெறப்படுகிறது.</li>
+        <li>Video individual frames-ஆகப் பிரிக்கப்படுகிறது.</li>
+        <li>ஒவ்வொரு frame-லும் objects detect செய்யப்படுகின்றன.</li>
+        <li>Frames இடையிலான movement analyse செய்யப்படுகிறது.</li>
+        <li>Useful information அல்லது activity results உருவாக்கப்படுகின்றன.</li>
+    </ol>
+
+    <h3>Python Example: Read Video</h3>
+    <pre><code>import cv2
+
+video = cv2.VideoCapture("sample.mp4")
+
+if not video.isOpened():
+    print("Video could not be opened")
+else:
+    print("Video opened successfully")
+
+    video.release()</code></pre>
+
+    <h3>Explanation</h3>
+    <ul>
+        <li>VideoCapture() video file-ஐ open செய்ய முயற்சிக்கிறது.</li>
+        <li>isOpened() video சரியாக open ஆனதா என்று check செய்கிறது.</li>
+        <li>release() video resource-ஐ விடுவிக்கிறது.</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Sports video analysis</li>
+        <li>Traffic flow analysis</li>
+        <li>Industrial monitoring</li>
+        <li>Video content understanding</li>
+    </ul>
+
+    <h3>Challenges</h3>
+    <p>
+        Fast movements, motion blur, camera movement மற்றும் processing speed
+        ஆகியவை video analysis-ஐ சிக்கலாக்கலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 16: OPTICAL FLOW AND MOTION TRACKING -->
+<section class="cv-topic">
+    <h2>16. Optical Flow and Motion Tracking</h2>
+
+    <h3>What is Optical Flow?</h3>
+    <p>
+        Optical Flow என்பது தொடர்ச்சியான video frames-ல் pixels அல்லது
+        visual features எவ்வாறு நகர்கின்றன என்பதை estimate செய்யும் technique ஆகும்.
+    </p>
+
+    <h3>What is Motion Tracking?</h3>
+    <p>
+        Motion Tracking என்பது video frames முழுவதும் ஒரு object அல்லது
+        feature-ன் location-ஐ தொடர்ந்து கண்டறியும் process ஆகும்.
+    </p>
+
+    <h3>How Does It Work?</h3>
+    <ol>
+        <li>Video-வில் consecutive frames பெறப்படுகின்றன.</li>
+        <li>ஒரு frame-ல் useful points அல்லது features கண்டறியப்படுகின்றன.</li>
+        <li>அடுத்த frame-ல் அந்த points-ன் புதிய locations estimate செய்யப்படுகின்றன.</li>
+        <li>Location changes மூலம் motion information பெறப்படுகிறது.</li>
+    </ol>
+
+    <h3>Types of Optical Flow</h3>
+    <ul>
+        <li><b>Dense Optical Flow:</b> பெரும்பாலான pixels-ன் motion estimate செய்யப்படுகிறது.</li>
+        <li><b>Sparse Optical Flow:</b> தேர்ந்தெடுக்கப்பட்ட feature points-ன் motion மட்டும் estimate செய்யப்படுகிறது.</li>
+    </ul>
+
+    <h3>Popular Algorithms</h3>
+    <ul>
+        <li>Lucas-Kanade Optical Flow</li>
+        <li>Farneback Optical Flow</li>
+        <li>Feature-based Tracking</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Sports analytics</li>
+        <li>Video stabilization</li>
+        <li>Object movement analysis</li>
+        <li>Robotics research</li>
+    </ul>
+
+    <h3>Limitations</h3>
+    <p>
+        Sudden movements, changing lighting, motion blur மற்றும் objects
+        மறைந்து மீண்டும் தோன்றுவது tracking accuracy-ஐ பாதிக்கலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 17: VISION TRANSFORMERS -->
+<section class="cv-topic">
+    <h2>17. Vision Transformers (ViT)</h2>
+
+    <h3>What is a Vision Transformer?</h3>
+    <p>
+        Vision Transformer (ViT) என்பது image understanding tasks-க்கு
+        Transformer architecture-ஐப் பயன்படுத்தும் Deep Learning model ஆகும்.
+    </p>
+
+    <p>
+        CNN local image patterns-ஐ convolution filters மூலம் கற்றுக்கொள்கிறது.
+        ViT image-ஐ சிறிய patches-ஆகப் பிரித்து அவற்றின் relationships-ஐ
+        Self-Attention mechanism மூலம் analyse செய்கிறது.
+    </p>
+
+    <h3>How Does ViT Work?</h3>
+    <ol>
+        <li>Input image பெறப்படுகிறது.</li>
+        <li>Image சிறிய fixed-size patches-ஆகப் பிரிக்கப்படுகிறது.</li>
+        <li>ஒவ்வொரு patch-ம் numerical embedding-ஆக மாற்றப்படுகிறது.</li>
+        <li>Positional information சேர்க்கப்படுகிறது.</li>
+        <li>Transformer Encoder Self-Attention மூலம் patch relationships-ஐ analyse செய்கிறது.</li>
+        <li>Final representation பயன்படுத்தி prediction உருவாக்கப்படுகிறது.</li>
+    </ol>
+
+    <h3>Important Concepts</h3>
+    <ul>
+        <li><b>Image Patches:</b> Image-ன் சிறிய பகுதிகள்.</li>
+        <li><b>Patch Embeddings:</b> Patches-ன் numerical representations.</li>
+        <li><b>Positional Embeddings:</b> Patch position பற்றிய information.</li>
+        <li><b>Self-Attention:</b> ஒரு patch மற்ற patches-உடன் எவ்வாறு தொடர்புடையது என்பதை model கற்றுக்கொள்ள உதவுகிறது.</li>
+    </ul>
+
+    <h3>CNN vs Vision Transformer</h3>
+    <ul>
+        <li><b>CNN:</b> Convolution operations மூலம் local features கற்றுக்கொள்கிறது.</li>
+        <li><b>ViT:</b> Self-Attention மூலம் image patches இடையிலான relationships கற்றுக்கொள்கிறது.</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Image classification</li>
+        <li>Medical imaging research</li>
+        <li>Visual recognition</li>
+        <li>Image understanding</li>
+    </ul>
+
+    <h3>Challenges</h3>
+    <p>
+        சில ViT models-க்கு பெரிய training datasets மற்றும் அதிக computational
+        resources தேவைப்படலாம். Performance model architecture மற்றும் training
+        strategy-ஐப் பொறுத்து மாறுபடும்.
+    </p>
+</section>
+
+<!-- TOPIC 18: BUILDING A COMPUTER VISION PROJECT -->
+<section class="cv-topic">
+    <h2>18. Building a Computer Vision Project</h2>
+
+    <h3>Project: Image Classification with MobileNetV2</h3>
+    <p>
+        இந்த project-ல் ஒரு image-ஐ AI model-க்கு கொடுத்து அதில் என்ன object
+        இருக்கிறது என்பதை predict செய்யப் போகிறோம்.
+    </p>
+
+    <h3>Project Requirements</h3>
+    <ul>
+        <li>Python</li>
+        <li>TensorFlow</li>
+        <li>NumPy</li>
+        <li>A sample image</li>
+    </ul>
+
+    <h3>Installation</h3>
+    <pre><code>pip install tensorflow numpy</code></pre>
+
+    <h3>Python Code</h3>
+    <pre><code>from tensorflow.keras.applications import MobileNetV2
+from tensorflow.keras.applications.mobilenet_v2 import (
+    preprocess_input,
+    decode_predictions
+)
+from tensorflow.keras.utils import load_img, img_to_array
+import numpy as np
+
+# Load pre-trained model
+model = MobileNetV2(weights="imagenet")
+
+# Load image
+img = load_img(
+    "sample.jpg",
+    target_size=(224, 224)
+)
+
+# Convert image to array
+data = img_to_array(img)
+
+# Add batch dimension
+data = np.expand_dims(data, axis=0)
+
+# Preprocess image
+data = preprocess_input(data)
+
+# Make prediction
+predictions = model.predict(data)
+
+# Decode top predictions
+results = decode_predictions(
+    predictions,
+    top=3
+)
+
+# Display results
+for result in results[0]:
+    label = result[1]
+    confidence = result[2]
+
+    print(label, round(float(confidence) * 100, 2), "%")</code></pre>
+
+    <h3>How Does This Project Work?</h3>
+    <ol>
+        <li>MobileNetV2 pre-trained model load செய்யப்படுகிறது.</li>
+        <li>sample.jpg image load செய்யப்படுகிறது.</li>
+        <li>Image 224 × 224 dimensions-க்கு resize செய்யப்படுகிறது.</li>
+        <li>Image numerical array-ஆக மாற்றப்படுகிறது.</li>
+        <li>Preprocessing செய்யப்படுகிறது.</li>
+        <li>Model image-ஐ analyse செய்து predictions வழங்குகிறது.</li>
+        <li>Top 3 predictions மற்றும் confidence scores காட்டப்படுகின்றன.</li>
+    </ol>
+
+    <h3>Example Output</h3>
+    <pre><code>golden_retriever 85.42 %
+Labrador_retriever 8.31 %
+kuvasz 2.14 %</code></pre>
+
+    <p>
+        மேலே உள்ள output ஒரு example மட்டுமே. உண்மையான result கொடுக்கப்படும்
+        image மற்றும் model prediction-ஐப் பொறுத்து மாறும்.
+    </p>
+
+    <h3>Project Limitations</h3>
+    <ul>
+        <li>ImageNet model-ல் இல்லாத categories-ஐ சரியாக identify செய்யாமல் இருக்கலாம்.</li>
+        <li>Internet தேவைப்படலாம்; முதல் முறையாக model weights download ஆகும்.</li>
+        <li>இது educational demonstration; professional diagnosis அல்லது high-stakes decisions-க்கு பயன்படுத்தக் கூடாது.</li>
+    </ul>
+
+    <h3>What You Learned</h3>
+    <ul>
+        <li>Image loading</li>
+        <li>Image preprocessing</li>
+        <li>Pre-trained models</li>
+        <li>Image classification</li>
+        <li>Prediction and confidence scores</li>
+    </ul>
+</section>
+
+<!-- TOPIC 19: IMAGE RECOGNITION AND MATCHING -->
+<section class="cv-topic">
+    <h2>19. Image Recognition and Matching</h2>
+
+    <h3>What is Image Recognition?</h3>
+    <p>
+        Image Recognition என்பது ஒரு image-ல் உள்ள object, scene அல்லது
+        visual pattern என்ன என்பதை AI system கண்டறியும் process ஆகும்.
+        Image Classification ஒரு image-க்கு ஒரு category வழங்கலாம்.
+        Recognition systems மேலும் குறிப்பிட்ட objects அல்லது patterns-ஐ
+        அடையாளம் காணவும் பயன்படுகின்றன.
+    </p>
+
+    <h3>What is Image Matching?</h3>
+    <p>
+        Image Matching என்பது இரண்டு அல்லது அதற்கு மேற்பட்ட images-ல்
+        ஒரே மாதிரியான visual features அல்லது corresponding points உள்ளனவா
+        என்பதை ஒப்பிடும் technique ஆகும்.
+    </p>
+
+    <h3>How Does Image Matching Work?</h3>
+    <ol>
+        <li>இரண்டு images input ஆகப் பெறப்படுகின்றன.</li>
+        <li>ஒவ்வொரு image-லிருந்தும் keypoints கண்டறியப்படுகின்றன.</li>
+        <li>Keypoints-க்கு descriptors உருவாக்கப்படுகின்றன.</li>
+        <li>Descriptors ஒன்றுடன் ஒன்று compare செய்யப்படுகின்றன.</li>
+        <li>Similar matches தேர்வு செய்யப்படுகின்றன.</li>
+    </ol>
+
+    <h3>Important Techniques</h3>
+    <ul>
+        <li><b>SIFT:</b> Scale மற்றும் rotation மாற்றங்களிலும் useful features கண்டறிய உதவும்.</li>
+        <li><b>ORB:</b> Efficient feature detection மற்றும் matching வழங்கும்.</li>
+        <li><b>Feature Matching:</b> இரண்டு images-ல் உள்ள similar visual points-ஐ இணைக்கும்.</li>
+    </ul>
+
+    <h3>Python Example</h3>
+    <pre><code>import cv2
+
+image1 = cv2.imread("image1.jpg", 0)
+image2 = cv2.imread("image2.jpg", 0)
+
+if image1 is not None and image2 is not None:
+
+    orb = cv2.ORB_create()
+
+    key1, des1 = orb.detectAndCompute(image1, None)
+    key2, des2 = orb.detectAndCompute(image2, None)
+
+    if des1 is not None and des2 is not None:
+
+        matcher = cv2.BFMatcher(
+            cv2.NORM_HAMMING,
+            crossCheck=True
+        )
+
+        matches = matcher.match(des1, des2)
+
+        matches = sorted(
+            matches,
+            key=lambda x: x.distance
+        )
+
+        print("Number of matches:", len(matches))
+
+    else:
+        print("Features not found")
+
+else:
+    print("Images not found")</code></pre>
+
+    <h3>Code Explanation</h3>
+    <ul>
+        <li>ORB_create() ORB feature detector உருவாக்குகிறது.</li>
+        <li>detectAndCompute() keypoints மற்றும் descriptors கண்டறிகிறது.</li>
+        <li>BFMatcher() descriptors-ஐ compare செய்கிறது.</li>
+        <li>Distance குறைவாக இருக்கும் matches பொதுவாக அதிக similarity கொண்டிருக்கலாம்.</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Image search</li>
+        <li>Panorama creation</li>
+        <li>Photo organization</li>
+        <li>Document matching</li>
+        <li>Visual navigation</li>
+    </ul>
+
+    <h3>Limitations</h3>
+    <p>
+        Lighting changes, image rotation, blur மற்றும் பெரிய viewpoint
+        changes காரணமாக matching accuracy குறையலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 20: HANDWRITTEN CHARACTER RECOGNITION -->
+<section class="cv-topic">
+    <h2>20. Handwritten Character Recognition</h2>
+
+    <h3>What is Handwritten Character Recognition?</h3>
+    <p>
+        Handwritten Character Recognition என்பது மனிதர்கள் கையால் எழுதும்
+        letters, numbers மற்றும் symbols-ஐ computer மூலம் identify செய்யும்
+        Computer Vision application ஆகும்.
+    </p>
+
+    <p>
+        ஒவ்வொருவருடைய handwriting-ம் வேறுபடும். அதனால் ஒரே character
+        பல்வேறு shapes மற்றும் writing styles-ல் இருக்கலாம்.
+        AI models இந்த variations-ஐ கற்றுக்கொண்டு characters-ஐ classify செய்கின்றன.
+    </p>
+
+    <h3>How Does It Work?</h3>
+    <ol>
+        <li>Handwritten image பெறப்படுகிறது.</li>
+        <li>Image grayscale மற்றும் binary format-ஆக மாற்றப்படலாம்.</li>
+        <li>Noise மற்றும் unwanted background நீக்கப்படுகின்றன.</li>
+        <li>Character regions கண்டறியப்படுகின்றன.</li>
+        <li>CNN போன்ற model character-ஐ classify செய்கிறது.</li>
+        <li>Recognized character output-ஆக வழங்கப்படுகிறது.</li>
+    </ol>
+
+    <h3>Popular Dataset</h3>
+    <p>
+        MNIST என்பது handwritten digits recognition கற்றுக்கொள்ளப் பயன்படும்
+        பிரபலமான dataset ஆகும். இதில் 0 முதல் 9 வரையிலான handwritten digits
+        images உள்ளன.
+    </p>
+
+    <h3>Python Example: Load MNIST</h3>
+    <pre><code>import tensorflow as tf
+
+(x_train, y_train), (x_test, y_test) = (
+    tf.keras.datasets.mnist.load_data()
+)
+
+print("Training images:", x_train.shape)
+print("Training labels:", y_train.shape)
+print("Testing images:", x_test.shape)</code></pre>
+
+    <h3>Example Output</h3>
+    <pre><code>Training images: (60000, 28, 28)
+Training labels: (60000,)
+Testing images: (10000, 28, 28)</code></pre>
+
+    <h3>Explanation</h3>
+    <ul>
+        <li>MNIST dataset load செய்யப்படுகிறது.</li>
+        <li>Training images மற்றும் labels தனியாகக் கிடைக்கின்றன.</li>
+        <li>ஒவ்வொரு image-ம் 28 × 28 pixels கொண்டது.</li>
+        <li>Labels ஒவ்வொரு image-ல் உள்ள digit-ஐக் குறிக்கின்றன.</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Handwritten form digitization</li>
+        <li>Bank cheque processing</li>
+        <li>Exam paper processing</li>
+        <li>Historical document digitization</li>
+    </ul>
+
+    <h3>Challenges</h3>
+    <p>
+        Different handwriting styles, connected characters, unusual shapes
+        மற்றும் low-quality images recognition-ஐ கடினமாக்கலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 21: OPTICAL CHARACTER RECOGNITION -->
+<section class="cv-topic">
+    <h2>21. Optical Character Recognition (OCR)</h2>
+
+    <h3>What is OCR?</h3>
+    <p>
+        Optical Character Recognition (OCR) என்பது image, scanned document
+        அல்லது photograph-ல் இருக்கும் printed அல்லது handwritten text-ஐ
+        machine-readable text-ஆக மாற்றும் technology ஆகும்.
+    </p>
+
+    <h3>OCR vs Handwritten Character Recognition</h3>
+    <ul>
+        <li><b>Handwritten Character Recognition:</b> கையால் எழுதப்பட்ட characters-ஐ identify செய்வதில் கவனம் செலுத்துகிறது.</li>
+        <li><b>OCR:</b> Printed மற்றும் handwritten text உள்ளிட்ட பல வகையான text-ஐ extract செய்யும் பரந்த technology ஆகும்.</li>
+    </ul>
+
+    <h3>How Does OCR Work?</h3>
+    <ol>
+        <li>Document image input ஆகப் பெறப்படுகிறது.</li>
+        <li>Image preprocessing செய்யப்படுகிறது.</li>
+        <li>Text regions கண்டறியப்படுகின்றன.</li>
+        <li>Characters மற்றும் words recognise செய்யப்படுகின்றன.</li>
+        <li>Machine-readable text output உருவாக்கப்படுகிறது.</li>
+    </ol>
+
+    <h3>Popular OCR Tools</h3>
+    <ul>
+        <li>Tesseract OCR</li>
+        <li>EasyOCR</li>
+        <li>Cloud-based OCR services</li>
+    </ul>
+
+    <h3>Python Example Using Tesseract</h3>
+    <p>முதலில் Python package install செய்யுங்கள்:</p>
+    <pre><code>pip install pytesseract pillow</code></pre>
+
+    <p>
+        Tesseract OCR software-ஐயும் தனியாக install செய்ய வேண்டும்.
+        Python package மட்டும் போதாது.
+    </p>
+
+    <pre><code>from PIL import Image
+import pytesseract
+
+image = Image.open("document.png")
+
+text = pytesseract.image_to_string(
+    image,
+    lang="eng"
+)
+
+print(text)</code></pre>
+
+    <h3>Example Output</h3>
+    <pre><code>Welcome to AI Learn Hub
+Computer Vision Course</code></pre>
+
+    <p>
+        Output என்பது sample document-ல் உள்ள text-ஐப் பொறுத்து மாறும்.
+    </p>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>PDF text extraction</li>
+        <li>Document digitization</li>
+        <li>Invoice processing</li>
+        <li>Book scanning</li>
+        <li>Automatic form processing</li>
+    </ul>
+
+    <h3>Limitations</h3>
+    <p>
+        Blurry images, unusual fonts, complex layouts மற்றும் low resolution
+        காரணமாக OCR தவறான characters அல்லது words உருவாக்கலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 22: POSE ESTIMATION -->
+<section class="cv-topic">
+    <h2>22. Human Pose Estimation</h2>
+
+    <h3>What is Pose Estimation?</h3>
+    <p>
+        Pose Estimation என்பது image அல்லது video-வில் உள்ள மனித உடலின்
+        முக்கியமான keypoints மற்றும் அவற்றின் positions-ஐ கண்டறியும்
+        Computer Vision technique ஆகும்.
+    </p>
+
+    <h3>What are Keypoints?</h3>
+    <p>
+        Keypoints என்பது body-யின் முக்கியமான locations ஆகும்.
+        உதாரணமாக shoulders, elbows, wrists, hips, knees மற்றும் ankles.
+    </p>
+
+    <h3>How Does It Work?</h3>
+    <ol>
+        <li>Image அல்லது video frame பெறப்படுகிறது.</li>
+        <li>AI model human body region-ஐ கண்டறிகிறது.</li>
+        <li>Important body keypoints predict செய்யப்படுகின்றன.</li>
+        <li>Keypoints lines மூலம் connect செய்யப்பட்டு skeleton representation உருவாக்கப்படுகிறது.</li>
+        <li>இந்த representation மூலம் body pose analyse செய்யப்படுகிறது.</li>
+    </ol>
+
+    <h3>Types of Pose Estimation</h3>
+    <ul>
+        <li><b>2D Pose Estimation:</b> Image-ல் X மற்றும் Y coordinates மூலம் body keypoints கண்டறியப்படுகின்றன.</li>
+        <li><b>3D Pose Estimation:</b> X, Y மற்றும் Z coordinates மூலம் body position estimate செய்யப்படுகிறது.</li>
+        <li><b>Single-Person Pose:</b> ஒரு மனிதரின் pose analyse செய்யப்படுகிறது.</li>
+        <li><b>Multi-Person Pose:</b> பல மனிதர்களின் poses ஒரே frame-ல் analyse செய்யப்படுகின்றன.</li>
+    </ul>
+
+    <h3>Popular Tools and Models</h3>
+    <ul>
+        <li>MediaPipe Pose</li>
+        <li>OpenPose</li>
+        <li>MoveNet</li>
+        <li>HRNet</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Sports movement analysis</li>
+        <li>Animation</li>
+        <li>Gesture-based interfaces</li>
+        <li>Physical movement research</li>
+        <li>Human-computer interaction</li>
+    </ul>
+
+    <h3>Challenges</h3>
+    <p>
+        Occlusion, unusual body positions, overlapping people மற்றும் camera
+        angles காரணமாக keypoint predictions தவறாக இருக்கலாம்.
+    </p>
+
+    <h3>Privacy Note</h3>
+    <p>
+        Human movement data-ஐ analyse செய்யும்போது consent மற்றும் privacy
+        பாதுகாப்பு முக்கியமானவை.
+    </p>
+</section>
+
+<!-- TOPIC 23: HUMAN ACTIVITY RECOGNITION -->
+<section class="cv-topic">
+    <h2>23. Human Activity Recognition (HAR)</h2>
+
+    <h3>What is Human Activity Recognition?</h3>
+    <p>
+        Human Activity Recognition என்பது மனிதர்கள் செய்யும் activities
+        என்ன என்பதை visual data அல்லது sensor data மூலம் கண்டறியும் AI task ஆகும்.
+    </p>
+
+    <h3>Examples of Activities</h3>
+    <ul>
+        <li>Walking</li>
+        <li>Running</li>
+        <li>Sitting</li>
+        <li>Standing</li>
+        <li>Jumping</li>
+        <li>Climbing stairs</li>
+    </ul>
+
+    <h3>How Does Video-Based HAR Work?</h3>
+    <ol>
+        <li>Video frames பெறப்படுகின்றன.</li>
+        <li>ஒவ்வொரு frame-லும் human body அல்லது relevant objects கண்டறியப்படுகின்றன.</li>
+        <li>Pose மற்றும் movement features extract செய்யப்படுகின்றன.</li>
+        <li>Temporal patterns analyse செய்யப்படுகின்றன.</li>
+        <li>Model activity category-ஐ predict செய்கிறது.</li>
+    </ol>
+
+    <h3>Technologies Used</h3>
+    <ul>
+        <li>CNN for visual feature extraction</li>
+        <li>RNN and LSTM for sequence learning</li>
+        <li>3D CNN for spatiotemporal features</li>
+        <li>Transformers for video understanding</li>
+    </ul>
+
+    <h3>Video Data vs Sensor Data</h3>
+    <ul>
+        <li><b>Video-based HAR:</b> Camera frames பயன்படுத்தி activities analyse செய்கிறது.</li>
+        <li><b>Sensor-based HAR:</b> Accelerometer மற்றும் gyroscope போன்ற sensor data பயன்படுத்துகிறது.</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Sports analytics</li>
+        <li>Human-computer interaction</li>
+        <li>Research on movement patterns</li>
+        <li>Smart environment applications</li>
+    </ul>
+
+    <h3>Challenges</h3>
+    <p>
+        Similar movements, camera angle, occlusion மற்றும் activity duration
+        ஆகியவை classification-ஐ கடினமாக்கலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 24: 3D COMPUTER VISION -->
+<section class="cv-topic">
+    <h2>24. 3D Computer Vision</h2>
+
+    <h3>What is 3D Computer Vision?</h3>
+    <p>
+        3D Computer Vision என்பது images, videos மற்றும் depth information
+        பயன்படுத்தி real-world objects மற்றும் environments-ன் three-dimensional
+        structure-ஐ analyse அல்லது reconstruct செய்யும் field ஆகும்.
+    </p>
+
+    <h3>2D vs 3D Vision</h3>
+    <ul>
+        <li><b>2D Vision:</b> Image-ல் width மற்றும் height information முக்கியம்.</li>
+        <li><b>3D Vision:</b> Width, height மற்றும் depth ஆகியவற்றை உள்ளடக்கிய spatial information பயன்படுத்தப்படுகிறது.</li>
+    </ul>
+
+    <h3>Important Concepts</h3>
+    <ul>
+        <li><b>Depth:</b> Camera-விலிருந்து object எவ்வளவு தொலைவில் உள்ளது என்ற information.</li>
+        <li><b>Point Cloud:</b> 3D space-ல் உள்ள பல points-ன் தொகுப்பு.</li>
+        <li><b>Depth Map:</b> Image pixels-க்கு தொடர்புடைய depth values கொண்ட representation.</li>
+        <li><b>3D Reconstruction:</b> Images அல்லது sensor data மூலம் 3D scene உருவாக்குதல்.</li>
+        <li><b>Stereo Vision:</b> இரண்டு camera views பயன்படுத்தி depth estimate செய்தல்.</li>
+    </ul>
+
+    <h3>How Does 3D Reconstruction Work?</h3>
+    <ol>
+        <li>ஒரு object அல்லது scene-ன் images அல்லது sensor data பெறப்படுகிறது.</li>
+        <li>Camera parameters மற்றும் visual features analyse செய்யப்படுகின்றன.</li>
+        <li>Different views இடையிலான relationships கண்டறியப்படுகின்றன.</li>
+        <li>Depth மற்றும் spatial positions estimate செய்யப்படுகின்றன.</li>
+        <li>3D representation உருவாக்கப்படுகிறது.</li>
+    </ol>
+
+    <h3>Technologies</h3>
+    <ul>
+        <li>Stereo Cameras</li>
+        <li>Depth Cameras</li>
+        <li>LiDAR</li>
+        <li>Structure from Motion (SfM)</li>
+        <li>Multi-View Stereo</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>3D modelling</li>
+        <li>Robotics</li>
+        <li>Architecture visualization</li>
+        <li>Augmented Reality</li>
+        <li>Autonomous systems research</li>
+    </ul>
+
+    <h3>Challenges</h3>
+    <p>
+        Reflective surfaces, transparent objects, poor lighting மற்றும்
+        inaccurate depth measurements காரணமாக 3D reconstruction பாதிக்கப்படலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 25: AUTONOMOUS VEHICLES -->
+<section class="cv-topic">
+    <h2>25. Autonomous Vehicles and Computer Vision</h2>
+
+    <h3>What are Autonomous Vehicles?</h3>
+    <p>
+        Autonomous Vehicles என்பது environment-ஐ sensors மற்றும் AI systems
+        மூலம் analyse செய்து சில அல்லது பல driving tasks-ஐ தானாகச் செய்ய
+        வடிவமைக்கப்பட்ட vehicles ஆகும்.
+    </p>
+
+    <h3>Role of Computer Vision</h3>
+    <p>
+        Computer Vision vehicle-ன் சுற்றுப்புறத்தில் உள்ள roads, lane markings,
+        traffic signs, pedestrians மற்றும் other objects-ஐ கண்டறிய உதவுகிறது.
+    </p>
+
+    <h3>Important Technologies</h3>
+    <ul>
+        <li><b>Object Detection:</b> Vehicles, people மற்றும் road objects கண்டறிதல்.</li>
+        <li><b>Lane Detection:</b> Road lane markings identify செய்தல்.</li>
+        <li><b>Traffic Sign Recognition:</b> Traffic signs மற்றும் signals-ஐ recognise செய்தல்.</li>
+        <li><b>Depth Estimation:</b> Objects-ன் distance estimate செய்தல்.</li>
+        <li><b>Sensor Fusion:</b> Camera, radar மற்றும் LiDAR போன்ற sensors-ன் information-ஐ இணைத்தல்.</li>
+    </ul>
+
+    <h3>How Does the System Work?</h3>
+    <ol>
+        <li>Cameras மற்றும் other sensors environment data பெறுகின்றன.</li>
+        <li>Computer Vision models objects மற்றும் road features கண்டறிகின்றன.</li>
+        <li>Other systems vehicle location மற்றும் surrounding conditions-ஐ estimate செய்கின்றன.</li>
+        <li>Planning systems possible actions-ஐ evaluate செய்கின்றன.</li>
+        <li>Vehicle control systems driving actions-ஐ நிர்வகிக்கின்றன.</li>
+    </ol>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Driver assistance systems</li>
+        <li>Automatic emergency braking</li>
+        <li>Lane departure warnings</li>
+        <li>Traffic sign recognition</li>
+        <li>Autonomous driving research</li>
+    </ul>
+
+    <h3>Challenges</h3>
+    <p>
+        Rain, fog, night conditions, unexpected road situations மற்றும் sensor
+        errors ஆகியவை system performance-ஐ பாதிக்கலாம்.
+        Safety-critical vehicle systems extensive testing மற்றும் human oversight
+        தேவைப்படுகின்றன.
+    </p>
+</section>
+
+<!-- TOPIC 26: COMPUTER VISION LIBRARIES -->
+<section class="cv-topic">
+    <h2>26. Computer Vision Libraries and Frameworks</h2>
+
+    <h3>What are Computer Vision Libraries?</h3>
+    <p>
+        Computer Vision Libraries என்பது images மற்றும் videos-ஐ process செய்யவும்,
+        AI models உருவாக்கவும், train செய்யவும், use செய்யவும் உதவும்
+        pre-built programming tools ஆகும்.
+    </p>
+
+    <h3>1. OpenCV</h3>
+    <p>
+        OpenCV என்பது image processing, video processing, feature detection
+        மற்றும் computer vision algorithms-க்கு பயன்படும் open-source library.
+    </p>
+    <pre><code>pip install opencv-python</code></pre>
+
+    <h3>2. TensorFlow</h3>
+    <p>
+        TensorFlow என்பது Machine Learning மற்றும் Deep Learning models
+        உருவாக்கவும் train செய்யவும் பயன்படும் framework.
+    </p>
+    <pre><code>pip install tensorflow</code></pre>
+
+    <h3>3. PyTorch</h3>
+    <p>
+        PyTorch என்பது neural networks மற்றும் deep learning research மற்றும்
+        applications உருவாக்கப் பயன்படும் framework.
+    </p>
+    <pre><code>pip install torch torchvision</code></pre>
+
+    <h3>4. MediaPipe</h3>
+    <p>
+        MediaPipe என்பது face, hand மற்றும் body landmark detection போன்ற
+        perception tasks-க்கு பயன்படும் framework.
+    </p>
+    <pre><code>pip install mediapipe</code></pre>
+
+    <h3>5. Ultralytics</h3>
+    <p>
+        Ultralytics package என்பது YOLO family models-ஐ பயன்படுத்தி
+        object detection, segmentation மற்றும் related vision tasks
+        செய்ய உதவுகிறது.
+    </p>
+    <pre><code>pip install ultralytics</code></pre>
+
+    <h3>Comparison</h3>
+    <ul>
+        <li><b>OpenCV:</b> Image மற்றும் video processing.</li>
+        <li><b>TensorFlow:</b> Deep Learning model development.</li>
+        <li><b>PyTorch:</b> Deep Learning research மற்றும் development.</li>
+        <li><b>MediaPipe:</b> Face, hand மற்றும் pose tasks.</li>
+        <li><b>Ultralytics:</b> YOLO-based object detection மற்றும் vision tasks.</li>
+    </ul>
+
+    <h3>How to Choose a Library?</h3>
+    <p>
+        Project requirements, hardware, model availability, documentation,
+        license மற்றும் Python version compatibility ஆகியவற்றைப் பார்த்து
+        library தேர்வு செய்ய வேண்டும்.
+    </p>
+</section>
+
+<!-- TOPIC 27: REAL-TIME COMPUTER VISION PROJECT -->
+<section class="cv-topic">
+    <h2>27. Building a Real-Time Computer Vision Project</h2>
+
+    <h3>Project: Live Camera Object Detection</h3>
+    <p>
+        இந்த project-ல் webcam video-வைப் பயன்படுத்தி real-time-ல் objects
+        detect செய்யும் basic application உருவாக்கப் போகிறோம்.
+        Pre-trained YOLO model பயன்படுத்தப்படும்.
+    </p>
+
+    <h3>Project Requirements</h3>
+    <ul>
+        <li>Python</li>
+        <li>OpenCV</li>
+        <li>Ultralytics YOLO</li>
+        <li>Working webcam</li>
+    </ul>
+
+    <h3>Installation</h3>
+    <pre><code>pip install opencv-python ultralytics</code></pre>
+
+    <h3>Python Code</h3>
+    <pre><code>import cv2
+from ultralytics import YOLO
+
+# Load pre-trained YOLO model
+model = YOLO("yolo26n.pt")
+
+# Open webcam
+camera = cv2.VideoCapture(0)
+
+if not camera.isOpened():
+    print("Camera could not be opened")
+else:
+    print("Camera started")
+    print("Press Q to close the window")
+
+    while True:
+
+        success, frame = camera.read()
+
+        if not success:
+            print("Frame could not be read")
+            break
+
+        # Detect objects
+        results = model(frame)
+
+        # Draw detections
+        annotated_frame = results[0].plot()
+
+        # Display result
+        cv2.imshow(
+            "AI Object Detection",
+            annotated_frame
+        )
+
+        # Exit when Q is pressed
+        if cv2.waitKey(1) & 0xFF == ord("q"):
+            break
+
+    camera.release()
+    cv2.destroyAllWindows()</code></pre>
+
+    <h3>How Does This Project Work?</h3>
+    <ol>
+        <li>YOLO pre-trained model load செய்யப்படுகிறது.</li>
+        <li>Webcam open செய்யப்படுகிறது.</li>
+        <li>Camera ஒவ்வொரு frame-ஐயும் capture செய்கிறது.</li>
+        <li>YOLO model frame-ல் உள்ள supported objects-ஐ detect செய்கிறது.</li>
+        <li>Detected objects-க்கு bounding boxes மற்றும் labels உருவாக்கப்படுகின்றன.</li>
+        <li>OpenCV video window-ல் result காட்டப்படுகிறது.</li>
+        <li>Q key அழுத்தும்போது application close ஆகிறது.</li>
+    </ol>
+
+    <h3>Example Output</h3>
+    <p>
+        Camera frame-ல் model detect செய்யக்கூடிய objects இருந்தால்,
+        அவற்றைச் சுற்றி bounding boxes மற்றும் class labels காட்டப்படும்.
+        Actual detections camera view மற்றும் model-ஐப் பொறுத்து மாறும்.
+    </p>
+
+    <h3>What You Learned</h3>
+    <ul>
+        <li>Webcam input</li>
+        <li>Real-time video processing</li>
+        <li>Pre-trained YOLO model</li>
+        <li>Object detection</li>
+        <li>OpenCV display operations</li>
+    </ul>
+
+    <h3>Project Limitations</h3>
+    <p>
+        இந்த demo supported object categories-ஐ மட்டுமே கண்டறிய முடியும்.
+        Performance computer hardware, camera quality மற்றும் lighting-ஐப்
+        பொறுத்து மாறும். இது learning demonstration மட்டுமே; safety-critical
+        monitoring அல்லது decisions-க்கு பயன்படுத்தக் கூடாது.
+    </p>
+
+    <h3>Important Note</h3>
+    <p>
+        இந்த project run செய்ய webcam permission தேவை. YOLO model weights
+        முதல் முறையாக download ஆக internet தேவைப்படலாம். Camera-வைப் பயன்படுத்தும்
+        முன் அருகிலுள்ளவர்களின் privacy மற்றும் consent-ஐ மதிக்க வேண்டும்.
+    </p>
+</section>
+
+
+</main>
+
+</body>
+</html>

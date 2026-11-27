@@ -1,0 +1,816 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Machine Learning | AI Learn Hub</title>
+<link rel="stylesheet" href="../style.css">
+
+<style>
+.ml-page {
+    max-width: 1100px;
+    margin: auto;
+    padding: 45px 20px;
+    color: white;
+}
+
+.ml-hero {
+    padding: 40px 25px;
+    text-align: center;
+    border: 1px solid #00f5ff;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #101528, #21143b);
+}
+
+.ml-hero h1 {
+    color: #00f5ff;
+    font-size: 38px;
+}
+
+.ml-page section {
+    margin: 30px 0;
+    padding: 25px;
+    background: #101528;
+    border: 1px solid #26334f;
+    border-radius: 15px;
+}
+
+.ml-page h2 {
+    color: #00f5ff;
+}
+
+.ml-page h3 {
+    color: #a855f7;
+}
+
+.ml-page p,
+.ml-page li {
+    color: #cbd5e1;
+    line-height: 1.9;
+}
+
+.ml-page strong {
+    color: #00f5ff;
+}
+
+.ml-example {
+    background: #171f38;
+    border-left: 4px solid #a855f7;
+    padding: 15px;
+    margin: 18px 0;
+    border-radius: 8px;
+}
+
+.ml-page .next-btn {
+    display: inline-block;
+    padding: 13px 22px;
+    background: #00f5ff;
+    color: #050711;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="../index.html">AIHUB.</a>
+    <a href="../index.html">Home</a>
+</nav>
+
+<main class="ml-page">
+
+<div class="ml-hero">
+    <h1>MACHINE LEARNING</h1>
+    <p>Discover how computers learn from data and make predictions.</p>
+    <p>Beginner Friendly | 18 Detailed Topics | Tamil + English</p>
+</div>
+
+<section>
+<h2>1. Introduction to Machine Learning</h2>
+
+<p>
+Machine Learning (ML) என்பது Artificial Intelligence-ன்
+முக்கியமான ஒரு பிரிவாகும். இது கணினிகள் Data-விலிருந்து
+Patterns கற்றுக்கொண்டு கணிப்புகளை உருவாக்க உதவுகிறது.
+</p>
+
+<p>
+Traditional Programming-ல் நாம் கணினிக்கு Rules
+எழுதிக் கொடுக்கிறோம். ஆனால் Machine Learning-ல்
+Data மற்றும் Learning Algorithm பயன்படுத்தி
+கணினி ஒரு Model-ஐ உருவாக்குகிறது.
+</p>
+
+<p>
+Machine Learning பல துறைகளில் பயன்படுகிறது.
+உதாரணமாக Email Spam Detection, Movie Recommendations,
+Weather Prediction போன்றவை.
+</p>
+
+<div class="ml-example">
+<strong>Example:</strong><br>
+YouTube-ல் நீ பார்க்கும் Videos அடிப்படையில்,
+உனக்குப் பிடிக்கக்கூடிய Videos-ஐ பரிந்துரைப்பதில்
+Machine Learning பயன்படலாம்.
+</div>
+</section>
+
+<section>
+<h2>2. What is Machine Learning?</h2>
+
+<p>
+Machine Learning என்பது கணினிகள் வெளிப்படையாக
+ஒவ்வொரு விதியையும் எழுதிக் கொடுக்காமல்,
+Data-விலிருந்து கற்றுக்கொள்ள உதவும் தொழில்நுட்பமாகும்.
+</p>
+
+<p>
+ஒரு Machine Learning Model-க்கு Data கொடுக்கப்படுகிறது.
+அந்த Data-வில் உள்ள Patterns மற்றும் தொடர்புகளை
+Algorithm கற்றுக்கொள்கிறது.
+</p>
+
+<p>
+பிறகு புதிய Data கொடுக்கும்போது, Model கற்றுக்கொண்ட
+தகவல்களின் அடிப்படையில் ஒரு Prediction அல்லது
+Decision வழங்குகிறது.
+</p>
+
+<h3>Traditional Programming</h3>
+<p>
+Input + Rules → Output
+</p>
+
+<h3>Machine Learning</h3>
+<p>
+Training Data + Learning Algorithm → Model
+</p>
+
+<div class="ml-example">
+<strong>Example:</strong><br>
+Traditional Programming: Spam Email-ஐ கண்டறிய
+நாம் குறிப்பிட்ட Rules எழுதலாம்.<br>
+Machine Learning: பல Spam மற்றும் Normal Emails
+உதவியுடன் Model Patterns கற்றுக்கொள்ளும்.
+</div>
+</section>
+
+<section>
+<h2>3. How Machine Learning Works</h2>
+
+<p>
+Machine Learning ஒரு குறிப்பிட்ட செயல்முறையைப்
+பின்பற்றி Data-விலிருந்து Model உருவாக்குகிறது.
+</p>
+
+<h3>Step 1 – Data Collection</h3>
+<p>
+தேவையான தகவல்கள் பல்வேறு ஆதாரங்களிலிருந்து
+சேகரிக்கப்படுகின்றன.
+</p>
+
+<h3>Step 2 – Data Cleaning</h3>
+<p>
+தவறான தகவல்கள், Duplicate Records மற்றும்
+Missing Values போன்றவை கவனிக்கப்படுகின்றன.
+</p>
+
+<h3>Step 3 – Data Preparation</h3>
+<p>
+Data Model பயன்படுத்துவதற்கு ஏற்ற வகையில்
+ஒழுங்குபடுத்தப்படுகிறது.
+</p>
+
+<h3>Step 4 – Algorithm Selection</h3>
+<p>
+பிரச்சினைக்கு ஏற்ற Machine Learning Algorithm
+தேர்வு செய்யப்படுகிறது.
+</p>
+
+<h3>Step 5 – Model Training</h3>
+<p>
+Training Data மூலம் Model கற்றுக்கொண்டு
+தனது Parameters-ஐ மேம்படுத்துகிறது.
+</p>
+
+<h3>Step 6 – Model Testing</h3>
+<p>
+புதிய Data-வில் Model சரியாகச் செயல்படுகிறதா
+என்று சோதிக்கப்படுகிறது.
+</p>
+
+<h3>Step 7 – Prediction</h3>
+<p>
+பயிற்சி பெற்ற Model புதிய Input-க்கு
+Prediction வழங்குகிறது.
+</p>
+
+<div class="ml-example">
+<strong>Example – House Price Prediction:</strong><br>
+Data: வீடுகளின் பரப்பளவு, அறைகள் எண்ணிக்கை,
+இடம் மற்றும் விலை.<br>
+Training: இந்தத் தகவல்களுக்கிடையிலான
+தொடர்புகளை Model கற்றுக்கொள்கிறது.<br>
+Prediction: புதிய வீட்டின் விவரங்களைக் கொடுத்தால்
+அதன் விலையை Model கணிக்கிறது.
+</div>
+</section>
+
+<section>
+<h2>4. AI vs Machine Learning vs Deep Learning</h2>
+
+<h3>Artificial Intelligence (AI)</h3>
+<p>
+AI என்பது கணினிகள் அறிவுசார் பணிகளைச் செய்ய
+உதவும் பெரிய தொழில்நுட்பத் துறை.
+</p>
+
+<h3>Machine Learning (ML)</h3>
+<p>
+ML என்பது Data-விலிருந்து Patterns கற்றுக்கொண்டு
+Prediction செய்யும் AI-ன் ஒரு பிரிவு.
+</p>
+
+<h3>Deep Learning (DL)</h3>
+<p>
+DL என்பது பல அடுக்குகளைக் கொண்ட Neural Networks
+மூலம் சிக்கலான Patterns கற்றுக்கொள்ளும்
+Machine Learning-ன் ஒரு பிரிவு.
+</p>
+
+<div class="ml-example">
+<strong>Relationship:</strong><br>
+Artificial Intelligence → Machine Learning → Deep Learning
+</div>
+
+<p>
+AI என்பது மிகப் பெரிய துறை.
+Machine Learning அதற்குள் வருகிறது.
+Deep Learning என்பது Machine Learning-ன்
+ஒரு சிறப்புப் பிரிவாகும்.
+</p>
+</section>
+
+<section>
+<h2>5. Data, Features and Labels</h2>
+
+<p>
+Machine Learning-ல் Data மிகவும் முக்கியமானது.
+Model கற்றுக்கொள்வதற்கு Data பயன்படுத்தப்படுகிறது.
+</p>
+
+<h3>Dataset</h3>
+<p>
+ஒரு குறிப்பிட்ட பிரச்சினைக்காகச் சேகரிக்கப்பட்ட
+தரவுகளின் தொகுப்பு Dataset எனப்படும்.
+</p>
+
+<h3>Features</h3>
+<p>
+ஒரு Data Record-ஐ விவரிக்கும் Input தகவல்கள்
+Features எனப்படும்.
+</p>
+
+<h3>Label</h3>
+<p>
+Model கணிக்க வேண்டிய சரியான பதில் அல்லது
+Target Value Label எனப்படும்.
+</p>
+
+<h3>Example – House Price</h3>
+
+<p>
+ஒரு வீட்டின் விலையைக் கணிக்க வேண்டுமெனில்:
+</p>
+
+<ul>
+<li>Area – வீட்டின் பரப்பளவு.</li>
+<li>Bedrooms – அறைகளின் எண்ணிக்கை.</li>
+<li>Location – வீட்டின் அமைவிடம்.</li>
+<li>Price – கணிக்க வேண்டிய விலை (Label).</li>
+</ul>
+
+<div class="ml-example">
+<strong>Remember:</strong><br>
+Features = Input Information<br>
+Label = Target Answer
+</div>
+</section>
+
+<section>
+<h2>6. Training, Validation and Testing Data</h2>
+
+<p>
+ஒரு Machine Learning Dataset பொதுவாக
+வெவ்வேறு பகுதிகளாகப் பிரிக்கப்படுகிறது.
+இதன் மூலம் Model கற்றுக்கொள்வதையும்
+செயல்திறனையும் மதிப்பிட முடியும்.
+</p>
+
+<h3>Training Data</h3>
+<p>
+Model கற்றுக்கொள்ளப் பயன்படுத்தப்படும் Data.
+</p>
+
+<h3>Validation Data</h3>
+<p>
+Model-ன் அமைப்புகளைத் தேர்வு செய்யவும்,
+Training நேரத்தில் அதன் செயல்திறனை
+மதிப்பிடவும் பயன்படும் Data.
+</p>
+
+<h3>Testing Data</h3>
+<p>
+Training மற்றும் Model Selection முடிந்த பிறகு,
+Model புதிய Data-வில் எவ்வாறு செயல்படுகிறது
+என்பதை மதிப்பிடப் பயன்படும் Data.
+</p>
+
+<div class="ml-example">
+<strong>Example:</strong><br>
+1000 Records உள்ள Dataset ஒன்றை எடுத்துக்கொள்வோம்.<br>
+700 – Training Data<br>
+150 – Validation Data<br>
+150 – Testing Data<br><br>
+இது ஒரு எடுத்துக்காட்டு மட்டுமே.
+Data Split தேவைக்கேற்ப மாறலாம்.
+</div>
+</section>
+
+<section>
+<h2>7. Supervised Learning</h2>
+
+<p>
+Supervised Learning என்பது Label செய்யப்பட்ட
+Training Data மூலம் Model கற்றுக்கொள்ளும்
+Machine Learning முறை.
+</p>
+
+<p>
+இதில் Input மற்றும் அதற்கான சரியான Output
+இரண்டும் Training நேரத்தில் வழங்கப்படும்.
+</p>
+
+<h3>Classification</h3>
+<p>
+Data-வை குறிப்பிட்ட Categories-ஆகப் பிரிக்கும்
+முறை.
+</p>
+
+<h3>Regression</h3>
+<p>
+ஒரு எண்ணியல் மதிப்பைக் கணிக்கும் முறை.
+</p>
+
+<div class="ml-example">
+<strong>Example:</strong><br>
+Email Spam Detection – Spam அல்லது Not Spam
+என்று வகைப்படுத்துதல்.<br>
+House Price Prediction – வீட்டின் விலையைக் கணித்தல்.
+</div>
+</section>
+
+<section>
+<h2>8. Unsupervised Learning</h2>
+
+<p>
+Unsupervised Learning என்பது Label இல்லாத
+Data-வில் உள்ள Patterns மற்றும் Groups-ஐ
+கண்டறிய உதவும் Machine Learning முறை.
+</p>
+
+<p>
+இதில் Model-க்கு ஒவ்வொரு Input-க்கும் சரியான
+Output முன்கூட்டியே வழங்கப்படுவதில்லை.
+</p>
+
+<h3>Clustering</h3>
+<p>
+ஒத்த தன்மையுள்ள Data Points-ஐ குழுக்களாகப்
+பிரிக்கும் முறை.
+</p>
+
+<h3>Association</h3>
+<p>
+தரவுகளுக்கிடையே அடிக்கடி காணப்படும்
+தொடர்புகளைக் கண்டறியும் முறை.
+</p>
+
+<div class="ml-example">
+<strong>Example:</strong><br>
+ஒரு கடையின் வாடிக்கையாளர்களின் வாங்கும் பழக்கத்தை
+ஆய்வு செய்து, ஒத்த பழக்கமுள்ள வாடிக்கையாளர்களை
+வெவ்வேறு குழுக்களாகப் பிரிக்கலாம்.
+</div>
+</section>
+
+<section>
+<h2>9. Reinforcement Learning</h2>
+
+<p>
+Reinforcement Learning என்பது Agent தனது
+சுற்றுப்புறத்துடன் தொடர்புகொண்டு,
+Rewards மற்றும் Penalties போன்ற Feedback மூலம்
+செயல்பாடுகளை மேம்படுத்திக் கற்றுக்கொள்ளும் முறை.
+</p>
+
+<h3>Agent</h3>
+<p>
+செயல்களைச் செய்யும் கற்றல் அமைப்பு.
+</p>
+
+<h3>Environment</h3>
+<p>
+Agent செயல்படும் சூழல்.
+</p>
+
+<h3>Action</h3>
+<p>
+Agent தேர்வு செய்து செய்யும் செயல்.
+</p>
+
+<h3>Reward</h3>
+<p>
+ஒரு செயலுக்குப் பிறகு கிடைக்கும் Feedback.
+</p>
+
+<h3>Policy</h3>
+<p>
+எந்த சூழலில் எந்தச் செயலைத் தேர்வு செய்ய வேண்டும்
+என்பதை வழிநடத்தும் Strategy.
+</p>
+
+<div class="ml-example">
+<strong>Example:</strong><br>
+ஒரு Computer Game-ல் Agent பல்வேறு
+செயல்களை முயற்சித்து, கிடைக்கும் Rewards
+அடிப்படையில் தனது Strategy-ஐ மேம்படுத்தலாம்.
+</div>
+</section>
+
+<section>
+<h2>10. Classification</h2>
+
+<p>
+Classification என்பது Supervised Learning-ன்
+ஒரு வகையாகும். இது Input Data-வை ஏற்கனவே
+வரையறுக்கப்பட்ட Categories-ல் ஒன்றாக வகைப்படுத்துகிறது.
+</p>
+
+<h3>Binary Classification</h3>
+<p>
+இரண்டு Categories மட்டுமே இருக்கும்.
+</p>
+<p>Example: Spam / Not Spam.</p>
+
+<h3>Multi-Class Classification</h3>
+<p>
+இரண்டுக்கும் மேற்பட்ட Categories இருக்கும்.
+</p>
+<p>Example: Cat / Dog / Bird.</p>
+
+<h3>Multi-Label Classification</h3>
+<p>
+ஒரே Input-க்கு ஒன்றுக்கும் மேற்பட்ட Labels
+வழங்கப்படலாம்.
+</p>
+<p>Example: ஒரு புகைப்படத்தில் Person, Car மற்றும் Tree
+என்ற Labels இருக்கலாம்.</p>
+
+<div class="ml-example">
+<strong>Remember:</strong><br>
+Classification = Category Prediction.
+</div>
+</section>
+
+<section>
+<h2>11. Regression</h2>
+
+<p>
+Regression என்பது Supervised Learning-ன்
+ஒரு வகையாகும். இது ஒரு எண்ணியல் மதிப்பைக்
+கணிக்கப் பயன்படுகிறது.
+</p>
+
+<p>
+Features மற்றும் Target Value இடையிலான
+தொடர்பைப் பயன்படுத்தி Model கணிப்பை உருவாக்குகிறது.
+</p>
+
+<h3>Linear Regression</h3>
+<p>
+தரவுகளுக்கிடையே தோராயமான நேர்கோட்டுத்
+தொடர்பைப் பயன்படுத்தி ஒரு மதிப்பைக் கணிக்கும் முறை.
+</p>
+
+<h3>Examples</h3>
+<ul>
+<li>வீட்டின் விலையைக் கணித்தல்.</li>
+<li>விற்பனை அளவைக் கணித்தல்.</li>
+<li>வெப்பநிலையைக் கணித்தல்.</li>
+<li>பொருளின் தேவையை மதிப்பிடுதல்.</li>
+</ul>
+
+<div class="ml-example">
+<strong>Remember:</strong><br>
+Regression = Numerical Value Prediction.
+</div>
+</section>
+
+<section>
+<h2>12. Clustering</h2>
+
+<p>
+Clustering என்பது Unsupervised Learning-ன்
+ஒரு முக்கியமான முறையாகும்.
+</p>
+
+<p>
+ஒத்த Features கொண்ட Data Points ஒன்றாக
+குழுவாக்கப்படுகின்றன.
+</p>
+
+<h3>How It Works</h3>
+<p>
+முதலில் Data Points ஆய்வு செய்யப்படுகின்றன.
+பின்னர் அவற்றுக்கிடையிலான Similarities
+அடிப்படையில் Groups உருவாக்கப்படுகின்றன.
+</p>
+
+<h3>K-Means Clustering</h3>
+<p>
+K-Means என்பது Data-வை குறிப்பிட்ட எண்ணிக்கையிலான
+K குழுக்களாகப் பிரிக்கும் பிரபலமான Algorithm ஆகும்.
+</p>
+
+<div class="ml-example">
+<strong>Example:</strong><br>
+ஒரு Online Store தனது வாடிக்கையாளர்களை
+வாங்கும் பழக்கத்தின் அடிப்படையில் குழுக்களாகப்
+பிரிக்க Clustering பயன்படுத்தலாம்.
+</div>
+</section>
+
+<section>
+<h2>13. Important Machine Learning Algorithms</h2>
+
+<h3>1. Linear Regression</h3>
+<p>
+எண்ணியல் மதிப்புகளைக் கணிக்கப் பயன்படும்
+Regression Algorithm.
+</p>
+
+<h3>2. Logistic Regression</h3>
+<p>
+பொதுவாக Classification பிரச்சினைகளுக்குப்
+பயன்படுத்தப்படும் Algorithm.
+</p>
+
+<h3>3. Decision Tree</h3>
+<p>
+கேள்விகள் மற்றும் நிபந்தனைகளின் அடிப்படையில்
+முடிவுகளை உருவாக்கும் Tree போன்ற அமைப்பு.
+</p>
+
+<h3>4. Random Forest</h3>
+<p>
+பல Decision Trees-ன் முடிவுகளை இணைத்து
+Prediction உருவாக்கும் Ensemble Algorithm.
+</p>
+
+<h3>5. K-Nearest Neighbors (KNN)</h3>
+<p>
+அருகிலுள்ள Data Points-ஐ அடிப்படையாகக் கொண்டு
+Classification அல்லது Regression செய்யும் முறை.
+</p>
+
+<h3>6. Support Vector Machine (SVM)</h3>
+<p>
+Categories-ஐப் பிரிக்கும் சிறந்த Boundary-ஐ
+கண்டறிய முயலும் Algorithm.
+</p>
+
+<h3>7. K-Means</h3>
+<p>
+Data Points-ஐ குழுக்களாகப் பிரிக்கும்
+Clustering Algorithm.
+</p>
+
+<div class="ml-example">
+<strong>Important:</strong><br>
+ஒவ்வொரு Algorithm-க்கும் தனித்தனி பயன்பாடுகள்,
+நன்மைகள் மற்றும் வரம்புகள் உள்ளன.
+ஒரே Algorithm எல்லாப் பிரச்சினைகளுக்கும்
+சிறந்ததாக இருக்காது.
+</div>
+</section>
+
+<section>
+<h2>14. Model Evaluation</h2>
+
+<p>
+Model Evaluation என்பது Machine Learning Model
+எவ்வளவு சிறப்பாகச் செயல்படுகிறது என்பதை
+அளவிடும் செயல்முறையாகும்.
+</p>
+
+<h3>Accuracy</h3>
+<p>
+மொத்த Prediction-களில் சரியான Prediction-களின்
+விகிதம் Accuracy எனப்படும்.
+</p>
+
+<h3>Precision</h3>
+<p>
+Positive என்று Model கணித்தவற்றில் உண்மையில்
+Positive ஆனவற்றின் விகிதம் Precision ஆகும்.
+</p>
+
+<h3>Recall</h3>
+<p>
+உண்மையில் Positive ஆனவற்றில் Model சரியாக
+அடையாளம் கண்டவற்றின் விகிதம் Recall ஆகும்.
+</p>
+
+<h3>Overfitting</h3>
+<p>
+Training Data-வை Model மிக அதிகமாகப் பொருத்திக்
+கொண்டு புதிய Data-வில் மோசமாகச் செயல்படுவது.
+</p>
+
+<h3>Underfitting</h3>
+<p>
+Training Data-வில் உள்ள Patterns-ஐ Model
+போதுமான அளவு கற்றுக்கொள்ளாத நிலை.
+</p>
+
+<div class="ml-example">
+<strong>Remember:</strong><br>
+Model Evaluation மூலம் Model-ன் பலம்,
+பலவீனம் மற்றும் மேம்படுத்த வேண்டிய பகுதிகளை
+அறிய முடியும்.
+</div>
+</section>
+
+<section>
+<h2>15. Feature Engineering</h2>
+
+<p>
+Feature Engineering என்பது Raw Data-விலிருந்து
+Model-க்கு பயனுள்ள Features-ஐ உருவாக்குதல்,
+தேர்வு செய்தல் அல்லது மாற்றுதல் ஆகும்.
+</p>
+
+<h3>Feature Creation</h3>
+<p>
+ஏற்கனவே உள்ள Data-வைப் பயன்படுத்தி புதிய
+பயனுள்ள Features உருவாக்குதல்.
+</p>
+
+<h3>Feature Selection</h3>
+<p>
+Prediction-க்கு முக்கியமான Features-ஐத்
+தேர்ந்தெடுத்தல்.
+</p>
+
+<h3>Feature Transformation</h3>
+<p>
+Data-வை Model-க்கு ஏற்ற வகையில் மாற்றுதல்.
+</p>
+
+<div class="ml-example">
+<strong>Example:</strong><br>
+ஒரு நபரின் Date of Birth கொடுக்கப்பட்டால்,
+அதிலிருந்து Age என்ற புதிய Feature உருவாக்கலாம்.
+</div>
+</section>
+
+<section>
+<h2>16. Real-Life Applications of Machine Learning</h2>
+
+<h3>Education</h3>
+<p>
+மாணவர்களின் Learning Patterns அடிப்படையில்
+பாடங்கள் மற்றும் பயிற்சிகளைப் பரிந்துரைக்க உதவுகிறது.
+</p>
+
+<h3>Healthcare</h3>
+<p>
+மருத்துவத் தரவுகளைப் பகுப்பாய்வு செய்து
+மருத்துவர்களுக்கு உதவலாம்.
+</p>
+
+<h3>Banking</h3>
+<p>
+சந்தேகத்திற்குரிய பரிவர்த்தனைகளை அடையாளம் காண
+பயன்படுகிறது.
+</p>
+
+<h3>E-Commerce</h3>
+<p>
+வாடிக்கையாளர்களின் விருப்பங்களுக்கு ஏற்ற
+பொருட்களைப் பரிந்துரைக்கிறது.
+</p>
+
+<h3>Transportation</h3>
+<p>
+Traffic Patterns மற்றும் பயண நேரத்தை
+கணிக்க உதவுகிறது.
+</p>
+
+<h3>Agriculture</h3>
+<p>
+பயிர்களின் நிலை மற்றும் விவசாயத் தரவுகளை
+ஆய்வு செய்யப் பயன்படுகிறது.
+</p>
+
+<h3>Entertainment</h3>
+<p>
+திரைப்படங்கள், இசை மற்றும் Videos-ஐ
+பரிந்துரைக்கிறது.
+</p>
+</section>
+
+<section>
+<h2>17. Advantages and Disadvantages</h2>
+
+<h3>Advantages</h3>
+<ul>
+<li>Data-வில் உள்ள Patterns-ஐக் கண்டறிய உதவுகிறது.</li>
+<li>Prediction மற்றும் Recommendations வழங்குகிறது.</li>
+<li>பெரிய Data-வைச் செயலாக்க உதவுகிறது.</li>
+<li>சில பணிகளை தானியக்கமாக்குகிறது.</li>
+<li>பல்வேறு துறைகளில் பயன்படுகிறது.</li>
+</ul>
+
+<h3>Disadvantages</h3>
+<ul>
+<li>தரமான Data தேவைப்படுகிறது.</li>
+<li>Training-க்கு நேரமும் கணினி வளங்களும் தேவைப்படலாம்.</li>
+<li>Bias உள்ள Data தவறான முடிவுகளை ஏற்படுத்தலாம்.</li>
+<li>Overfitting போன்ற பிரச்சினைகள் ஏற்படலாம்.</li>
+<li>Model முடிவுகளைச் சரிபார்ப்பது அவசியம்.</li>
+</ul>
+</section>
+
+<section>
+<h2>18. Complete Summary and Important Terms</h2>
+
+<p>
+Machine Learning என்பது Data-விலிருந்து கற்றுக்கொண்டு
+Prediction அல்லது Decision வழங்கும் AI தொழில்நுட்பப்
+பிரிவாகும்.
+</p>
+
+<p>
+Supervised Learning, Unsupervised Learning மற்றும்
+Reinforcement Learning ஆகியவை அதன் முக்கியமான
+கற்றல் முறைகளாகும்.
+</p>
+
+<p>
+Classification, Regression மற்றும் Clustering போன்ற
+முறைகள் வெவ்வேறு பிரச்சினைகளைத் தீர்க்கப் பயன்படுகின்றன.
+</p>
+
+<h3>Important Terminology</h3>
+
+<ul>
+<li><strong>Machine Learning:</strong> தரவுகளிலிருந்து கற்றுக்கொள்ளும் முறை.</li>
+<li><strong>Dataset:</strong> தரவுகளின் தொகுப்பு.</li>
+<li><strong>Feature:</strong> Input தகவல்.</li>
+<li><strong>Label:</strong> Target Answer.</li>
+<li><strong>Algorithm:</strong> கற்றல் அல்லது கணக்கீட்டு வழிமுறை.</li>
+<li><strong>Model:</strong> கற்றுக்கொண்ட கணினி மாதிரி.</li>
+<li><strong>Training:</strong> Model கற்றுக்கொள்ளும் செயல்முறை.</li>
+<li><strong>Testing:</strong> Model செயல்திறனைச் சோதித்தல்.</li>
+<li><strong>Classification:</strong> Category Prediction.</li>
+<li><strong>Regression:</strong> Numerical Prediction.</li>
+<li><strong>Clustering:</strong> ஒத்த Data-வை குழுவாக்குதல்.</li>
+<li><strong>Accuracy:</strong> சரியான Prediction-களின் விகிதம்.</li>
+<li><strong>Overfitting:</strong> Training Data-வுடன் மிகையாகப் பொருந்துதல்.</li>
+<li><strong>Underfitting:</strong> போதுமான அளவு கற்றுக்கொள்ளாமை.</li>
+<li><strong>Feature Engineering:</strong> பயனுள்ள Features உருவாக்குதல்.</li>
+</ul>
+
+<div class="ml-example">
+<strong>Final Learning Point:</strong><br>
+Machine Learning என்பது AI உலகின் முக்கியமான
+பகுதி. Data, Algorithms மற்றும் Model Training
+ஆகியவற்றின் மூலம் கணினிகள் புதிய தகவல்களை
+கணிக்கவும் முடிவுகளை உருவாக்கவும் உதவுகிறது.
+</div>
+
+<a class="next-btn" href="../index.html">Back to Home ↗</a>
+
+</section>
+
+</main>
+
+</body>
+</html>

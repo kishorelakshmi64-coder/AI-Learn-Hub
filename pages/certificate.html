@@ -1,0 +1,298 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Learn Hub - Certificate</title>
+    <link rel="stylesheet" href="../style.css">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #050914;
+    font-family: 'Segoe UI', sans-serif;
+    color: #e5e7eb;
+}
+
+.certificate-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    background:
+        radial-gradient(circle at 20% 20%, #12352e 0%, transparent 35%),
+        radial-gradient(circle at 80% 80%, #172b4d 0%, transparent 35%),
+        #050914;
+}
+
+.certificate-box {
+    width: 100%;
+    max-width: 650px;
+    padding: 45px 35px;
+    text-align: center;
+    background: rgba(10, 20, 35, 0.95);
+    border: 1px solid #b99a50;
+    outline: 1px solid rgba(34, 197, 94, 0.4);
+    outline-offset: 8px;
+    box-shadow: 0 0 50px rgba(34, 197, 94, 0.12);
+}
+
+.certificate-box > h1 {
+    color: #d7b86a;
+    letter-spacing: 8px;
+    font-size: 28px;
+}
+
+.certificate-label {
+    color: #22c55e;
+    font-size: 20px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin: 35px 0;
+}
+
+.certificate-box > p {
+    color: #aab8c9;
+    line-height: 1.8;
+}
+
+#studentName,
+#courseName {
+    width: 100%;
+    max-width: 420px;
+    padding: 15px;
+    margin: 15px auto;
+    display: block;
+    color: white;
+    background: #101d2e;
+    border: 1px solid #b99a50;
+    border-radius: 4px;
+    font-size: 15px;
+    outline: none;
+}
+
+#studentName:focus,
+#courseName:focus {
+    border-color: #22c55e;
+    box-shadow: 0 0 12px #22c55e44;
+}
+
+.certificate-box button,
+#certificateResult button {
+    padding: 14px 25px;
+    margin-top: 20px;
+    background: linear-gradient(135deg, #d7b86a, #a77b29);
+    color: #101827;
+    border: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.certificate {
+    position: relative;
+    margin-top: 35px;
+    padding: 45px 25px;
+    background: #081426;
+    color: #e8edf5;
+    border: 7px double #c6a45b;
+    outline: 1px solid #22c55e;
+    outline-offset: -17px;
+    text-align: center;
+}
+
+.certificate h1 {
+    color: #d7b86a;
+    letter-spacing: 7px;
+    font-size: 26px;
+}
+
+.certificate h2 {
+    color: #22c55e;
+    letter-spacing: 2px;
+    font-size: 19px;
+}
+
+.certificate h3 {
+    color: #e6c778;
+    font-size: 25px;
+}
+
+.certificate p {
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+@media print {
+    @page {
+        size: A4 landscape;
+        margin: 10mm;
+    }
+
+    body {
+        background: white;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    body * {
+        visibility: hidden;
+    }
+
+    #certificateResult,
+    #certificateResult * {
+        visibility: visible;
+    }
+
+    #certificateResult {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+    }
+
+    .certificate {
+        margin: 0;
+        min-height: 180mm;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    #certificateResult button {
+        display: none;
+    }
+}
+
+.ai-emblem {
+    width: 145px;
+    height: 145px;
+    margin: 25px auto;
+    border: 2px solid #c6a45b;
+    outline: 1px solid #22c55e;
+    outline-offset: 6px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle, #173c35, #081426 70%);
+    box-shadow: 0 0 25px #22c55e33;
+}
+
+.emblem-core {
+    color: #e6c778;
+    font-size: 48px;
+    line-height: 1;
+}
+
+.ai-emblem span {
+    color: #e6c778;
+    font-size: 8px;
+    letter-spacing: 1px;
+    margin-top: 7px;
+}
+
+.ai-emblem small {
+    color: #aab8c9;
+    font-size: 6px;
+    margin-top: 5px;
+}
+
+</style>
+
+</head>
+<body>
+
+    <div class="certificate-page">
+        <div class="certificate-box">
+
+            <h1>AI LEARN HUB</h1>
+
+<div class="ai-emblem">
+    <div class="emblem-core">✦</div>
+    <span>ARTIFICIAL INTELLIGENCE</span>
+    <small>KNOWLEDGE • INNOVATION • FUTURE</small>
+</div>
+
+            <p class="certificate-label">CERTIFICATE OF COMPLETION</p>
+
+            <p>This certificate is proudly presented to</p>
+
+            <input
+                type="text"
+                id="studentName"
+                placeholder="Enter Student Name"
+            >
+
+            <p>For successfully completing the course</p>
+
+            <select id="courseName">
+                <option value="">Select Your Course</option>
+                <option>AI Fundamentals</option>
+                <option>Mathematics for AI</option>
+                <option>Python for AI</option>
+                <option>Machine Learning</option>
+                <option>Deep Learning</option>
+                <option>Natural Language Processing</option>
+                <option>Computer Vision</option>
+                <option>Generative AI</option>
+                <option>Prompt Engineering</option>
+                <option>AI Tools</option>
+            </select>
+
+            <p id="date"></p>
+
+            <button onclick="generateCertificate()">
+                Generate Certificate
+            </button>
+
+            <div id="certificateResult"></div>
+
+        </div>
+    </div>
+
+    <script>
+        function generateCertificate() {
+            const name = document.getElementById("studentName").value;
+            const course = document.getElementById("courseName").value;
+
+            if (name.trim() === "" || course === "") {
+                alert("Please enter your name and select a course.");
+                return;
+            }
+
+            const today = new Date().toLocaleDateString();
+
+            document.getElementById("certificateResult").innerHTML = `
+                <div class="certificate">
+                    <h1>AI LEARN HUB</h1>
+
+<div class="ai-emblem">
+    <div class="emblem-core">✦</div>
+    <span>ARTIFICIAL INTELLIGENCE</span>
+    <small>KNOWLEDGE • INNOVATION • FUTURE</small>
+</div>
+
+<h2>CERTIFICATE OF COMPLETION</h2>
+                    <p>This certificate is presented to</p>
+                    <h2>${name.replace(/[&<>"']/g, "")}</h2>
+                    <p>For completing</p>
+                    <h3>${course}</h3>
+                    <p>Date: ${today}</p>
+                    <p>Certificate ID: AILH-${Date.now()}</p>
+                </div>
+                <button onclick="window.print()">Download / Print Certificate</button>
+            `;
+        }
+    </script>
+
+</body>
+</html>

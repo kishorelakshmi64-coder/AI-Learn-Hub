@@ -1,0 +1,1921 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Natural Language Processing - AI Learn Hub</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <main class="nlp-page">
+
+        <section class="nlp-hero">
+            <h1>Natural Language Processing (NLP)</h1>
+
+            <p>
+                Understand How Artificial Intelligence Reads,
+                Understands and Processes Human Language
+            </p>
+
+            <p>
+                Beginner to Advanced Learning Course
+            </p>
+        </section>
+
+        <a href="../index.html" class="nlp-back">
+            ← Back to Home
+        </a>
+
+       
+<!-- TOPIC 1: INTRODUCTION TO NLP -->
+<section class="nlp-topic">
+    <h2>1. Introduction to Natural Language Processing (NLP)</h2>
+
+    <h3>What is Natural Language Processing?</h3>
+    <p>Natural Language Processing (NLP) என்பது Artificial Intelligence-ன் ஒரு முக்கியமான branch ஆகும். இது மனிதர்கள் பயன்படுத்தும் மொழிகளை computers புரிந்துகொள்ளவும், analyse செய்யவும், process செய்யவும், generate செய்யவும் உதவுகிறது.</p>
+
+    <p>மனிதர்கள் Tamil, English, Hindi போன்ற மொழிகளில் பேசுகிறார்கள் மற்றும் எழுதுகிறார்கள். ஆனால் computers நேரடியாக மனித மொழியை மனிதர்களைப் போலப் புரிந்துகொள்வதில்லை. NLP techniques மூலம் மொழியில் உள்ள information-ஐ computer process செய்யக்கூடிய வடிவமாக மாற்ற முடியும்.</p>
+
+    <h3>Simple Example</h3>
+    <p>ஒருவர் ஒரு chatbot-ல் "What is Artificial Intelligence?" என்று கேட்கிறார் என்று வைத்துக்கொள்வோம்.</p>
+    <ul>
+        <li>Step 1: NLP user-ன் sentence-ஐப் பெறுகிறது.</li>
+        <li>Step 2: Sentence-ல் உள்ள words மற்றும் meaning-ஐ analyse செய்கிறது.</li>
+        <li>Step 3: User என்ன கேட்கிறார் என்பதை system கண்டறிய முயற்சிக்கிறது.</li>
+        <li>Step 4: AI system பொருத்தமான பதிலை உருவாக்குகிறது.</li>
+    </ul>
+
+    <h3>Why is NLP Important?</h3>
+    <ul>
+        <li>Human-computer communication எளிதாகிறது.</li>
+        <li>Large amounts of text-ஐ analyse செய்யலாம்.</li>
+        <li>Multiple languages-ஐ process செய்ய உதவுகிறது.</li>
+        <li>Voice commands மற்றும் chatbots உருவாக்கலாம்.</li>
+        <li>Text-ல் இருக்கும் opinions மற்றும் information-ஐ அறியலாம்.</li>
+    </ul>
+
+    <h3>What Can NLP Do?</h3>
+    <ul>
+        <li>Text Classification – Text-ஐ categories-ஆகப் பிரித்தல்.</li>
+        <li>Machine Translation – ஒரு மொழியிலிருந்து மற்றொரு மொழிக்கு மொழிபெயர்த்தல்.</li>
+        <li>Sentiment Analysis – Text-ல் வெளிப்படும் positive, negative அல்லது neutral sentiment-ஐக் கண்டறிதல்.</li>
+        <li>Speech Recognition – Spoken language-ஐ text-ஆக மாற்றுதல்.</li>
+        <li>Text Generation – புதிய text உருவாக்குதல்.</li>
+        <li>Question Answering – Questions-க்கு answers வழங்குதல்.</li>
+    </ul>
+
+    <h3>Real-World Applications</h3>
+    <ul>
+        <li>ChatGPT போன்ற conversational AI systems.</li>
+        <li>Google Translate போன்ற translation services.</li>
+        <li>Voice assistants.</li>
+        <li>Email spam filtering.</li>
+        <li>Customer support chatbots.</li>
+        <li>Automatic text summarization.</li>
+    </ul>
+
+    <h3>Relationship Between AI, ML, Deep Learning and NLP</h3>
+    <p>AI என்பது பெரிய துறை. Machine Learning என்பது AI-ன் ஒரு பகுதி. Deep Learning என்பது Machine Learning-ன் ஒரு பகுதி. NLP என்பது மனித மொழியை computer process செய்ய உதவும் AI field. NLP systems-ல் Machine Learning மற்றும் Deep Learning techniques பயன்படுத்தப்படலாம்.</p>
+
+    <h3>Remember</h3>
+    <p>NLP என்பது மனித மொழிக்கும் கணினிக்கும் இடையே தொடர்பை ஏற்படுத்த உதவும் முக்கியமான AI technology ஆகும்.</p>
+</section>
+
+
+<!-- TOPIC 2: HUMAN LANGUAGE AND COMPUTERS -->
+<section class="nlp-topic">
+    <h2>2. Human Language and Computers</h2>
+
+    <h3>How Do Humans Communicate?</h3>
+    <p>மனிதர்கள் மொழியைப் பயன்படுத்தி ideas, feelings, questions மற்றும் information-ஐப் பரிமாறிக்கொள்கிறார்கள்.</p>
+
+    <p>ஒரே sentence கூட context-ஐப் பொறுத்து வெவ்வேறு meanings கொண்டிருக்கலாம். இதுவே computer-க்கு human language-ஐப் புரிந்துகொள்வதில் இருக்கும் முக்கியமான சவால்களில் ஒன்று.</p>
+
+    <h3>How Do Computers Process Language?</h3>
+    <p>Computer-க்கு text-ஐ characters, words, numbers மற்றும் mathematical representations ஆக மாற்றி process செய்ய வேண்டும்.</p>
+
+    <ul>
+        <li>Input – User வழங்கும் text அல்லது speech.</li>
+        <li>Preprocessing – Text-ஐ clean செய்து தேவையான வடிவமாக மாற்றுதல்.</li>
+        <li>Representation – Words-ஐ numerical form-ஆக மாற்றுதல்.</li>
+        <li>Analysis – Patterns மற்றும் context-ஐ ஆய்வு செய்தல்.</li>
+        <li>Output – Classification, translation அல்லது response போன்ற result.</li>
+    </ul>
+
+    <h3>Example: Human Sentence</h3>
+    <div class="nlp-example">
+        <p><b>Input Sentence:</b> I love learning Artificial Intelligence.</p>
+        <p><b>Words:</b> I / love / learning / Artificial / Intelligence</p>
+        <p><b>Possible Analysis:</b> இது AI கற்றுக்கொள்வது பற்றிய positive statement.</p>
+    </div>
+
+    <h3>Challenges in Understanding Human Language</h3>
+
+    <h3>1. Ambiguity</h3>
+    <p>ஒரு word அல்லது sentence ஒன்றுக்கு மேற்பட்ட meanings கொண்டிருப்பது Ambiguity எனப்படும்.</p>
+    <p>Example: "Bank" என்பது financial institution அல்லது river bank-ஐக் குறிக்கலாம்.</p>
+
+    <h3>2. Context</h3>
+    <p>ஒரு word-ன் meaning அதைச் சுற்றியுள்ள words மற்றும் conversation சூழ்நிலையைப் பொறுத்து மாறலாம்.</p>
+
+    <h3>3. Synonyms</h3>
+    <p>ஒரே மாதிரியான meaning கொண்ட வெவ்வேறு words Synonyms எனப்படும்.</p>
+    <p>Example: Happy, Joyful, Glad.</p>
+
+    <h3>4. Sarcasm</h3>
+    <p>ஒருவர் கூறும் வார்த்தைகளுக்கும் உண்மையான intended meaning-க்கும் வேறுபாடு இருப்பது Sarcasm ஆகும். இதைச் சரியாகக் கண்டறிவது NLP-க்கு சவாலாக இருக்கலாம்.</p>
+
+    <h3>5. Multiple Languages</h3>
+    <p>ஒவ்வொரு மொழிக்கும் தனித்தனி grammar, vocabulary மற்றும் sentence structure இருப்பதால் பல மொழிகளைச் சரியாக process செய்வது சிக்கலானது.</p>
+
+    <h3>Natural Language vs Programming Language</h3>
+    <ul>
+        <li>Natural Language – மனிதர்கள் பேசும் அல்லது எழுதும் மொழி.</li>
+        <li>Programming Language – Computer-க்கு instructions வழங்கப் பயன்படும் மொழி.</li>
+    </ul>
+
+    <h3>Remember</h3>
+    <p>Human language complex என்பதால் computers-க்கு words மட்டும் அல்லாமல் context, grammar மற்றும் meaning ஆகியவற்றையும் analyse செய்ய வேண்டியுள்ளது.</p>
+</section>
+
+
+<!-- TOPIC 3: TYPES OF NLP -->
+<section class="nlp-topic">
+    <h2>3. Types and Levels of NLP</h2>
+
+    <h3>Introduction</h3>
+    <p>Natural Language Processing பல language analysis levels மற்றும் tasks-ஐ உள்ளடக்கியது. ஒவ்வொரு level-மும் மொழியின் வெவ்வேறு அம்சங்களைப் புரிந்துகொள்ள உதவுகிறது.</p>
+
+    <h3>1. Lexical Analysis</h3>
+    <p>ஒரு sentence-ல் உள்ள individual words மற்றும் tokens-ஐ அடையாளம் காண்பது Lexical Analysis ஆகும்.</p>
+    <div class="nlp-example">
+        <p><b>Input:</b> AI is interesting.</p>
+        <p><b>Tokens:</b> AI, is, interesting</p>
+    </div>
+
+    <h3>2. Morphological Analysis</h3>
+    <p>ஒரு word எவ்வாறு உருவாகியுள்ளது, அதன் root word மற்றும் word parts என்ன என்பதை ஆராய்வது Morphological Analysis ஆகும்.</p>
+    <div class="nlp-example">
+        <p><b>Example:</b> Playing = Play + ing</p>
+        <p>இங்கு Play என்பது root word; ing என்பது suffix.</p>
+    </div>
+
+    <h3>3. Syntactic Analysis</h3>
+    <p>ஒரு sentence-ல் words எவ்வாறு grammatical structure-ல் அமைந்துள்ளன என்பதை ஆய்வு செய்வது Syntactic Analysis ஆகும்.</p>
+    <div class="nlp-example">
+        <p><b>Sentence:</b> The student learns Python.</p>
+        <p><b>Subject:</b> The student</p>
+        <p><b>Verb:</b> learns</p>
+        <p><b>Object:</b> Python</p>
+    </div>
+
+    <h3>4. Semantic Analysis</h3>
+    <p>ஒரு word அல்லது sentence-ன் meaning-ஐப் புரிந்துகொள்வது Semantic Analysis ஆகும்.</p>
+    <p>Example: "The sun is bright." என்ற sentence-ல் sun மற்றும் bright ஆகிய words-ன் meaning மற்றும் sentence-ன் overall meaning-ஐப் புரிந்துகொள்ள வேண்டும்.</p>
+
+    <h3>5. Discourse Analysis</h3>
+    <p>பல sentences அல்லது ஒரு முழு conversation-ஐ ஒன்றாக ஆய்வு செய்து தொடர்புடைய meaning-ஐப் புரிந்துகொள்வது Discourse Analysis ஆகும்.</p>
+    <div class="nlp-example">
+        <p>Sentence 1: Ravi bought a laptop.</p>
+        <p>Sentence 2: He uses it for programming.</p>
+        <p>இங்கு He என்பது Ravi-ஐக் குறிக்கிறது; it என்பது laptop-ஐக் குறிக்கிறது.</p>
+    </div>
+
+    <h3>6. Pragmatic Analysis</h3>
+    <p>ஒருவர் கூறும் sentence-ன் intended meaning-ஐ context மற்றும் situation அடிப்படையில் புரிந்துகொள்வது Pragmatic Analysis ஆகும்.</p>
+    <p>Example: "Can you open the window?" என்பது ability கேட்பது போல இருந்தாலும், பொதுவாக அது ஒரு request ஆகப் பயன்படுத்தப்படுகிறது.</p>
+
+    <h3>Why Are These Levels Important?</h3>
+    <p>ஒரு language system words-ஐ மட்டும் அடையாளம் காண்பது போதாது. Grammar, meaning, conversation மற்றும் context ஆகியவற்றையும் புரிந்துகொள்ள வேண்டும். இந்த levels மொழியை பல்வேறு கோணங்களில் analyse செய்ய உதவுகின்றன.</p>
+
+    <h3>Remember</h3>
+    <p>Lexical, Morphological, Syntactic, Semantic, Discourse மற்றும் Pragmatic Analysis ஆகியவை NLP-யில் மொழியைப் புரிந்துகொள்ள உதவும் முக்கியமான analysis levels ஆகும்.</p>
+</section>
+
+
+<!-- TOPIC 4: TEXT PREPROCESSING -->
+<section class="nlp-topic">
+    <h2>4. Text Preprocessing in NLP</h2>
+
+    <h3>What is Text Preprocessing?</h3>
+    <p>Raw text-ஐ NLP model அல்லது algorithm பயன்படுத்துவதற்கு ஏற்றவாறு சுத்தப்படுத்தி ஒழுங்குபடுத்தும் செயல்முறை Text Preprocessing எனப்படும்.</p>
+
+    <p>ஒரு dataset-ல் unnecessary symbols, extra spaces, inconsistent capitalization மற்றும் unwanted information இருக்கலாம். அவற்றைச் சரிசெய்வது text processing-ன் முக்கியமான ஆரம்பப் படியாகும்.</p>
+
+    <h3>Why is Text Preprocessing Needed?</h3>
+    <ul>
+        <li>Unwanted characters-ஐ நீக்க உதவும்.</li>
+        <li>Text consistency-ஐ மேம்படுத்தும்.</li>
+        <li>Words-ஐ analyse செய்வதை எளிதாக்கும்.</li>
+        <li>Model-க்கு தேவையான input format உருவாக்க உதவும்.</li>
+    </ul>
+
+    <h3>1. Lowercasing</h3>
+    <p>Text-ல் உள்ள uppercase letters-ஐ lowercase-ஆக மாற்றுவது Lowercasing ஆகும்.</p>
+    <div class="nlp-example">
+        <pre><code>text = "WELCOME TO NLP"
+
+result = text.lower()
+
+print(result)</code></pre>
+        <p><b>Output:</b> welcome to nlp</p>
+    </div>
+
+    <h3>2. Removing Punctuation</h3>
+    <p>Comma, full stop மற்றும் சில special punctuation symbols போன்றவற்றைத் தேவைக்கேற்ப நீக்கலாம்.</p>
+    <div class="nlp-example">
+        <pre><code>import string
+
+text = "Hello, AI! Welcome."
+
+result = text.translate(
+    str.maketrans("", "", string.punctuation)
+)
+
+print(result)</code></pre>
+        <p><b>Output:</b> Hello AI Welcome</p>
+    </div>
+
+    <h3>3. Removing Extra Spaces</h3>
+    <div class="nlp-example">
+        <pre><code>text = "  Welcome    to   AI  "
+
+result = " ".join(text.split())
+
+print(result)</code></pre>
+        <p><b>Output:</b> Welcome to AI</p>
+    </div>
+
+    <h3>4. Removing Unwanted Information</h3>
+    <p>Dataset-ஐப் பொறுத்து unwanted HTML tags, duplicate text மற்றும் irrelevant information போன்றவற்றை நீக்கலாம்.</p>
+
+    <h3>5. Stop Word Removal</h3>
+    <p>சில NLP tasks-ல் பொதுவாக அடிக்கடி வரும் words-ஐ Stop Words என்று குறிப்பிடுகிறோம். Example: is, the, a, an.</p>
+    <p>சில tasks-ல் அவற்றை நீக்கலாம். ஆனால் எல்லா NLP tasks-க்கும் stop words நீக்குவது சரியானது அல்ல; அவை meaning-க்கு முக்கியமாக இருக்கலாம்.</p>
+
+    <h3>6. Normalization</h3>
+    <p>Text-ஐ ஒரே மாதிரியான standard format-க்கு மாற்றுவது Normalization ஆகும்.</p>
+    <p>Example: Repeated spaces நீக்குதல், தேவையான இடங்களில் lowercase மாற்றுதல் மற்றும் inconsistent formats-ஐச் சரிசெய்தல்.</p>
+
+    <h3>Complete Basic Example</h3>
+    <div class="nlp-example">
+        <pre><code>import string
+
+text = "  HELLO, Welcome to NLP!  "
+
+text = text.lower()
+
+text = text.translate(
+    str.maketrans("", "", string.punctuation)
+)
+
+text = " ".join(text.split())
+
+print(text)</code></pre>
+        <p><b>Output:</b> hello welcome to nlp</p>
+    </div>
+
+    <h3>AI Application</h3>
+    <p>Search engines, spam detection, sentiment analysis மற்றும் text classification போன்ற NLP applications-ல் தேவைக்கேற்ப preprocessing பயன்படுத்தப்படுகிறது.</p>
+
+    <h3>Remember</h3>
+    <p>Text Preprocessing என்பது raw text-ஐ NLP analysis-க்கு ஏற்றவாறு தயாரிக்கும் முக்கியமான process ஆகும்.</p>
+</section>
+
+
+<!-- TOPIC 5: TOKENIZATION -->
+<section class="nlp-topic">
+    <h2>5. Tokenization in NLP</h2>
+
+    <h3>What is Tokenization?</h3>
+    <p>ஒரு sentence அல்லது text-ஐ சிறிய units-ஆகப் பிரிப்பது Tokenization எனப்படும். இந்த சிறிய units-ஐ Tokens என்று அழைக்கிறோம்.</p>
+
+    <p>Tokens என்பது words, subwords அல்லது individual characters ஆக இருக்கலாம்.</p>
+
+    <h3>Why is Tokenization Important?</h3>
+    <ul>
+        <li>Text-ஐ manageable units-ஆகப் பிரிக்கிறது.</li>
+        <li>Words மற்றும் sentence structure-ஐ analyse செய்ய உதவுகிறது.</li>
+        <li>Text-ஐ numerical representations-ஆக மாற்றுவதற்கான அடிப்படையாக அமைகிறது.</li>
+        <li>Language models-க்கு input தயாரிக்க உதவுகிறது.</li>
+    </ul>
+
+    <h3>1. Sentence Tokenization</h3>
+    <p>ஒரு paragraph-ஐ தனித்தனி sentences-ஆகப் பிரிப்பது Sentence Tokenization ஆகும்.</p>
+    <div class="nlp-example">
+        <pre><code>text = "AI is growing. NLP is useful."
+
+sentences = [
+    "AI is growing.",
+    "NLP is useful."
+]
+
+for sentence in sentences:
+    print(sentence)</code></pre>
+        <p><b>Output:</b></p>
+        <pre><code>AI is growing.
+NLP is useful.</code></pre>
+    </div>
+
+    <h3>2. Word Tokenization</h3>
+    <p>ஒரு sentence-ஐ individual words-ஆகப் பிரிப்பது Word Tokenization ஆகும்.</p>
+    <div class="nlp-example">
+        <pre><code>text = "Python is useful for AI"
+
+tokens = text.split()
+
+print(tokens)</code></pre>
+        <p><b>Output:</b></p>
+        <pre><code>['Python', 'is', 'useful', 'for', 'AI']</code></pre>
+    </div>
+
+    <h3>3. Character Tokenization</h3>
+    <p>ஒரு word அல்லது text-ஐ individual characters-ஆகப் பிரிப்பது Character Tokenization ஆகும்.</p>
+    <div class="nlp-example">
+        <pre><code>word = "AI"
+
+characters = list(word)
+
+print(characters)</code></pre>
+        <p><b>Output:</b> ['A', 'I']</p>
+    </div>
+
+    <h3>4. Subword Tokenization</h3>
+    <p>ஒரு word-ஐ அதைவிடச் சிறிய meaningful அல்லது frequently used units-ஆகப் பிரிப்பது Subword Tokenization ஆகும்.</p>
+    <p>Example: Playing என்ற word-ஐ Play மற்றும் ing போன்ற பகுதிகளாகப் பிரிக்கலாம். உண்மையான tokenizer-ன் output அதன் vocabulary மற்றும் algorithm-ஐப் பொறுத்து மாறும்.</p>
+
+    <h3>5. Tokenization Using NLTK</h3>
+    <p>NLTK என்பது Natural Language Toolkit என்ற Python library ஆகும். இது பல NLP operations செய்ய உதவுகிறது.</p>
+    <div class="nlp-example">
+        <pre><code>from nltk.tokenize import word_tokenize
+
+text = "I love Artificial Intelligence"
+
+tokens = word_tokenize(text)
+
+print(tokens)</code></pre>
+        <p><b>Expected Output:</b></p>
+        <pre><code>['I', 'love', 'Artificial', 'Intelligence']</code></pre>
+        <p>இந்த example-ஐ இயக்க NLTK library மற்றும் தேவையான tokenizer data நிறுவப்பட்டிருக்க வேண்டும்.</p>
+    </div>
+
+    <h3>Tokenization in Modern AI</h3>
+    <p>Modern language models text-ஐ tokens-ஆக மாற்றி numerical token IDs வடிவில் process செய்கின்றன. ஒவ்வொரு word-க்கும் ஒரு token மட்டுமே இருக்கும் என்பது அவசியமில்லை.</p>
+
+    <h3>AI Applications</h3>
+    <ul>
+        <li>Chatbots.</li>
+        <li>Text Classification.</li>
+        <li>Machine Translation.</li>
+        <li>Search Engines.</li>
+        <li>Large Language Models.</li>
+    </ul>
+
+    <h3>Remember</h3>
+    <p>Tokenization என்பது text-ஐ சிறிய process செய்யக்கூடிய units-ஆகப் பிரிக்கும் முக்கியமான NLP technique ஆகும்.</p>
+</section>
+
+
+<!-- TOPIC 6: STOP WORDS -->
+<section class="nlp-topic">
+    <h2>6. Stop Words in NLP</h2>
+
+    <h3>What are Stop Words?</h3>
+    <p>ஒரு மொழியில் அடிக்கடி பயன்படுத்தப்படும் சில பொதுவான words-ஐ Stop Words என்று குறிப்பிடுகிறோம்.</p>
+
+    <p>English examples: the, is, am, are, a, an, of, in, to.</p>
+
+    <p>சில NLP applications-ல் இந்த words-ஐ நீக்குவது text processing-ஐ எளிமையாக்கலாம்.</p>
+
+    <h3>Why Are Stop Words Used?</h3>
+    <ul>
+        <li>சில text analysis tasks-ல் தேவையற்ற common words-ஐக் குறைக்கலாம்.</li>
+        <li>சில document search systems-ல் processing எளிதாகலாம்.</li>
+        <li>சில classification tasks-க்கு useful words மீது கவனம் செலுத்த உதவலாம்.</li>
+    </ul>
+
+    <h3>1. Stop Word Example</h3>
+    <div class="nlp-example">
+        <p><b>Original Sentence:</b> The student is learning Python.</p>
+        <p><b>Possible Stop Words:</b> The, is</p>
+        <p><b>Remaining Words:</b> student, learning, Python</p>
+    </div>
+
+    <h3>2. Removing Stop Words Using NLTK</h3>
+    <div class="nlp-example">
+        <pre><code>from nltk.corpus import stopwords
+from nltk.tokenize import word_tokenize
+
+text = "This is a simple NLP example"
+
+tokens = word_tokenize(text)
+
+stop_words = set(stopwords.words("english"))
+
+filtered_words = [
+    word for word in tokens
+    if word.lower() not in stop_words
+]
+
+print(filtered_words)</code></pre>
+        <p><b>Expected Output:</b></p>
+        <pre><code>['simple', 'NLP', 'example']</code></pre>
+        <p>இந்த example-ஐ இயக்க NLTK library, tokenizer data மற்றும் English stopwords dataset நிறுவப்பட்டிருக்க வேண்டும்.</p>
+    </div>
+
+    <h3>3. When Should Stop Words Be Removed?</h3>
+    <p>Stop word removal எல்லா நேரங்களிலும் தேவையில்லை. Task-ன் நோக்கத்தைப் பொறுத்து முடிவு செய்ய வேண்டும்.</p>
+
+    <p>Example: "I do not like this movie" என்ற sentence-ல் "not" என்ற word முக்கியமான negative meaning-ஐக் கொடுக்கிறது. அதை நீக்கினால் sentence-ன் meaning மாறிவிடும்.</p>
+
+    <h3>4. Stop Words in Different Languages</h3>
+    <p>ஒவ்வொரு மொழிக்கும் அதன் சொந்த common words உள்ளன. English stop word list-ஐ அப்படியே Tamil அல்லது Hindi text-க்கு பயன்படுத்த முடியாது.</p>
+
+    <h3>5. Stop Words and AI Models</h3>
+    <p>Traditional NLP pipelines-ல் stop word removal அதிகமாகப் பயன்படுத்தப்பட்டது. Modern transformer-based models context-ஐப் புரிந்துகொள்ள stop words உட்பட அனைத்து tokens-ஐயும் பயன்படுத்தக்கூடும்.</p>
+
+    <h3>AI Applications</h3>
+    <ul>
+        <li>Search systems.</li>
+        <li>Document processing.</li>
+        <li>Text classification.</li>
+        <li>Information retrieval.</li>
+    </ul>
+
+    <h3>Remember</h3>
+    <p>Stop Words என்பது பொதுவாக அடிக்கடி வரும் words. அவற்றை நீக்க வேண்டுமா என்பதை NLP task மற்றும் meaning அடிப்படையில் தீர்மானிக்க வேண்டும்.</p>
+</section>
+
+
+<!-- TOPIC 7: STEMMING -->
+<section class="nlp-topic">
+    <h2>7. Stemming in NLP</h2>
+
+    <h3>What is Stemming?</h3>
+    <p>ஒரு word-ன் suffix அல்லது prefix போன்ற பகுதிகளை நீக்கி அதன் base-like form-ஐக் கண்டறியும் process Stemming எனப்படும்.</p>
+
+    <p>இதன் நோக்கம் ஒரே root அல்லது related form கொண்ட words-ஐ ஒரே மாதிரியாக process செய்வதாகும்.</p>
+
+    <h3>Example</h3>
+    <div class="nlp-example">
+        <p>Playing → Play</p>
+        <p>Played → Play</p>
+        <p>Studies → Studi (ஒரு குறிப்பிட்ட stemmer வழங்கக்கூடிய result)</p>
+    </div>
+
+    <h3>Why is Stemming Important?</h3>
+    <ul>
+        <li>Related word forms-ஐ ஒன்றாகக் கையாள உதவுகிறது.</li>
+        <li>Search மற்றும் information retrieval-க்கு உதவலாம்.</li>
+        <li>சில text processing tasks-ஐ எளிமைப்படுத்தலாம்.</li>
+    </ul>
+
+    <h3>1. Stemming Using NLTK</h3>
+    <div class="nlp-example">
+        <pre><code>from nltk.stem import PorterStemmer
+
+stemmer = PorterStemmer()
+
+words = [
+    "playing",
+    "played",
+    "plays",
+    "studies"
+]
+
+for word in words:
+    print(word, "->", stemmer.stem(word))</code></pre>
+        <p><b>Expected Output:</b></p>
+        <pre><code>playing -> play
+played -> play
+plays -> play
+studies -> studi</code></pre>
+    </div>
+
+    <h3>2. How Stemming Works</h3>
+    <p>Stemming algorithms பொதுவாக predefined rules-ஐப் பயன்படுத்தி words-ல் உள்ள சில endings அல்லது beginnings-ஐ நீக்குகின்றன.</p>
+
+    <p>Example:</p>
+    <ul>
+        <li>Connected → Connect</li>
+        <li>Connecting → Connect</li>
+        <li>Connection → Connect (algorithm-ஐப் பொறுத்து மாறலாம்)</li>
+    </ul>
+
+    <h3>3. Limitations of Stemming</h3>
+    <ul>
+        <li>சில நேரங்களில் meaningful word அல்லாத output கிடைக்கலாம்.</li>
+        <li>Word-ன் exact dictionary meaning-ஐ உறுதிப்படுத்தாது.</li>
+        <li>சில words-ஐத் தவறாகச் சுருக்கலாம்.</li>
+        <li>Language-க்கு ஏற்ற stemmer தேவைப்படலாம்.</li>
+    </ul>
+
+    <h3>4. Stemming in Search Engines</h3>
+    <p>ஒருவர் "running" என்று search செய்தால், சில search systems "run" போன்ற related word forms-ஐயும் தேட உதவும் processing பயன்படுத்தலாம்.</p>
+
+    <h3>AI Applications</h3>
+    <ul>
+        <li>Search Engines.</li>
+        <li>Text Classification.</li>
+        <li>Document Search.</li>
+        <li>Information Retrieval.</li>
+    </ul>
+
+    <h3>Remember</h3>
+    <p>Stemming என்பது word-ன் சில affixes-ஐ நீக்கி stem உருவாக்கும் technique. அது எப்போதும் சரியான dictionary word-ஐ வழங்கும் என்று எதிர்பார்க்கக்கூடாது.</p>
+</section>
+
+
+<!-- TOPIC 8: LEMMATIZATION -->
+<section class="nlp-topic">
+    <h2>8. Lemmatization in NLP</h2>
+
+    <h3>What is Lemmatization?</h3>
+    <p>Lemmatization என்பது ஒரு word-ன் grammatical form மற்றும் linguistic information-ஐக் கருத்தில் கொண்டு அதன் base dictionary form-ஐக் கண்டறியும் process ஆகும்.</p>
+
+    <p>அந்த dictionary base form-ஐ Lemma என்று அழைக்கிறோம்.</p>
+
+    <h3>Examples</h3>
+    <div class="nlp-example">
+        <p>Running → Run</p>
+        <p>Better → Good (சரியான context மற்றும் POS தகவல் இருந்தால்)</p>
+        <p>Cars → Car</p>
+        <p>Studies → Study</p>
+    </div>
+
+    <h3>Why is Lemmatization Important?</h3>
+    <ul>
+        <li>Word-ன் base meaning-ஐப் பாதுகாக்க உதவும்.</li>
+        <li>Related word forms-ஐ ஒன்றாகக் கையாளலாம்.</li>
+        <li>Text analysis-ஐ மேம்படுத்தலாம்.</li>
+        <li>Language understanding tasks-க்கு உதவும்.</li>
+    </ul>
+
+    <h3>1. Lemmatization Using NLTK</h3>
+    <div class="nlp-example">
+        <pre><code>from nltk.stem import WordNetLemmatizer
+
+lemmatizer = WordNetLemmatizer()
+
+words = ["cars", "running", "studies"]
+
+for word in words:
+    print(word, "->", lemmatizer.lemmatize(word))</code></pre>
+        <p><b>Note:</b> POS தகவல் இல்லாமல் default noun mode பயன்படுத்தப்படுவதால் running என்ற word எதிர்பார்த்தபடி run ஆக மாறாமல் இருக்கலாம். WordNet data-வும் தேவை.</p>
+    </div>
+
+    <h3>2. Lemmatization with Part of Speech</h3>
+    <p>ஒரு word noun, verb அல்லது adjective ஆகப் பயன்படுத்தப்படுகிறதா என்பதை அறிந்தால் சரியான lemma கண்டறிய உதவும்.</p>
+    <div class="nlp-example">
+        <pre><code>from nltk.stem import WordNetLemmatizer
+
+lemmatizer = WordNetLemmatizer()
+
+word = "running"
+
+result = lemmatizer.lemmatize(
+    word,
+    pos="v"
+)
+
+print(result)</code></pre>
+        <p><b>Output:</b> run</p>
+        <p>இந்த example-க்கு WordNet data நிறுவப்பட்டிருக்க வேண்டும்.</p>
+    </div>
+
+    <h3>3. Stemming vs Lemmatization</h3>
+    <ul>
+        <li>Stemming – Rule-based suffix removal.</li>
+        <li>Lemmatization – Dictionary மற்றும் linguistic information அடிப்படையிலான base form identification.</li>
+        <li>Stemming – வேகமாக இருக்கலாம்; சில நேரங்களில் non-dictionary forms கிடைக்கும்.</li>
+        <li>Lemmatization – பொதுவாக linguistic accuracy-ஐ அதிகமாகக் கவனிக்கும்; கூடுதல் processing தேவைப்படலாம்.</li>
+    </ul>
+
+    <h3>4. Real-World Example</h3>
+    <p>ஒரு search system-ல் "cars" மற்றும் "car" ஆகிய words தொடர்புடையவை என்பதைப் புரிந்துகொள்ள Lemmatization உதவலாம்.</p>
+
+    <h3>AI Applications</h3>
+    <ul>
+        <li>Search Engines.</li>
+        <li>Question Answering.</li>
+        <li>Text Analysis.</li>
+        <li>Information Retrieval.</li>
+    </ul>
+
+    <h3>Remember</h3>
+    <p>Lemmatization என்பது words-ன் context மற்றும் grammar-ஐக் கருத்தில் கொண்டு dictionary base form-ஐக் கண்டறியும் NLP technique ஆகும்.</p>
+</section>
+
+
+<!-- TOPIC 9: PART OF SPEECH TAGGING -->
+<section class="nlp-topic">
+    <h2>9. Part of Speech (POS) Tagging</h2>
+
+    <h3>What is Part of Speech Tagging?</h3>
+    <p>ஒரு sentence-ல் உள்ள ஒவ்வொரு word-ம் எந்த grammatical category-ஐச் சேர்ந்தது என்பதை அடையாளம் காண்பது Part of Speech Tagging எனப்படும்.</p>
+
+    <p>ஒரு word Noun, Verb, Adjective அல்லது Adverb ஆகப் பயன்படுத்தப்பட்டுள்ளதா என்பதை POS Tagging கண்டறிய உதவுகிறது.</p>
+
+    <h3>Common Parts of Speech</h3>
+
+    <h3>1. Noun</h3>
+    <p>ஒரு person, place, thing அல்லது idea-வின் பெயரைக் குறிக்கும் word.</p>
+    <p>Example: Student, Chennai, Computer.</p>
+
+    <h3>2. Verb</h3>
+    <p>ஒரு action அல்லது state-ஐக் குறிக்கும் word.</p>
+    <p>Example: Run, Learn, Write.</p>
+
+    <h3>3. Adjective</h3>
+    <p>ஒரு noun-ஐ விவரிக்கும் word.</p>
+    <p>Example: Beautiful, Intelligent, Large.</p>
+
+    <h3>4. Adverb</h3>
+    <p>ஒரு verb, adjective அல்லது மற்றொரு adverb-ஐ விவரிக்கும் word.</p>
+    <p>Example: Quickly, Slowly, Carefully.</p>
+
+    <h3>5. Pronoun</h3>
+    <p>Noun-க்கு பதிலாகப் பயன்படுத்தப்படும் word.</p>
+    <p>Example: He, She, They, It.</p>
+
+    <h3>6. Preposition</h3>
+    <p>Words இடையிலான relationship-ஐக் காட்டும் word.</p>
+    <p>Example: In, On, Under, Between.</p>
+
+    <h3>7. Conjunction</h3>
+    <p>Words அல்லது sentences-ஐ இணைக்கும் word.</p>
+    <p>Example: And, But, Because.</p>
+
+    <h3>8. Interjection</h3>
+    <p>Sudden feeling அல்லது emotion-ஐ வெளிப்படுத்தும் word.</p>
+    <p>Example: Wow!, Oh!, Hurrah!</p>
+
+    <h3>POS Tagging Example</h3>
+    <div class="nlp-example">
+        <p><b>Sentence:</b> The intelligent student learns quickly.</p>
+        <ul>
+            <li>The – Determiner</li>
+            <li>intelligent – Adjective</li>
+            <li>student – Noun</li>
+            <li>learns – Verb</li>
+            <li>quickly – Adverb</li>
+        </ul>
+    </div>
+
+    <h3>POS Tagging Using NLTK</h3>
+    <div class="nlp-example">
+        <pre><code>import nltk
+from nltk.tokenize import word_tokenize
+
+text = "The student learns Python"
+
+tokens = word_tokenize(text)
+
+tags = nltk.pos_tag(tokens)
+
+print(tags)</code></pre>
+        <p><b>Expected Output:</b></p>
+        <pre><code>[
+ ('The', 'DT'),
+ ('student', 'NN'),
+ ('learns', 'VBZ'),
+ ('Python', 'NNP')
+]</code></pre>
+        <p>இந்த example-ஐ இயக்க NLTK மற்றும் தேவையான tokenizer, POS tagger data நிறுவப்பட்டிருக்க வேண்டும். Tagger version-ஐப் பொறுத்து output மாறலாம்.</p>
+    </div>
+
+    <h3>Why is POS Tagging Important?</h3>
+    <ul>
+        <li>Sentence structure-ஐப் புரிந்துகொள்ள உதவும்.</li>
+        <li>Word meaning-ஐ context அடிப்படையில் அறிய உதவும்.</li>
+        <li>Lemmatization-க்கு உதவலாம்.</li>
+        <li>Grammar analysis செய்ய உதவும்.</li>
+    </ul>
+
+    <h3>AI Applications</h3>
+    <ul>
+        <li>Grammar Checking.</li>
+        <li>Machine Translation.</li>
+        <li>Text Analysis.</li>
+        <li>Information Extraction.</li>
+    </ul>
+
+    <h3>Remember</h3>
+    <p>POS Tagging என்பது sentence-ல் உள்ள words-ன் grammatical roles-ஐ அடையாளம் காணும் முக்கியமான NLP technique ஆகும்.</p>
+</section>
+
+<!-- TOPIC 10: NAMED ENTITY RECOGNITION -->
+<section class="nlp-topic">
+    <h2>10. Named Entity Recognition (NER)</h2>
+
+    <h3>What is Named Entity Recognition?</h3>
+    <p>Named Entity Recognition (NER) என்பது ஒரு sentence அல்லது document-ல் உள்ள முக்கியமான real-world entities-ஐ அடையாளம் காணும் NLP technique ஆகும்.</p>
+
+    <p>ஒரு sentence-ல் Person, Organization, Location, Date மற்றும் Money போன்ற information-ஐக் கண்டறிய NER உதவுகிறது.</p>
+
+    <h3>Example</h3>
+    <div class="nlp-example">
+        <p><b>Sentence:</b> Sundar Pichai works at Google in California.</p>
+        <ul>
+            <li>Sundar Pichai – Person</li>
+            <li>Google – Organization</li>
+            <li>California – Location</li>
+        </ul>
+    </div>
+
+    <h3>Common Named Entity Types</h3>
+    <ul>
+        <li>PERSON – மனிதர்களின் பெயர்கள்.</li>
+        <li>ORGANIZATION – நிறுவனங்களின் பெயர்கள்.</li>
+        <li>LOCATION – நகரங்கள், நாடுகள் மற்றும் இடங்கள்.</li>
+        <li>DATE – தேதிகள்.</li>
+        <li>TIME – நேரம்.</li>
+        <li>MONEY – பண மதிப்புகள்.</li>
+        <li>PERCENT – சதவீதங்கள்.</li>
+        <li>PRODUCT – பொருட்களின் பெயர்கள்.</li>
+    </ul>
+
+    <h3>How NER Works</h3>
+    <ul>
+        <li>Step 1 – Text Input பெறப்படுகிறது.</li>
+        <li>Step 2 – Text Tokenization செய்யப்படுகிறது.</li>
+        <li>Step 3 – Words மற்றும் context analyse செய்யப்படுகின்றன.</li>
+        <li>Step 4 – Entities அடையாளம் காணப்படுகின்றன.</li>
+        <li>Step 5 – ஒவ்வொரு entity-க்கும் category label வழங்கப்படுகிறது.</li>
+    </ul>
+
+    <h3>NER Using spaCy</h3>
+    <p>spaCy என்பது Python-ல் NLP applications உருவாக்க உதவும் library ஆகும்.</p>
+
+    <div class="nlp-example">
+        <pre><code>import spacy
+
+nlp = spacy.load("en_core_web_sm")
+
+text = "Apple was founded in California."
+
+doc = nlp(text)
+
+for entity in doc.ents:
+    print(entity.text, entity.label_)</code></pre>
+        <p><b>Possible Output:</b></p>
+        <pre><code>Apple ORG
+California GPE</code></pre>
+        <p>Output model version மற்றும் entity recognition அடிப்படையில் மாறலாம்.</p>
+    </div>
+
+    <h3>Real-World Applications</h3>
+    <ul>
+        <li>News Article Analysis.</li>
+        <li>Document Information Extraction.</li>
+        <li>Resume Information Processing.</li>
+        <li>Customer Information Analysis.</li>
+        <li>Search Engines.</li>
+    </ul>
+
+    <h3>Limitations of NER</h3>
+    <p>ஒரே பெயர் வெவ்வேறு context-ல் வெவ்வேறு entities-ஐக் குறிக்கலாம். உதாரணமாக Apple என்பது company-யையும் fruit-ஐயும் குறிக்கலாம். சரியான context இல்லாமல் entity-ஐ அடையாளம் காண்பது கடினமாகலாம்.</p>
+
+    <h3>Remember</h3>
+    <p>NER என்பது text-ல் உள்ள மனிதர்கள், இடங்கள், நிறுவனங்கள் மற்றும் பிற முக்கிய entities-ஐ அடையாளம் காணும் NLP technique ஆகும்.</p>
+</section>
+
+
+<!-- TOPIC 11: SENTIMENT ANALYSIS -->
+<section class="nlp-topic">
+    <h2>11. Sentiment Analysis</h2>
+
+    <h3>What is Sentiment Analysis?</h3>
+    <p>Sentiment Analysis என்பது ஒரு text-ல் வெளிப்படும் opinion அல்லது emotion-ன் overall tone-ஐ analyse செய்யும் NLP technique ஆகும்.</p>
+
+    <p>ஒரு review, comment அல்லது message positive, negative அல்லது neutral ஆக உள்ளதா என்பதை கண்டறிய இது பயன்படுகிறது.</p>
+
+    <h3>Example</h3>
+    <div class="nlp-example">
+        <p><b>Positive:</b> I really love this application.</p>
+        <p><b>Negative:</b> This application is very disappointing.</p>
+        <p><b>Neutral:</b> The application was released yesterday.</p>
+    </div>
+
+    <h3>Types of Sentiment</h3>
+    <ul>
+        <li>Positive Sentiment – நல்ல கருத்து அல்லது மகிழ்ச்சியான உணர்வு.</li>
+        <li>Negative Sentiment – எதிர்மறையான கருத்து அல்லது அதிருப்தி.</li>
+        <li>Neutral Sentiment – தெளிவான positive அல்லது negative opinion இல்லாத text.</li>
+    </ul>
+
+    <h3>How Sentiment Analysis Works</h3>
+    <ul>
+        <li>Step 1 – Reviews அல்லது comments சேகரிக்கப்படும்.</li>
+        <li>Step 2 – Text Preprocessing செய்யப்படும்.</li>
+        <li>Step 3 – Text numerical representation-ஆக மாற்றப்படும்.</li>
+        <li>Step 4 – Trained model sentiment-ஐ predict செய்யும்.</li>
+        <li>Step 5 – Result Positive, Negative அல்லது Neutral ஆக வழங்கப்படும்.</li>
+    </ul>
+
+    <h3>Simple Python Example</h3>
+    <p>கீழே உள்ள example ஒரு simple rule-based demonstration மட்டுமே; இது trained Machine Learning model அல்ல.</p>
+
+    <div class="nlp-example">
+        <pre><code>text = "I love this product"
+
+positive_words = ["love", "good", "great", "excellent"]
+negative_words = ["bad", "poor", "hate", "terrible"]
+
+words = text.lower().split()
+
+positive_count = 0
+negative_count = 0
+
+for word in words:
+    if word in positive_words:
+        positive_count += 1
+
+    if word in negative_words:
+        negative_count += 1
+
+if positive_count > negative_count:
+    print("Positive Sentiment")
+
+elif negative_count > positive_count:
+    print("Negative Sentiment")
+
+else:
+    print("Neutral Sentiment")</code></pre>
+        <p><b>Output:</b> Positive Sentiment</p>
+    </div>
+
+    <h3>Machine Learning Approach</h3>
+    <p>Real-world sentiment analysis systems labelled datasets-ல் இருந்து patterns கற்றுக்கொண்டு புதிய text-ன் sentiment-ஐ predict செய்யலாம்.</p>
+
+    <h3>Challenges in Sentiment Analysis</h3>
+    <ul>
+        <li>Sarcasm – மறைமுகமாகக் கூறப்படும் கருத்துகள்.</li>
+        <li>Context – சூழ்நிலைக்கு ஏற்ப மாறும் meaning.</li>
+        <li>Negation – "not good" போன்ற phrases.</li>
+        <li>Mixed Sentiment – ஒரே review-ல் positive மற்றும் negative கருத்துகள்.</li>
+        <li>Multilingual Text – பல மொழிகளில் எழுதப்படும் content.</li>
+    </ul>
+
+    <h3>Real-World Applications</h3>
+    <ul>
+        <li>Product Review Analysis.</li>
+        <li>Customer Feedback Analysis.</li>
+        <li>Social Media Monitoring.</li>
+        <li>Survey Analysis.</li>
+        <li>Brand Opinion Analysis.</li>
+    </ul>
+
+    <h3>Remember</h3>
+    <p>Sentiment Analysis என்பது text-ல் வெளிப்படும் opinion மற்றும் emotional tone-ஐ அடையாளம் காண உதவும் NLP technique ஆகும்.</p>
+</section>
+
+
+<!-- TOPIC 12: TEXT CLASSIFICATION -->
+<section class="nlp-topic">
+    <h2>12. Text Classification</h2>
+
+    <h3>What is Text Classification?</h3>
+    <p>Text Classification என்பது text அல்லது documents-ஐ அவற்றின் content அடிப்படையில் predefined categories-ஆகப் பிரிக்கும் NLP task ஆகும்.</p>
+
+    <h3>Simple Example</h3>
+    <div class="nlp-example">
+        <p><b>Message:</b> Congratulations! You have won a prize.</p>
+        <p><b>Category:</b> Spam</p>
+
+        <p><b>Message:</b> Your class starts at 10 AM.</p>
+        <p><b>Category:</b> Normal Message</p>
+    </div>
+
+    <h3>Common Types of Text Classification</h3>
+    <ul>
+        <li>Binary Classification – இரண்டு categories.</li>
+        <li>Multi-class Classification – இரண்டு-க்கும் மேற்பட்ட categories; ஒரு class தேர்வு செய்யப்படும்.</li>
+        <li>Multi-label Classification – ஒரு text-க்கு பல labels வழங்கப்படலாம்.</li>
+    </ul>
+
+    <h3>How Text Classification Works</h3>
+    <ul>
+        <li>Step 1 – Labelled text dataset சேகரித்தல்.</li>
+        <li>Step 2 – Text preprocessing.</li>
+        <li>Step 3 – Text-ஐ numerical features-ஆக மாற்றுதல்.</li>
+        <li>Step 4 – Classification model train செய்தல்.</li>
+        <li>Step 5 – New text-ன் category predict செய்தல்.</li>
+    </ul>
+
+    <h3>Text Classification Using Python</h3>
+    <p>Scikit-learn மூலம் simple text classification model உருவாக்கலாம்.</p>
+
+    <div class="nlp-example">
+        <pre><code>from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.naive_bayes import MultinomialNB
+
+texts = [
+    "win money now",
+    "claim your prize",
+    "hello friend",
+    "meeting at school"
+]
+
+labels = [
+    "spam",
+    "spam",
+    "normal",
+    "normal"
+]
+
+vectorizer = CountVectorizer()
+
+X = vectorizer.fit_transform(texts)
+
+model = MultinomialNB()
+
+model.fit(X, labels)
+
+new_text = ["win a prize"]
+
+new_data = vectorizer.transform(new_text)
+
+prediction = model.predict(new_data)
+
+print(prediction[0])</code></pre>
+        <p><b>Expected Output:</b> spam</p>
+        <p>இது மிகவும் சிறிய demonstration dataset. உண்மையான text classification-க்கு பெரிய மற்றும் representative dataset தேவை.</p>
+    </div>
+
+    <h3>Popular Classification Algorithms</h3>
+    <ul>
+        <li>Naive Bayes.</li>
+        <li>Logistic Regression.</li>
+        <li>Support Vector Machine.</li>
+        <li>Decision Tree.</li>
+        <li>Neural Networks.</li>
+    </ul>
+
+    <h3>Real-World Applications</h3>
+    <ul>
+        <li>Email Spam Detection.</li>
+        <li>News Categorization.</li>
+        <li>Customer Support Routing.</li>
+        <li>Topic Detection.</li>
+        <li>Document Organization.</li>
+    </ul>
+
+    <h3>Remember</h3>
+    <p>Text Classification என்பது text-ஐ அதன் content அடிப்படையில் categories-ஆகப் பிரிக்கும் முக்கியமான NLP task ஆகும்.</p>
+</section>
+
+
+<!-- TOPIC 13: WORD EMBEDDINGS -->
+<section class="nlp-topic">
+    <h2>13. Word Embeddings</h2>
+
+    <h3>What are Word Embeddings?</h3>
+    <p>Word Embeddings என்பது words-ஐ numerical vectors வடிவில் represent செய்யும் technique ஆகும்.</p>
+
+    <p>Computers text-ஐ நேரடியாக human meaning போல process செய்ய முடியாததால், words-ஐ numbers கொண்ட vector representations-ஆக மாற்றுகிறோம்.</p>
+
+    <h3>Why Are Word Embeddings Important?</h3>
+    <ul>
+        <li>Words-ஐ mathematical form-ல் represent செய்யலாம்.</li>
+        <li>Related words இடையிலான similarities-ஐ அறிய உதவும்.</li>
+        <li>Machine Learning மற்றும் Deep Learning models-க்கு text input வழங்க உதவும்.</li>
+        <li>Language patterns-ஐக் கற்றுக்கொள்ள உதவும்.</li>
+    </ul>
+
+    <h3>1. Simple Word Representation</h3>
+    <p>ஒரு word-ஐ numerical vector ஆகக் காட்டலாம்.</p>
+
+    <div class="nlp-example">
+        <pre><code>Word: Cat
+Vector: [0.2, 0.5, 0.8]
+
+Word: Dog
+Vector: [0.3, 0.6, 0.7]
+
+Word: Car
+Vector: [0.9, 0.1, 0.4]</code></pre>
+        <p>இந்த numbers விளக்கத்திற்கான sample values மட்டுமே; real embeddings model-ல் இருந்து கற்றுக்கொள்ளப்படுகின்றன.</p>
+    </div>
+
+    <h3>2. Semantic Similarity</h3>
+    <p>Meaning தொடர்புடைய words-ன் embeddings சில சூழல்களில் vector space-ல் ஒன்றுக்கொன்று நெருக்கமாக இருக்கலாம்.</p>
+    <p>Example: Cat மற்றும் Dog ஆகியவை animals என்பதால் அவற்றின் word representations சில embedding models-ல் related ஆக இருக்கலாம்.</p>
+
+    <h3>3. One-Hot Encoding vs Word Embeddings</h3>
+    <p><b>One-Hot Encoding:</b> Vocabulary-ல் உள்ள ஒவ்வொரு word-க்கும் தனித்தனி position கொண்ட sparse vector வழங்கப்படும். இது words இடையிலான semantic similarity-ஐ நேரடியாகக் காட்டாது.</p>
+    <p><b>Word Embeddings:</b> Words-ஐ dense numerical vectors-ஆக represent செய்து semantic relationships-ஐக் கற்றுக்கொள்ள உதவும்.</p>
+
+    <h3>4. Popular Word Embedding Techniques</h3>
+    <ul>
+        <li>Word2Vec – Word relationships-ஐக் கற்றுக்கொள்ளும் embedding method.</li>
+        <li>GloVe – Global word co-occurrence information அடிப்படையிலான embeddings.</li>
+        <li>FastText – Subword information-ஐயும் பயன்படுத்தும் embedding method.</li>
+        <li>Contextual Embeddings – Context-ஐப் பொறுத்து word representation மாறும்.</li>
+    </ul>
+
+    <h3>5. Word2Vec</h3>
+    <p>Word2Vec என்பது ஒரு word-ன் surrounding context-ஐப் பயன்படுத்தி word vectors கற்றுக்கொள்ளும் method ஆகும்.</p>
+
+    <p>இதில் இரண்டு முக்கிய approaches உள்ளன:</p>
+    <ul>
+        <li>CBOW – Surrounding words மூலம் middle word-ஐ predict செய்ய முயற்சிக்கும்.</li>
+        <li>Skip-gram – ஒரு word மூலம் அதன் surrounding words-ஐ predict செய்ய முயற்சிக்கும்.</li>
+    </ul>
+
+    <h3>6. Contextual Embeddings</h3>
+    <p>ஒரே word வெவ்வேறு sentences-ல் வெவ்வேறு meanings கொண்டிருக்கலாம். Contextual embeddings அந்த context அடிப்படையில் representation உருவாக்குகின்றன.</p>
+
+    <div class="nlp-example">
+        <p>Sentence 1: I deposited money in the bank.</p>
+        <p>Sentence 2: We sat near the river bank.</p>
+        <p>இங்கு bank என்ற word-ன் meaning context-ஐப் பொறுத்து மாறுகிறது.</p>
+    </div>
+
+    <h3>AI Applications</h3>
+    <ul>
+        <li>Search Engines.</li>
+        <li>Text Classification.</li>
+        <li>Machine Translation.</li>
+        <li>Recommendation Systems.</li>
+        <li>Chatbots and Language Models.</li>
+    </ul>
+
+    <h3>Remember</h3>
+    <p>Word Embeddings என்பது words-ன் numerical representations உருவாக்கி semantic relationships-ஐ model கற்றுக்கொள்ள உதவும் NLP technique ஆகும்.</p>
+</section>
+
+
+<!-- TOPIC 14: LANGUAGE MODELS -->
+<section class="nlp-topic">
+    <h2>14. Language Models</h2>
+
+    <h3>What is a Language Model?</h3>
+    <p>Language Model என்பது ஒரு language-ல் words மற்றும் tokens எவ்வாறு அமைந்துள்ளன என்பதை கற்றுக்கொண்டு, அடுத்த word அல்லது token வருவதற்கான probability-ஐ கணிக்க உதவும் computational model ஆகும்.</p>
+
+    <p>உதாரணமாக, "Artificial Intelligence is..." என்ற text-க்கு அடுத்ததாக "useful" போன்ற word வருவதற்கான வாய்ப்பை model கணிக்கலாம்.</p>
+
+    <h3>Why Are Language Models Important?</h3>
+    <ul>
+        <li>Next-token prediction செய்யலாம்.</li>
+        <li>Text generation செய்யலாம்.</li>
+        <li>Sentence completion-க்கு உதவும்.</li>
+        <li>Translation மற்றும் question answering போன்ற tasks-ல் பயன்படும்.</li>
+        <li>Conversational AI உருவாக்க உதவும்.</li>
+    </ul>
+
+    <h3>1. Statistical Language Models</h3>
+    <p>Statistical Language Models என்பது word sequences-ன் probability-ஐ கணக்கிட statistical methods பயன்படுத்தும் models ஆகும்.</p>
+
+    <h3>2. N-gram Models</h3>
+    <p>N-gram என்பது text-ல் தொடர்ச்சியாக வரும் N number of words அல்லது tokens கொண்ட sequence ஆகும்.</p>
+    <ul>
+        <li>Unigram – ஒரு word.</li>
+        <li>Bigram – இரண்டு தொடர்ச்சியான words.</li>
+        <li>Trigram – மூன்று தொடர்ச்சியான words.</li>
+    </ul>
+
+    <div class="nlp-example">
+        <p><b>Sentence:</b> I love artificial intelligence.</p>
+        <p><b>Bigrams:</b></p>
+        <ul>
+            <li>I love</li>
+            <li>love artificial</li>
+            <li>artificial intelligence</li>
+        </ul>
+    </div>
+
+    <h3>3. Neural Language Models</h3>
+    <p>Neural Language Models neural networks பயன்படுத்தி language patterns மற்றும் relationships-ஐக் கற்றுக்கொள்கின்றன.</p>
+
+    <h3>4. Transformer-Based Language Models</h3>
+    <p>Transformer என்பது Attention mechanism அடிப்படையில் text-ல் உள்ள தொடர்புகளை process செய்யும் neural network architecture ஆகும்.</p>
+
+    <p>Modern language models பல transformer-based architectures-ஐப் பயன்படுத்துகின்றன.</p>
+
+    <h3>5. Next Token Prediction</h3>
+    <p>Language model-ன் ஒரு முக்கியமான task அடுத்த token-ன் probability distribution-ஐ கணிப்பதாகும்.</p>
+
+    <div class="nlp-example">
+        <p><b>Input:</b> The sky is</p>
+        <p><b>Possible Next Tokens:</b> blue, clear, bright</p>
+        <p>Model context மற்றும் கற்றுக்கொண்ட patterns அடிப்படையில் probability கணிக்கிறது.</p>
+    </div>
+
+    <h3>6. Large Language Models (LLMs)</h3>
+    <p>Large Language Models என்பது பெரிய அளவிலான text data-ல் train செய்யப்பட்ட language models ஆகும். அவை text generation, summarization, question answering மற்றும் language understanding போன்ற tasks செய்ய முடியும்.</p>
+
+    <h3>AI Applications</h3>
+    <ul>
+        <li>AI Chatbots.</li>
+        <li>Text Generation.</li>
+        <li>Automatic Summarization.</li>
+        <li>Language Translation.</li>
+        <li>Question Answering.</li>
+    </ul>
+
+    <h3>Remember</h3>
+    <p>Language Models என்பது language patterns மற்றும் token probabilities-ஐக் கற்றுக்கொண்டு text-related tasks செய்ய உதவும் AI models ஆகும்.</p>
+</section>
+
+
+<!-- TOPIC 15: RECURRENT NEURAL NETWORKS -->
+<section class="nlp-topic">
+    <h2>15. Recurrent Neural Networks (RNN)</h2>
+
+    <h3>What is an RNN?</h3>
+    <p>Recurrent Neural Network (RNN) என்பது sequential data-ஐ process செய்வதற்காக உருவாக்கப்பட்ட neural network architecture ஆகும்.</p>
+
+    <p>ஒரு sequence-ல் உள்ள ஒவ்வொரு element-ஐயும் process செய்யும்போது, முந்தைய steps-ல் கிடைத்த information-ஐ hidden state மூலம் அடுத்த step-க்கு எடுத்துச் செல்லும் தன்மை RNN-க்கு உள்ளது.</p>
+
+    <h3>What is Sequential Data?</h3>
+    <p>ஒரு குறிப்பிட்ட order-ல் அமைந்துள்ள data Sequential Data எனப்படும்.</p>
+    <ul>
+        <li>Text Sentences.</li>
+        <li>Speech Signals.</li>
+        <li>Time Series Data.</li>
+        <li>Sensor Readings.</li>
+    </ul>
+
+    <h3>How RNN Works</h3>
+    <ul>
+        <li>Step 1 – First input பெறப்படுகிறது.</li>
+        <li>Step 2 – Network input-ஐ process செய்கிறது.</li>
+        <li>Step 3 – Hidden state உருவாக்கப்படுகிறது.</li>
+        <li>Step 4 – அடுத்த input process செய்யும்போது previous hidden state பயன்படுத்தப்படுகிறது.</li>
+        <li>Step 5 – தேவையான output உருவாக்கப்படுகிறது.</li>
+    </ul>
+
+    <h3>Simple RNN Concept</h3>
+    <div class="nlp-example">
+        <pre><code>Input 1 ----\
+             \
+              RNN ---- Hidden State
+             /
+Input 2 ----/
+
+Input 3 ----> RNN ----> Output</code></pre>
+        <p>இந்த diagram ஒரு conceptual representation மட்டுமே. RNN ஒவ்வொரு time step-லும் hidden state-ஐ update செய்கிறது.</p>
+    </div>
+
+    <h3>Why Are RNNs Useful?</h3>
+    <ul>
+        <li>Sequence information process செய்யலாம்.</li>
+        <li>Previous information-ஐ hidden state-ல் வைத்திருக்கலாம்.</li>
+        <li>Text மற்றும் time-series tasks-க்கு பயன்படுத்தலாம்.</li>
+    </ul>
+
+    <h3>Limitations of Traditional RNNs</h3>
+    <ul>
+        <li>Long sequences-ல் information மறக்கப்படலாம்.</li>
+        <li>Vanishing Gradient Problem ஏற்படலாம்.</li>
+        <li>Long-range dependencies கற்றுக்கொள்வது கடினமாகலாம்.</li>
+        <li>Sequence processing sequential ஆக இருப்பதால் parallelization குறையலாம்.</li>
+    </ul>
+
+    <h3>Vanishing Gradient Problem</h3>
+    <p>Training போது gradients மிகவும் சிறியதாக மாறுவதால், network-ன் ஆரம்ப layers அல்லது முந்தைய time steps சரியாக update ஆகாமல் போகும் பிரச்சினை Vanishing Gradient Problem எனப்படும்.</p>
+
+    <h3>RNN Applications</h3>
+    <ul>
+        <li>Language Modelling.</li>
+        <li>Sequence Prediction.</li>
+        <li>Time Series Forecasting.</li>
+        <li>Some Speech Processing Tasks.</li>
+    </ul>
+
+    <h3>Remember</h3>
+    <p>RNN என்பது previous hidden state-ஐப் பயன்படுத்தி sequential data-ஐ process செய்யும் neural network architecture ஆகும்.</p>
+</section>
+
+
+<!-- TOPIC 16: LSTM AND GRU -->
+<section class="nlp-topic">
+    <h2>16. LSTM and GRU Networks</h2>
+
+    <h3>Why Were LSTM and GRU Developed?</h3>
+    <p>Traditional RNN-களில் long sequences-ஐ process செய்யும்போது vanishing gradient மற்றும் long-term dependency போன்ற சிக்கல்கள் ஏற்படலாம்.</p>
+
+    <p>இந்தச் சிக்கல்களைக் குறைக்க உதவும் gated recurrent architectures தான் LSTM மற்றும் GRU.</p>
+
+    <h3>1. What is LSTM?</h3>
+    <p>Long Short-Term Memory (LSTM) என்பது sequence-ல் உள்ள information-ஐ நீண்ட காலம் பாதுகாக்கவும் தேவையற்ற information-ஐக் கட்டுப்படுத்தவும் gates பயன்படுத்தும் RNN architecture ஆகும்.</p>
+
+    <h3>LSTM Gates</h3>
+    <ul>
+        <li>Forget Gate – தேவையற்ற பழைய information-ஐ எவ்வளவு மறக்க வேண்டும் என்று தீர்மானிக்க உதவும்.</li>
+        <li>Input Gate – புதிய information-ல் எதை memory-ல் சேர்க்க வேண்டும் என்று கட்டுப்படுத்தும்.</li>
+        <li>Output Gate – அடுத்த step-க்கு எத்தகைய information வழங்க வேண்டும் என்பதை கட்டுப்படுத்தும்.</li>
+    </ul>
+
+    <h3>2. What is GRU?</h3>
+    <p>Gated Recurrent Unit (GRU) என்பது LSTM போன்ற gated recurrent architecture ஆகும். இது குறைவான gate structures-ஐப் பயன்படுத்தி sequence information-ஐ process செய்கிறது.</p>
+
+    <h3>GRU Gates</h3>
+    <ul>
+        <li>Update Gate – பழைய information மற்றும் புதிய information இடையிலான update-ஐக் கட்டுப்படுத்தும்.</li>
+        <li>Reset Gate – முந்தைய information எவ்வளவு பயன்படுத்தப்பட வேண்டும் என்பதை நிர்ணயிக்க உதவும்.</li>
+    </ul>
+
+    <h3>3. LSTM vs GRU</h3>
+    <ul>
+        <li>LSTM – Cell state மற்றும் hidden state பயன்படுத்துகிறது.</li>
+        <li>GRU – Hidden state பயன்படுத்தி simpler gating structure கொண்டுள்ளது.</li>
+        <li>LSTM – அதிகமான parameters இருக்கலாம்.</li>
+        <li>GRU – சில tasks-ல் training எளிமையாகவும் வேகமாகவும் இருக்கலாம்.</li>
+    </ul>
+
+    <h3>4. Where Are They Used?</h3>
+    <ul>
+        <li>Text Sequence Processing.</li>
+        <li>Speech Recognition.</li>
+        <li>Time Series Prediction.</li>
+        <li>Sequence Classification.</li>
+    </ul>
+
+    <h3>5. Simple Conceptual Example</h3>
+    <div class="nlp-example">
+        <p><b>Sentence:</b> I grew up in India. I speak fluent ______.</p>
+        <p>Previous context-ஐப் பயன்படுத்தி Language Model அடுத்த word-ஐ predict செய்ய முயற்சிக்கலாம்.</p>
+        <p>இது sequence context பயன்பாட்டை விளக்கும் example மட்டுமே; ஒரு model-ன் உறுதியான output அல்ல.</p>
+    </div>
+
+    <h3>Modern NLP Context</h3>
+    <p>LSTM மற்றும் GRU பல sequence tasks-ல் முக்கிய பங்கு வகித்துள்ளன. Modern NLP-ல் Transformer architectures பல tasks-க்கு அதிகமாகப் பயன்படுத்தப்படுகின்றன.</p>
+
+    <h3>Remember</h3>
+    <p>LSTM மற்றும் GRU ஆகியவை traditional RNN-களின் சில sequence learning limitations-ஐக் குறைக்க உதவும் gated neural network architectures ஆகும்.</p>
+</section>
+
+
+<!-- TOPIC 17: TRANSFORMERS -->
+<section class="nlp-topic">
+    <h2>17. Transformer Architecture</h2>
+
+    <h3>What is a Transformer?</h3>
+    <p>Transformer என்பது Attention mechanism-ஐ அடிப்படையாகக் கொண்ட Deep Learning architecture ஆகும். இது text-ல் உள்ள வெவ்வேறு words அல்லது tokens இடையிலான relationships-ஐப் புரிந்துகொள்ள உதவுகிறது.</p>
+
+    <p>2017-ல் வெளியான "Attention Is All You Need" என்ற research paper Transformer architecture-ஐ அறிமுகப்படுத்தியது.</p>
+
+    <h3>Why Are Transformers Important?</h3>
+    <ul>
+        <li>Long-range relationships-ஐப் புரிந்துகொள்ள உதவுகின்றன.</li>
+        <li>Self-Attention மூலம் context-ஐ analyse செய்கின்றன.</li>
+        <li>Training போது tokens-ஐ parallel-ஆக process செய்ய உதவுகின்றன.</li>
+        <li>Large Language Models-க்கு அடிப்படையாக உள்ளன.</li>
+    </ul>
+
+    <h3>1. Self-Attention</h3>
+    <p>Self-Attention என்பது ஒரு sequence-ல் உள்ள ஒவ்வொரு token-மும் மற்ற tokens-உடன் எவ்வளவு தொடர்புடையது என்பதை கணக்கிடும் mechanism ஆகும்.</p>
+
+    <div class="nlp-example">
+        <p><b>Sentence:</b> The animal did not cross the road because it was tired.</p>
+        <p>இங்கு "it" என்பது எந்த entity-ஐக் குறிக்கிறது என்பதை context அடிப்படையில் புரிந்துகொள்ள attention உதவலாம்.</p>
+    </div>
+
+    <h3>2. Query, Key and Value</h3>
+    <ul>
+        <li>Query – ஒரு token எந்த information-ஐத் தேடுகிறது என்பதைக் குறிக்கும் representation.</li>
+        <li>Key – ஒவ்வொரு token வழங்கும் matching information.</li>
+        <li>Value – Attention weights அடிப்படையில் பயன்படுத்தப்படும் information.</li>
+    </ul>
+
+    <h3>3. Positional Encoding</h3>
+    <p>Transformer-ன் attention mechanism மட்டும் token order-ஐ நேரடியாக அறியாது. அதனால் token positions பற்றிய information வழங்க positional encodings அல்லது positional embeddings பயன்படுத்தப்படுகின்றன.</p>
+
+    <h3>4. Encoder and Decoder</h3>
+    <ul>
+        <li>Encoder – Input sequence-ஐ process செய்து representations உருவாக்குகிறது.</li>
+        <li>Decoder – Encoded information மற்றும் முந்தைய generated tokens அடிப்படையில் output உருவாக்குகிறது.</li>
+    </ul>
+
+    <p>சில Transformer models encoder-only அல்லது decoder-only architecture-ஐப் பயன்படுத்துகின்றன. எல்லா models-லும் இரண்டும் இருக்க வேண்டும் என்பது அவசியமில்லை.</p>
+
+    <h3>5. Multi-Head Attention</h3>
+    <p>பல attention heads ஒரே நேரத்தில் வெவ்வேறு relationships-ஐக் கற்றுக்கொள்ள உதவும் mechanism Multi-Head Attention எனப்படும்.</p>
+
+    <h3>6. Transformer Workflow</h3>
+    <ul>
+        <li>Input text tokenization செய்யப்படுகிறது.</li>
+        <li>Tokens numerical embeddings-ஆக மாற்றப்படுகின்றன.</li>
+        <li>Positional information சேர்க்கப்படுகிறது.</li>
+        <li>Attention layers relationships-ஐ analyse செய்கின்றன.</li>
+        <li>Neural network layers information-ஐ process செய்கின்றன.</li>
+        <li>Model task-க்கு ஏற்ற output உருவாக்குகிறது.</li>
+    </ul>
+
+    <h3>Transformer Applications</h3>
+    <ul>
+        <li>ChatGPT போன்ற language models.</li>
+        <li>Machine Translation.</li>
+        <li>Text Summarization.</li>
+        <li>Question Answering.</li>
+        <li>Text Classification.</li>
+    </ul>
+
+    <h3>Remember</h3>
+    <p>Transformer என்பது Self-Attention mechanism மூலம் language context மற்றும் relationships-ஐ process செய்யும் முக்கியமான Deep Learning architecture ஆகும்.</p>
+</section>
+
+
+<!-- TOPIC 18: CHATBOTS -->
+<section class="nlp-topic">
+    <h2>18. Chatbots and Conversational AI</h2>
+
+    <h3>What is a Chatbot?</h3>
+    <p>Chatbot என்பது users உடன் text அல்லது voice மூலம் conversation நடத்தக்கூடிய software application ஆகும்.</p>
+
+    <p>சில chatbots predefined rules அடிப்படையில் பதிலளிக்கும். மற்ற advanced chatbots NLP, Machine Learning மற்றும் Large Language Models போன்ற technologies-ஐப் பயன்படுத்தலாம்.</p>
+
+    <h3>What is Conversational AI?</h3>
+    <p>Conversational AI என்பது மனிதர்களுடன் இயல்பான உரையாடல் நடத்துவதற்காக உருவாக்கப்படும் AI systems மற்றும் technologies-ஐக் குறிக்கிறது.</p>
+
+    <h3>Types of Chatbots</h3>
+
+    <h3>1. Rule-Based Chatbots</h3>
+    <p>Predefined rules மற்றும் keywords அடிப்படையில் பதிலளிக்கும் chatbots.</p>
+    <p>Example: "hello" என்றால் "Hello! How can I help?" என்று பதிலளித்தல்.</p>
+
+    <h3>2. AI-Based Chatbots</h3>
+    <p>NLP மற்றும் Machine Learning போன்ற techniques மூலம் user input-ஐ analyse செய்து பதிலளிக்கும் chatbots.</p>
+
+    <h3>3. Generative AI Chatbots</h3>
+    <p>Large Language Models போன்ற generative models பயன்படுத்தி புதிய responses உருவாக்கக்கூடிய chatbots.</p>
+
+    <h3>How Does an NLP Chatbot Work?</h3>
+    <ul>
+        <li>Step 1 – User message அனுப்புகிறார்.</li>
+        <li>Step 2 – Text அல்லது speech input பெறப்படுகிறது.</li>
+        <li>Step 3 – NLP மூலம் input process செய்யப்படுகிறது.</li>
+        <li>Step 4 – System user intent மற்றும் context-ஐ analyse செய்கிறது.</li>
+        <li>Step 5 – பொருத்தமான response உருவாக்கப்படுகிறது.</li>
+        <li>Step 6 – User-க்கு response காட்டப்படுகிறது.</li>
+    </ul>
+
+    <h3>Simple Rule-Based Chatbot Using Python</h3>
+    <p>கீழே உள்ள example basic keyword matching மட்டுமே பயன்படுத்துகிறது. இது advanced AI chatbot அல்ல.</p>
+
+    <div class="nlp-example">
+        <pre><code>def chatbot(message):
+
+    message = message.lower()
+
+    if "hello" in message:
+        return "Hello! How can I help you?"
+
+    elif "name" in message:
+        return "I am a simple Python chatbot."
+
+    elif "ai" in message:
+        return "AI means Artificial Intelligence."
+
+    elif "bye" in message:
+        return "Goodbye!"
+
+    else:
+        return "Sorry, I do not understand."
+
+print(chatbot("hello"))
+print(chatbot("What is AI?"))</code></pre>
+        <p><b>Output:</b></p>
+        <pre><code>Hello! How can I help you?
+AI means Artificial Intelligence.</code></pre>
+    </div>
+
+    <h3>Components of Conversational AI</h3>
+    <ul>
+        <li>Natural Language Understanding (NLU) – User message-ன் intent மற்றும் relevant information-ஐப் புரிந்துகொள்ள உதவும்.</li>
+        <li>Dialogue Management – Conversation-ன் next action அல்லது response-ஐ நிர்வகிக்கும்.</li>
+        <li>Natural Language Generation (NLG) – Human-readable response உருவாக்க உதவும்.</li>
+        <li>Speech Recognition – Spoken input-ஐ text-ஆக மாற்ற உதவும்.</li>
+        <li>Text-to-Speech – Text-ஐ spoken audio-ஆக மாற்ற உதவும்.</li>
+    </ul>
+
+    <h3>Real-World Applications</h3>
+    <ul>
+        <li>Customer Support.</li>
+        <li>Educational Assistants.</li>
+        <li>Website Help Desks.</li>
+        <li>Voice Assistants.</li>
+        <li>Information Search Systems.</li>
+    </ul>
+
+    <h3>Limitations of Chatbots</h3>
+    <ul>
+        <li>தவறான தகவல்களை வழங்கலாம்.</li>
+        <li>Complex context-ஐத் தவறாகப் புரிந்துகொள்ளலாம்.</li>
+        <li>Ambiguous questions-க்கு தவறான பதில் அளிக்கலாம்.</li>
+        <li>சில systems-க்கு internet அல்லது external services தேவைப்படலாம்.</li>
+    </ul>
+
+    <h3>Remember</h3>
+    <p>Chatbots மற்றும் Conversational AI என்பது மனிதர்களுக்கும் computers-க்கும் இடையே இயல்பான உரையாடலை உருவாக்க NLP மற்றும் பிற AI technologies-ஐப் பயன்படுத்துகின்றன.</p>
+</section>
+
+<!-- TOPIC 19: MACHINE TRANSLATION -->
+<section class="nlp-topic">
+    <h2>19. Machine Translation</h2>
+
+    <h3>What is Machine Translation?</h3>
+    <p>
+        Machine Translation (MT) என்பது ஒரு மொழியில் உள்ள text அல்லது
+        sentence-ஐ மற்றொரு மொழிக்கு computer மூலம் தானாகவே மொழிபெயர்க்கும்
+        NLP technology ஆகும்.
+    </p>
+
+    <h3>Example</h3>
+    <p>English: How are you?</p>
+    <p>Tamil: நீங்கள் எப்படி இருக்கிறீர்கள்?</p>
+
+    <h3>How Does It Work?</h3>
+    <ol>
+        <li>Source language text input ஆக வழங்கப்படுகிறது.</li>
+        <li>System sentence-ன் meaning மற்றும் structure-ஐ analyse செய்கிறது.</li>
+        <li>Target language-க்கு பொருத்தமான translation உருவாக்கப்படுகிறது.</li>
+        <li>Translated sentence user-க்கு வழங்கப்படுகிறது.</li>
+    </ol>
+
+    <h3>Types of Machine Translation</h3>
+    <ul>
+        <li><b>Rule-Based MT:</b> Grammar rules மற்றும் dictionaries பயன்படுத்தும்.</li>
+        <li><b>Statistical MT:</b> Previously translated sentences-ல் உள்ள patterns பயன்படுத்தும்.</li>
+        <li><b>Neural MT:</b> Deep Learning neural networks பயன்படுத்தும்.</li>
+    </ul>
+
+    <h3>Real-Life Applications</h3>
+    <ul>
+        <li>Google Translate</li>
+        <li>Website translation</li>
+        <li>Multilingual communication</li>
+        <li>International business communication</li>
+    </ul>
+
+    <h3>Challenges</h3>
+    <p>
+        ஒரே வார்த்தைக்கு பல meanings இருக்கலாம். Idioms, cultural expressions,
+        grammar differences போன்றவற்றை சரியாக translate செய்வது கடினம்.
+    </p>
+</section>
+
+<!-- TOPIC 20: TEXT SUMMARIZATION -->
+<section class="nlp-topic">
+    <h2>20. Text Summarization</h2>
+
+    <h3>What is Text Summarization?</h3>
+    <p>
+        Text Summarization என்பது ஒரு பெரிய paragraph, article அல்லது document-ல்
+        உள்ள முக்கியமான information-ஐ குறைந்த வார்த்தைகளில் சுருக்கமாக
+        வழங்கும் NLP technique ஆகும்.
+    </p>
+
+    <h3>Example</h3>
+    <p><b>Original:</b> Artificial Intelligence enables computers to perform tasks
+    that normally require human intelligence. It is used in healthcare,
+    education, transportation and many other fields.</p>
+
+    <p><b>Summary:</b> AI helps computers perform intelligent tasks in many fields.</p>
+
+    <h3>Types of Summarization</h3>
+    <ul>
+        <li><b>Extractive Summarization:</b> Original text-ல் உள்ள முக்கியமான sentences-ஐ தேர்ந்தெடுக்கும்.</li>
+        <li><b>Abstractive Summarization:</b> Original meaning-ஐ புரிந்து புதிய sentences உருவாக்கும்.</li>
+    </ul>
+
+    <h3>How Does It Work?</h3>
+    <ol>
+        <li>Document input ஆக பெறப்படுகிறது.</li>
+        <li>Text processing செய்யப்படுகிறது.</li>
+        <li>Important information கண்டறியப்படுகிறது.</li>
+        <li>Short summary உருவாக்கப்படுகிறது.</li>
+    </ol>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>News article summaries</li>
+        <li>Research paper summaries</li>
+        <li>Meeting notes</li>
+        <li>Long document summaries</li>
+    </ul>
+
+    <h3>Challenges</h3>
+    <p>
+        Summary உருவாக்கும்போது முக்கியமான details விடுபடக்கூடாது.
+        Original text-ன் meaning மாறாமல் இருக்க வேண்டும்.
+    </p>
+</section>
+
+<!-- TOPIC 21: QUESTION ANSWERING SYSTEMS -->
+<section class="nlp-topic">
+    <h2>21. Question Answering Systems</h2>
+
+    <h3>What is a Question Answering System?</h3>
+    <p>
+        Question Answering (QA) System என்பது user கேட்கும் natural language
+        question-ஐ analyse செய்து அதற்கான answer-ஐ வழங்கும் NLP system ஆகும்.
+    </p>
+
+    <h3>Example</h3>
+    <p><b>Question:</b> What is the capital of India?</p>
+    <p><b>Answer:</b> New Delhi.</p>
+
+    <h3>How Does It Work?</h3>
+    <ol>
+        <li>User ஒரு question கேட்கிறார்.</li>
+        <li>System question-ன் meaning-ஐ analyse செய்கிறது.</li>
+        <li>Relevant information தேடப்படுகிறது.</li>
+        <li>Correct answer கண்டறியப்படுகிறது.</li>
+        <li>Answer user-க்கு வழங்கப்படுகிறது.</li>
+    </ol>
+
+    <h3>Types of QA Systems</h3>
+    <ul>
+        <li><b>Retrieval-Based:</b> Existing documents அல்லது database-ல் இருந்து answer கண்டுபிடிக்கும்.</li>
+        <li><b>Generative:</b> Language model பயன்படுத்தி புதிய answer உருவாக்கும்.</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>AI assistants</li>
+        <li>Educational chatbots</li>
+        <li>Customer support</li>
+        <li>Search engines</li>
+    </ul>
+
+    <h3>Challenges</h3>
+    <p>
+        Ambiguous questions, incomplete information மற்றும் incorrect source
+        information காரணமாக தவறான answers கிடைக்கலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 22: SPEECH RECOGNITION -->
+<section class="nlp-topic">
+    <h2>22. Speech Recognition and NLP</h2>
+
+    <h3>What is Speech Recognition?</h3>
+    <p>
+        Speech Recognition என்பது மனிதர்கள் பேசும் voice அல்லது audio-வை
+        computer புரிந்துகொள்ளக்கூடிய text-ஆக மாற்றும் technology ஆகும்.
+        இது Automatic Speech Recognition (ASR) என்றும் அழைக்கப்படுகிறது.
+    </p>
+
+    <h3>Example</h3>
+    <p><b>Audio:</b> "Open the browser"</p>
+    <p><b>Recognized Text:</b> Open the browser</p>
+
+    <h3>How Does It Work?</h3>
+    <ol>
+        <li>Microphone மூலம் audio பெறப்படுகிறது.</li>
+        <li>Audio signal process செய்யப்படுகிறது.</li>
+        <li>Speech sounds analyse செய்யப்படுகின்றன.</li>
+        <li>Machine Learning அல்லது Deep Learning models பயன்படுத்தப்படுகின்றன.</li>
+        <li>Recognized words text-ஆக மாற்றப்படுகின்றன.</li>
+    </ol>
+
+    <h3>Speech Recognition vs NLP</h3>
+    <p>
+        Speech Recognition பேசும் audio-வை text-ஆக மாற்றுகிறது.
+        NLP அந்த text-ன் meaning-ஐ புரிந்துகொண்டு அதற்கேற்ற செயல்களைச் செய்ய உதவுகிறது.
+    </p>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Voice typing</li>
+        <li>Voice assistants</li>
+        <li>Automatic subtitles</li>
+        <li>Voice-controlled systems</li>
+    </ul>
+
+    <h3>Challenges</h3>
+    <p>
+        Background noise, different accents, pronunciation மற்றும் multiple
+        languages ஆகியவை recognition accuracy-ஐ பாதிக்கலாம்.
+    </p>
+</section>
+
+<!-- TOPIC 23: TEXT TO SPEECH -->
+<section class="nlp-topic">
+    <h2>23. Text-to-Speech (TTS)</h2>
+
+    <h3>What is Text-to-Speech?</h3>
+    <p>
+        Text-to-Speech (TTS) என்பது written text-ஐ computer-generated
+        human-like speech அல்லது audio-வாக மாற்றும் technology ஆகும்.
+    </p>
+
+    <h3>Example</h3>
+    <p><b>Input Text:</b> Welcome to Artificial Intelligence.</p>
+    <p><b>Output:</b> Computer அந்த sentence-ஐ voice-ஆக பேசும்.</p>
+
+    <h3>How Does It Work?</h3>
+    <ol>
+        <li>Text input ஆக பெறப்படுகிறது.</li>
+        <li>Text words மற்றும் pronunciation analyse செய்யப்படுகின்றன.</li>
+        <li>Speech sounds உருவாக்கப்படுகின்றன.</li>
+        <li>Audio output உருவாக்கப்படுகிறது.</li>
+    </ol>
+
+    <h3>Speech Recognition vs TTS</h3>
+    <ul>
+        <li><b>Speech Recognition:</b> Voice → Text</li>
+        <li><b>Text-to-Speech:</b> Text → Voice</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Screen readers</li>
+        <li>Audiobooks</li>
+        <li>Navigation systems</li>
+        <li>Voice assistants</li>
+        <li>Accessibility tools</li>
+    </ul>
+
+    <h3>Challenges</h3>
+    <p>
+        Natural pronunciation, correct stress, emotion மற்றும் different
+        language accents-ஐ உருவாக்குவது முக்கியமான challenges ஆகும்.
+    </p>
+</section>
+
+<!-- TOPIC 24: INFORMATION RETRIEVAL -->
+<section class="nlp-topic">
+    <h2>24. Information Retrieval and Search Engines</h2>
+
+    <h3>What is Information Retrieval?</h3>
+    <p>
+        Information Retrieval (IR) என்பது user தேடும் information-க்கு
+        தொடர்புடைய documents அல்லது results-ஐ பெரிய data collection-ல் இருந்து
+        கண்டுபிடிக்கும் process ஆகும்.
+    </p>
+
+    <h3>Example</h3>
+    <p><b>Search Query:</b> Best programming languages for beginners</p>
+    <p><b>Results:</b> Python tutorials, C programming guides, beginner courses.</p>
+
+    <h3>How Does It Work?</h3>
+    <ol>
+        <li>User search query கொடுக்கிறார்.</li>
+        <li>Query process செய்யப்படுகிறது.</li>
+        <li>Relevant documents search செய்யப்படுகின்றன.</li>
+        <li>Results relevance அடிப்படையில் rank செய்யப்படுகின்றன.</li>
+        <li>Results user-க்கு காட்டப்படுகின்றன.</li>
+    </ol>
+
+    <h3>Important Concepts</h3>
+    <ul>
+        <li><b>Indexing:</b> Documents-ஐ search செய்ய எளிதாக ஒழுங்குபடுத்துதல்.</li>
+        <li><b>Query Processing:</b> User search request-ஐ analyse செய்தல்.</li>
+        <li><b>Ranking:</b> Relevant results-ஐ முன்னுரிமைப்படுத்துதல்.</li>
+        <li><b>Relevance:</b> Search query-க்கு result எவ்வளவு பொருத்தமாக இருக்கிறது என்பதைக் குறிக்கும்.</li>
+    </ul>
+
+    <h3>Applications</h3>
+    <ul>
+        <li>Search engines</li>
+        <li>Digital libraries</li>
+        <li>Document search systems</li>
+        <li>E-commerce product search</li>
+    </ul>
+</section>
+
+<!-- TOPIC 25: NLP EVALUATION METRICS -->
+<section class="nlp-topic">
+    <h2>25. NLP Evaluation Metrics</h2>
+
+    <h3>What are Evaluation Metrics?</h3>
+    <p>
+        NLP model எவ்வளவு சரியாக வேலை செய்கிறது என்பதை அளவிடப் பயன்படும்
+        mathematical measurements Evaluation Metrics எனப்படும்.
+    </p>
+
+    <h3>1. Accuracy</h3>
+    <p>
+        மொத்த predictions-ல் எத்தனை predictions சரியாக உள்ளன என்பதை அளவிடுகிறது.
+    </p>
+    <p><b>Formula:</b> Correct Predictions / Total Predictions</p>
+
+    <h3>2. Precision</h3>
+    <p>
+        Model Positive என்று predict செய்தவற்றில் உண்மையாக Positive ஆனவை
+        எத்தனை என்பதை அளவிடுகிறது.
+    </p>
+    <p><b>Formula:</b> TP / (TP + FP)</p>
+
+    <h3>3. Recall</h3>
+    <p>
+        உண்மையாக Positive ஆக உள்ளவற்றில் model எத்தனையை சரியாகக் கண்டுபிடித்தது
+        என்பதை அளவிடுகிறது.
+    </p>
+    <p><b>Formula:</b> TP / (TP + FN)</p>
+
+    <h3>4. F1-Score</h3>
+    <p>
+        Precision மற்றும் Recall இரண்டிற்கும் இடையிலான balance-ஐ அளவிடுகிறது.
+    </p>
+    <p><b>Formula:</b> 2 × (Precision × Recall) / (Precision + Recall)</p>
+
+    <h3>5. BLEU Score</h3>
+    <p>
+        Machine Translation output-ஐ reference translations-உடன் ஒப்பிட
+        பொதுவாகப் பயன்படுத்தப்படும் metric ஆகும்.
+    </p>
+
+    <h3>6. ROUGE Score</h3>
+    <p>
+        Text Summarization output-ல் reference summary-யுடன் எவ்வளவு
+        முக்கியமான words மற்றும் phrases overlap ஆகின்றன என்பதை மதிப்பிட உதவுகிறது.
+    </p>
+
+    <h3>Important Terms</h3>
+    <ul>
+        <li><b>TP:</b> True Positive</li>
+        <li><b>TN:</b> True Negative</li>
+        <li><b>FP:</b> False Positive</li>
+        <li><b>FN:</b> False Negative</li>
+    </ul>
+
+    <h3>Why Are Metrics Important?</h3>
+    <p>
+        Model performance-ஐ compare செய்யவும், errors கண்டறியவும்,
+        model improvement செய்யவும் evaluation metrics உதவுகின்றன.
+        எல்லா NLP tasks-க்கும் ஒரே metric பொருத்தமானதாக இருக்காது.
+    </p>
+</section>
+
+<!-- TOPIC 26: NLP LIBRARIES -->
+<section class="nlp-topic">
+    <h2>26. Popular NLP Libraries and Tools</h2>
+
+    <h3>What are NLP Libraries?</h3>
+    <p>
+        NLP applications உருவாக்குவதற்குத் தேவையான ready-made functions,
+        algorithms மற்றும் models வழங்கும் Python packages NLP Libraries எனப்படும்.
+    </p>
+
+    <h3>1. NLTK</h3>
+    <p>
+        Natural Language Toolkit (NLTK) என்பது text processing, tokenization,
+        stemming, tagging போன்ற NLP tasks கற்றுக்கொள்ள உதவும் Python library.
+    </p>
+
+    <p><b>Installation:</b></p>
+    <pre><code>pip install nltk</code></pre>
+
+    <p><b>Example:</b></p>
+    <pre><code>import nltk
+
+from nltk.tokenize import word_tokenize
+
+nltk.download('punkt')
+
+text = "Artificial Intelligence is interesting"
+
+words = word_tokenize(text)
+
+print(words)</code></pre>
+
+    <h3>2. spaCy</h3>
+    <p>
+        spaCy என்பது fast and efficient NLP applications உருவாக்கப் பயன்படும்
+        library. Named Entity Recognition, dependency parsing போன்ற features வழங்குகிறது.
+    </p>
+
+    <p><b>Installation:</b></p>
+    <pre><code>pip install spacy</code></pre>
+
+    <h3>3. Hugging Face Transformers</h3>
+    <p>
+        Hugging Face Transformers என்பது pre-trained Transformer models-ஐ
+        பயன்படுத்த உதவும் library. Text classification, translation,
+        summarization போன்ற tasks செய்யலாம்.
+    </p>
+
+    <p><b>Installation:</b></p>
+    <pre><code>pip install transformers</code></pre>
+
+    <h3>Comparison</h3>
+    <ul>
+        <li><b>NLTK:</b> NLP fundamentals கற்றுக்கொள்ள உதவும்.</li>
+        <li><b>spaCy:</b> Practical NLP applications உருவாக்க உதவும்.</li>
+        <li><b>Transformers:</b> Modern pre-trained language models பயன்படுத்த உதவும்.</li>
+    </ul>
+</section>
+
+<!-- TOPIC 27: SIMPLE NLP PROJECT -->
+<section class="nlp-topic">
+    <h2>27. Building a Simple NLP Project</h2>
+
+    <h3>Project: SMS Spam Message Classifier</h3>
+    <p>
+        இந்த project-ல் ஒரு message Spam அல்லது Not Spam என்பதை Machine Learning
+        model மூலம் classify செய்யப் போகிறோம்.
+    </p>
+
+    <h3>What is Spam Classification?</h3>
+    <p>
+        Spam Classification என்பது unwanted அல்லது suspicious messages-ஐ
+        கண்டறிந்து normal messages-லிருந்து பிரிக்கும் NLP task ஆகும்.
+    </p>
+
+    <h3>Libraries Required</h3>
+    <pre><code>pip install scikit-learn</code></pre>
+
+    <h3>Python Code</h3>
+    <pre><code>from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.naive_bayes import MultinomialNB
+from sklearn.pipeline import make_pipeline
+
+# Training data
+messages = [
+    "Win a free prize now",
+    "Claim your free reward",
+    "Congratulations you won a prize",
+    "Hello how are you",
+    "Let's meet tomorrow",
+    "Are you coming to college"
+]
+
+labels = [
+    "Spam",
+    "Spam",
+    "Spam",
+    "Not Spam",
+    "Not Spam",
+    "Not Spam"
+]
+
+# Create NLP model
+model = make_pipeline(
+    CountVectorizer(),
+    MultinomialNB()
+)
+
+# Train model
+model.fit(messages, labels)
+
+# Test message
+new_message = [
+    "Congratulations win a free prize"
+]
+
+# Prediction
+prediction = model.predict(new_message)
+
+print("Message:", new_message[0])
+print("Prediction:", prediction[0])</code></pre>
+
+    <h3>Expected Output</h3>
+    <pre><code>Message: Congratulations win a free prize
+Prediction: Spam</code></pre>
+
+    <h3>How Does This Project Work?</h3>
+    <ol>
+        <li>Training messages மற்றும் labels உருவாக்கப்படுகின்றன.</li>
+        <li>CountVectorizer words-ஐ numerical features-ஆக மாற்றுகிறது.</li>
+        <li>Multinomial Naive Bayes model training data-ஐ கற்றுக்கொள்கிறது.</li>
+        <li>New message model-க்கு வழங்கப்படுகிறது.</li>
+        <li>Model Spam அல்லது Not Spam என்று prediction வழங்குகிறது.</li>
+    </ol>
+
+    <h3>Technologies Used</h3>
+    <ul>
+        <li>Python</li>
+        <li>Natural Language Processing</li>
+        <li>CountVectorizer</li>
+        <li>Machine Learning</li>
+        <li>Naive Bayes Algorithm</li>
+    </ul>
+
+    <h3>Real-Life Applications</h3>
+    <ul>
+        <li>Email spam detection</li>
+        <li>SMS filtering</li>
+        <li>Unwanted message identification</li>
+    </ul>
+
+    <h3>Project Limitation</h3>
+    <p>
+        இது learning purpose-க்கான சிறிய demonstration dataset.
+        Real-world spam detection-க்கு பெரிய, diverse மற்றும் properly labelled
+        dataset தேவை. இந்த model மட்டும் வைத்து real messages-ஐ நம்பகமாக
+        classify செய்ய முடியாது.
+    </p>
+
+    <h3>What You Learned</h3>
+    <p>
+        இந்த project மூலம் text preprocessing, feature extraction,
+        model training மற்றும் text classification ஆகிய NLP concepts-ஐ
+        அடிப்படையாகப் புரிந்துகொள்ளலாம்.
+    </p>
+</section>
+
+
+    </main>
+
+</body>
+</html>

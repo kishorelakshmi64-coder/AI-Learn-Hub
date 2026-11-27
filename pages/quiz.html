@@ -1,0 +1,974 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Learn Hub - Quiz</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #080d18;
+            color: #e5e7eb;
+            padding: 30px 15px;
+        }
+
+        .quiz-container {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .quiz-header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .quiz-header h1 {
+            color: #38f8a5;
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .quiz-header p {
+            color: #9ca3af;
+        }
+
+        .quiz-card {
+            background: #111827;
+            padding: 25px;
+            border: 1px solid #263449;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        .question-number {
+            color: #38f8a5;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .question {
+            font-size: 19px;
+            margin-bottom: 20px;
+        }
+
+        .option {
+            display: block;
+            background: #1e293b;
+            padding: 14px;
+            border: 1px solid #334155;
+            border-radius: 9px;
+            margin-bottom: 12px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .option:hover {
+            border-color: #38f8a5;
+        }
+
+        .option input {
+            margin-right: 10px;
+            accent-color: #38f8a5;
+        }
+
+        .option:has(input:checked) {
+            border-color: #38f8a5;
+            background: #12352d;
+        }
+
+        .submit-btn, .retry-btn {
+            background: #38f8a5;
+            color: #081018;
+            padding: 14px 25px;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .submit-btn:hover, .retry-btn:hover {
+            background: #20d98b;
+        }
+
+        #result {
+            display: none;
+            background: #111827;
+            border: 1px solid #38f8a5;
+            border-radius: 15px;
+            padding: 25px;
+            margin-top: 25px;
+            text-align: center;
+        }
+
+        #result h2 {
+            color: #38f8a5;
+            margin-bottom: 15px;
+        }
+
+        #result p {
+            margin: 10px 0;
+        }
+
+        .feedback {
+            margin-top: 15px;
+            text-align: left;
+            line-height: 1.7;
+        }
+
+        .correct {
+            color: #38f8a5;
+        }
+
+        .wrong {
+            color: #fb7185;
+        }
+
+        @media (max-width: 600px) {
+            .quiz-header h1 {
+                font-size: 25px;
+            }
+
+            .quiz-card {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="quiz-container">
+
+        <div class="quiz-header">
+            <h1>AI Learn Hub Quiz</h1>
+            <div class="course-selection">
+    <label for="courseSelect">Choose Your Course:</label>
+
+    <select id="courseSelect">
+        <option value="ai">AI Fundamentals</option>
+        <option value="maths">Mathematics for AI</option>
+        <option value="python">Python for AI</option>
+        <option value="ml">Machine Learning</option>
+        <option value="dl">Deep Learning</option>
+        <option value="nlp">Natural Language Processing</option>
+        <option value="cv">Computer Vision</option>
+        <option value="genai">Generative AI</option>
+        <option value="prompt">Prompt Engineering</option>
+        <option value="tools">AI Tools</option>
+    </select>
+</div>
+            <p>Test Your Artificial Intelligence Knowledge</p>
+        </div>
+
+        <div id="quiz"></div>
+
+        <button class="submit-btn" id="submitBtn" onclick="submitQuiz()">
+            Submit Quiz
+        </button>
+
+        <div id="result">
+            <h2>Quiz Completed!</h2>
+            <p id="score"></p>
+            <p id="percentage"></p>
+            <div class="feedback" id="feedback"></div>
+            <button class="retry-btn" onclick="location.reload()">
+                Retake Quiz
+            </button>
+        </div>
+
+    </div>
+
+    <script>
+
+const courseQuestions = {
+    
+ai: [
+    {
+        question: "What is Artificial Intelligence?",
+        options: ["Computer hardware", "Machines performing intelligent tasks", "Programming language", "Operating system"],
+        answer: 1,
+        explanation: "AI enables machines to perform tasks that normally require human intelligence."
+    },
+    {
+        question: "Who is known as the father of Artificial Intelligence?",
+        options: ["Charles Babbage", "Alan Turing", "John McCarthy", "Bill Gates"],
+        answer: 2,
+        explanation: "John McCarthy coined the term Artificial Intelligence in 1956."
+    },
+    {
+        question: "Which is an example of AI?",
+        options: ["Smart voice assistant", "Plain notebook", "Traditional switch", "Simple ruler"],
+        answer: 0,
+        explanation: "Voice assistants use AI to understand and respond to user commands."
+    },
+    {
+        question: "What is the main goal of AI?",
+        options: ["Increase screen size", "Simulate human intelligence", "Create keyboards", "Store files only"],
+        answer: 1,
+        explanation: "AI aims to develop systems that can perform intelligent tasks."
+    },
+    {
+        question: "Which language is widely used in AI?",
+        options: ["HTML", "CSS", "Python", "XML"],
+        answer: 2,
+        explanation: "Python provides many libraries for AI development."
+    },
+    {
+        question: "What is Machine Learning?",
+        options: ["Learning patterns from data", "Hardware manufacturing", "File compression", "Web designing"],
+        answer: 0,
+        explanation: "Machine Learning enables systems to learn patterns from data."
+    },
+    {
+        question: "What is an AI model?",
+        options: ["A monitor", "A trained computational system", "A keyboard", "A storage device"],
+        answer: 1,
+        explanation: "An AI model learns patterns and uses them to make predictions or generate outputs."
+    },
+    {
+        question: "Which field helps AI understand human language?",
+        options: ["Computer Networks", "NLP", "Operating Systems", "Database Management"],
+        answer: 1,
+        explanation: "Natural Language Processing helps computers understand human language."
+    },
+    {
+        question: "What is Computer Vision?",
+        options: ["Understanding images and videos", "Writing code only", "Managing files", "Creating passwords"],
+        answer: 0,
+        explanation: "Computer Vision enables computers to interpret visual information."
+    },
+    {
+        question: "Which is an application of AI in healthcare?",
+        options: ["Detecting diseases from medical images", "Printing paper", "Charging phones", "Typing documents"],
+        answer: 0,
+        explanation: "AI can help analyze medical images and support healthcare professionals."
+    }
+],
+maths: [
+    {
+        question: "Which branch of mathematics is important for AI?",
+        options: ["Linear Algebra", "History", "Geography", "Literature"],
+        answer: 0,
+        explanation: "Linear Algebra is widely used in Machine Learning and Deep Learning."
+    },
+    {
+        question: "What is a Matrix?",
+        options: ["A single number", "A rectangular arrangement of numbers", "A programming language", "A graph only"],
+        answer: 1,
+        explanation: "A Matrix is a rectangular arrangement of numbers in rows and columns."
+    },
+    {
+        question: "What is a Vector?",
+        options: ["A collection of ordered values", "A database", "An operating system", "A website"],
+        answer: 0,
+        explanation: "A Vector is an ordered collection of values."
+    },
+    {
+        question: "What does a derivative represent?",
+        options: ["Rate of change", "Total storage", "File size", "Number of computers"],
+        answer: 0,
+        explanation: "A derivative measures how quickly a function changes."
+    },
+    {
+        question: "What is Probability?",
+        options: ["A programming method", "A measure of how likely an event is", "A computer network", "A matrix operation"],
+        answer: 1,
+        explanation: "Probability measures the likelihood of an event occurring."
+    },
+    {
+        question: "What is the range of probability values?",
+        options: ["0 to 1", "1 to 100", "-10 to 10", "0 to 1000"],
+        answer: 0,
+        explanation: "Probability ranges from 0 (impossible) to 1 (certain)."
+    },
+    {
+        question: "What is a Mean?",
+        options: ["Largest value", "Smallest value", "Arithmetic average", "Middle value only"],
+        answer: 2,
+        explanation: "Mean is calculated by adding all values and dividing by their count."
+    },
+    {
+        question: "What does Standard Deviation measure?",
+        options: ["Data spread", "Data type", "Computer speed", "File count"],
+        answer: 0,
+        explanation: "Standard Deviation measures how spread out values are around the mean."
+    },
+    {
+        question: "What is a Dot Product?",
+        options: ["A vector multiplication operation", "A sorting algorithm", "A database query", "A text format"],
+        answer: 0,
+        explanation: "The Dot Product multiplies corresponding vector elements and adds the results."
+    },
+    {
+        question: "Why is Mathematics important in AI?",
+        options: ["Only for designing websites", "It provides the foundation for AI algorithms", "Only for typing code", "It replaces computers"],
+        answer: 1,
+        explanation: "Mathematics helps build, understand and optimize AI algorithms."
+    }
+],
+python: [
+    {
+        question: "Which programming language is widely used in AI?",
+        options: ["C", "Python", "HTML", "CSS"],
+        answer: 1,
+        explanation: "Python is widely used in AI because of its simple syntax and powerful libraries."
+    },
+    {
+        question: "Which function displays output in Python?",
+        options: ["show()", "display()", "print()", "output()"],
+        answer: 2,
+        explanation: "The print() function displays output in Python."
+    },
+    {
+        question: "Which symbol is used for comments in Python?",
+        options: ["//", "#", "/*", "<!--"],
+        answer: 1,
+        explanation: "The # symbol is used for single-line comments in Python."
+    },
+    {
+        question: "Which library is commonly used for numerical computing?",
+        options: ["NumPy", "Flask", "Django", "Tkinter"],
+        answer: 0,
+        explanation: "NumPy provides tools for numerical calculations and arrays."
+    },
+    {
+        question: "Which library is used for data analysis?",
+        options: ["Pandas", "Pygame", "Turtle", "Random"],
+        answer: 0,
+        explanation: "Pandas helps organize, process and analyze data."
+    },
+    {
+        question: "What is a Python list?",
+        options: ["A collection of items", "A single character", "A function", "An operator"],
+        answer: 0,
+        explanation: "A list stores multiple items in a single variable."
+    },
+    {
+        question: "Which keyword defines a function in Python?",
+        options: ["function", "define", "def", "fun"],
+        answer: 2,
+        explanation: "The def keyword is used to define a function."
+    },
+    {
+        question: "Which library is commonly used for Machine Learning?",
+        options: ["Scikit-learn", "Pygame", "Turtle", "BeautifulSoup"],
+        answer: 0,
+        explanation: "Scikit-learn provides tools for building Machine Learning models."
+    },
+    {
+        question: "What is a variable in Python?",
+        options: ["A storage location for a value", "A computer screen", "A browser", "An operating system"],
+        answer: 0,
+        explanation: "A variable stores a value that can be used in a program."
+    },
+    {
+        question: "Which file extension is used for Python files?",
+        options: [".html", ".css", ".py", ".js"],
+        answer: 2,
+        explanation: "Python source files commonly use the .py extension."
+    }
+],
+ml: [
+    {
+        question: "What is Machine Learning?",
+        options: ["Learning from data", "Designing hardware", "Creating websites", "Managing files"],
+        answer: 0,
+        explanation: "Machine Learning allows computers to learn patterns from data."
+    },
+    {
+        question: "Who is known for developing the Perceptron?",
+        options: ["Frank Rosenblatt", "John McCarthy", "Alan Turing", "Bill Gates"],
+        answer: 0,
+        explanation: "Frank Rosenblatt developed the Perceptron, an early artificial neural network."
+    },
+    {
+        question: "What is Supervised Learning?",
+        options: ["Learning with labeled data", "Learning without data", "Learning without labels", "Manual programming only"],
+        answer: 0,
+        explanation: "Supervised Learning trains models using labeled examples."
+    },
+    {
+        question: "What is Unsupervised Learning?",
+        options: ["Learning with labeled data", "Finding patterns in unlabeled data", "Only writing code", "Deleting data"],
+        answer: 1,
+        explanation: "Unsupervised Learning discovers patterns in data without predefined labels."
+    },
+    {
+        question: "Which algorithm is used for classification?",
+        options: ["Decision Tree", "Bubble Sort", "Binary Search", "Quick Sort"],
+        answer: 0,
+        explanation: "Decision Trees can be used to classify data into categories."
+    },
+    {
+        question: "What is a Dataset?",
+        options: ["A collection of data", "A programming language", "A computer part", "An operating system"],
+        answer: 0,
+        explanation: "A dataset is a collection of information used for analysis or model training."
+    },
+    {
+        question: "What is Training Data?",
+        options: ["Data used to teach a model", "Data used only for printing", "Deleted data", "Random software"],
+        answer: 0,
+        explanation: "Training data helps a Machine Learning model learn patterns."
+    },
+    {
+        question: "What is Overfitting?",
+        options: ["Model memorizes training data too closely", "Model has no data", "Model runs faster", "Model deletes information"],
+        answer: 0,
+        explanation: "Overfitting happens when a model performs well on training data but poorly on new data."
+    },
+    {
+        question: "What is a Prediction?",
+        options: ["An estimated output from a model", "A hardware component", "A file extension", "A coding error"],
+        answer: 0,
+        explanation: "A prediction is an output estimated by a trained model."
+    },
+    {
+        question: "Which library is commonly used for Machine Learning in Python?",
+        options: ["Scikit-learn", "Pygame", "Turtle", "Tkinter"],
+        answer: 0,
+        explanation: "Scikit-learn provides many Machine Learning algorithms and tools."
+    }
+],
+dl: [
+    {
+        question: "What is Deep Learning?",
+        options: ["A subset of Machine Learning using neural networks", "A web designing tool", "A database", "An operating system"],
+        answer: 0,
+        explanation: "Deep Learning uses multi-layered neural networks to learn complex patterns."
+    },
+    {
+        question: "What is an Artificial Neural Network?",
+        options: ["A network inspired by the human brain", "A computer cable", "A programming language", "A database table"],
+        answer: 0,
+        explanation: "Artificial Neural Networks are computing systems inspired by biological neural networks."
+    },
+    {
+        question: "What is a Neuron in Deep Learning?",
+        options: ["A basic processing unit", "A storage device", "A web page", "A keyboard"],
+        answer: 0,
+        explanation: "A neuron processes inputs and produces an output using weights and an activation function."
+    },
+    {
+        question: "What is an Activation Function?",
+        options: ["Introduces non-linearity into a neural network", "Stores files", "Connects computers", "Displays images"],
+        answer: 0,
+        explanation: "Activation functions help neural networks learn complex relationships."
+    },
+    {
+        question: "What does CNN stand for?",
+        options: ["Convolutional Neural Network", "Computer Network Node", "Central Neural Number", "Connected Numeric Network"],
+        answer: 0,
+        explanation: "CNN stands for Convolutional Neural Network and is widely used in image processing."
+    },
+    {
+        question: "What is RNN commonly used for?",
+        options: ["Sequential data", "Only image printing", "File storage", "Hardware repair"],
+        answer: 0,
+        explanation: "Recurrent Neural Networks are designed to process sequential information."
+    },
+    {
+        question: "What is Backpropagation?",
+        options: ["A method to calculate gradients and update network weights", "A file transfer method", "An image format", "A sorting algorithm"],
+        answer: 0,
+        explanation: "Backpropagation calculates gradients that help update neural network weights."
+    },
+    {
+        question: "What is an Epoch?",
+        options: ["One complete pass through the training dataset", "A type of computer", "A programming language", "A data format"],
+        answer: 0,
+        explanation: "One epoch means the model has processed the entire training dataset once."
+    },
+    {
+        question: "Which framework is used for Deep Learning?",
+        options: ["TensorFlow", "Microsoft Word", "Notepad", "PowerPoint"],
+        answer: 0,
+        explanation: "TensorFlow is a popular framework for building and training Deep Learning models."
+    },
+    {
+        question: "What is a GPU useful for in Deep Learning?",
+        options: ["Accelerating parallel computations", "Writing documents", "Browsing files", "Printing pages"],
+        answer: 0,
+        explanation: "GPUs can perform many calculations in parallel, which helps train neural networks faster."
+    }
+],
+nlp: [
+    {
+        question: "What is Natural Language Processing?",
+        options: ["Helping computers understand human language", "Creating computer hardware", "Managing databases", "Designing websites"],
+        answer: 0,
+        explanation: "NLP helps computers understand, process and generate human language."
+    },
+    {
+        question: "Which is an example of NLP?",
+        options: ["Language translation", "Charging a phone", "Printing a page", "Formatting a disk"],
+        answer: 0,
+        explanation: "Language translation is a common NLP application."
+    },
+    {
+        question: "What is Tokenization?",
+        options: ["Breaking text into smaller units", "Deleting a file", "Training a GPU", "Creating images"],
+        answer: 0,
+        explanation: "Tokenization divides text into smaller units called tokens."
+    },
+    {
+        question: "What is Sentiment Analysis?",
+        options: ["Identifying opinions or emotions in text", "Recognizing computer hardware", "Compressing files", "Sorting numbers"],
+        answer: 0,
+        explanation: "Sentiment Analysis identifies whether text expresses positive, negative or neutral opinions."
+    },
+    {
+        question: "What is a Chatbot?",
+        options: ["A program that communicates with users", "A storage device", "A computer cable", "An image editor"],
+        answer: 0,
+        explanation: "A chatbot interacts with users through text or voice."
+    },
+    {
+        question: "What is Stop Word Removal?",
+        options: ["Removing common words during text processing", "Deleting all sentences", "Removing computer programs", "Changing images"],
+        answer: 0,
+        explanation: "Stop Word Removal removes selected common words that may not add much meaning to a task."
+    },
+    {
+        question: "What does NER stand for?",
+        options: ["Named Entity Recognition", "Neural Engine Reading", "Natural Error Removal", "Network Entity Routing"],
+        answer: 0,
+        explanation: "Named Entity Recognition identifies names, places, organizations and other entities in text."
+    },
+    {
+        question: "What is Machine Translation?",
+        options: ["Automatically translating one language into another", "Building a computer", "Creating a database", "Editing videos"],
+        answer: 0,
+        explanation: "Machine Translation uses computers to translate text between languages."
+    },
+    {
+        question: "What is a Language Model?",
+        options: ["A model that learns patterns in language", "A computer monitor", "A file manager", "A hardware component"],
+        answer: 0,
+        explanation: "A Language Model learns language patterns and can predict or generate text."
+    },
+    {
+        question: "Which Python library is commonly used for NLP?",
+        options: ["NLTK", "Pygame", "Tkinter", "OpenCV"],
+        answer: 0,
+        explanation: "NLTK provides tools for processing and analyzing human language."
+    }
+],
+cv: [
+    {
+        question: "What is Computer Vision?",
+        options: ["Helping computers understand images and videos", "Creating websites", "Managing files", "Writing documents"],
+        answer: 0,
+        explanation: "Computer Vision enables computers to interpret and understand visual information."
+    },
+    {
+        question: "Which Python library is commonly used for Computer Vision?",
+        options: ["OpenCV", "Pandas", "Flask", "NLTK"],
+        answer: 0,
+        explanation: "OpenCV is widely used for image processing and Computer Vision tasks."
+    },
+    {
+        question: "What is Image Classification?",
+        options: ["Assigning a category to an image", "Deleting an image", "Changing file names", "Compressing audio"],
+        answer: 0,
+        explanation: "Image Classification identifies the category or class of an image."
+    },
+    {
+        question: "What is Object Detection?",
+        options: ["Finding and locating objects in an image", "Translating text", "Creating databases", "Editing audio"],
+        answer: 0,
+        explanation: "Object Detection identifies objects and locates them using bounding boxes."
+    },
+    {
+        question: "What is Image Segmentation?",
+        options: ["Dividing an image into meaningful regions", "Increasing internet speed", "Creating a text file", "Sorting numbers"],
+        answer: 0,
+        explanation: "Image Segmentation divides an image into regions or pixels belonging to different classes."
+    },
+    {
+        question: "What is a Pixel?",
+        options: ["The smallest basic element of a digital image", "A programming language", "A database", "A computer network"],
+        answer: 0,
+        explanation: "A pixel is the smallest basic picture element in a digital image."
+    },
+    {
+        question: "What does OCR stand for?",
+        options: ["Optical Character Recognition", "Object Color Reading", "Online Computer Routing", "Open Camera Recognition"],
+        answer: 0,
+        explanation: "OCR converts text in images or scanned documents into machine-readable text."
+    },
+    {
+        question: "What is Face Recognition?",
+        options: ["Identifying or verifying a person using facial features", "Recognizing music", "Translating languages", "Detecting network errors"],
+        answer: 0,
+        explanation: "Face Recognition analyzes facial features to identify or verify a face."
+    },
+    {
+        question: "What is a Bounding Box?",
+        options: ["A rectangle that marks an object's location", "A storage folder", "A programming function", "An audio format"],
+        answer: 0,
+        explanation: "A Bounding Box is a rectangle used to show the location of a detected object."
+    },
+    {
+        question: "Which task is an application of Computer Vision?",
+        options: ["Detecting vehicles in traffic videos", "Writing an essay", "Calculating a sum", "Sending an email"],
+        answer: 0,
+        explanation: "Computer Vision can analyze traffic videos to detect and track vehicles."
+    }
+],
+genai: [
+    {
+        question: "What is Generative AI?",
+        options: ["AI that creates new content", "AI that only stores files", "A computer hardware", "A web browser"],
+        answer: 0,
+        explanation: "Generative AI creates new content such as text, images, audio and videos."
+    },
+    {
+        question: "Which is an example of Generative AI?",
+        options: ["ChatGPT", "Calculator", "Notepad", "File Explorer"],
+        answer: 0,
+        explanation: "ChatGPT is a Generative AI tool that can generate text responses."
+    },
+    {
+        question: "What is an LLM?",
+        options: ["Large Language Model", "Linear Learning Machine", "Local Logic Method", "Large Learning Memory"],
+        answer: 0,
+        explanation: "An LLM is a Large Language Model trained to understand and generate language."
+    },
+    {
+        question: "What does GAN stand for?",
+        options: ["Generative Adversarial Network", "General AI Number", "Generated Audio Network", "Global Algorithm Node"],
+        answer: 0,
+        explanation: "GAN stands for Generative Adversarial Network, a model architecture with two competing networks."
+    },
+    {
+        question: "What is a Prompt in Generative AI?",
+        options: ["An instruction given to an AI model", "A computer screen", "A storage device", "A programming error"],
+        answer: 0,
+        explanation: "A prompt is the input or instruction used to guide an AI model."
+    },
+    {
+        question: "Which type of content can Generative AI create?",
+        options: ["Text, images and audio", "Only folders", "Only computer hardware", "Only keyboards"],
+        answer: 0,
+        explanation: "Generative AI can create different types of content, including text, images and audio."
+    },
+    {
+        question: "What is a Diffusion Model?",
+        options: ["A model that generates content by gradually removing noise", "A database system", "A web browser", "A sorting algorithm"],
+        answer: 0,
+        explanation: "Diffusion models learn to generate data by reversing a gradual noising process."
+    },
+    {
+        question: "What is Text-to-Image Generation?",
+        options: ["Creating images from text descriptions", "Converting images into folders", "Translating audio", "Writing computer code only"],
+        answer: 0,
+        explanation: "Text-to-Image systems generate images based on written prompts."
+    },
+    {
+        question: "What is a Hallucination in Generative AI?",
+        options: ["An incorrect or fabricated AI response", "A computer virus", "A hardware failure", "A file format"],
+        answer: 0,
+        explanation: "An AI hallucination is an output that sounds convincing but contains incorrect or fabricated information."
+    },
+    {
+        question: "Which is a common use of Generative AI?",
+        options: ["Creating stories and images", "Repairing physical keyboards", "Increasing RAM physically", "Charging batteries"],
+        answer: 0,
+        explanation: "Generative AI can assist with creating stories, images, music and other content."
+    }
+],
+prompt: [
+    {
+        question: "What is Prompt Engineering?",
+        options: ["Designing effective instructions for AI", "Building computer hardware", "Creating databases", "Installing operating systems"],
+        answer: 0,
+        explanation: "Prompt Engineering is the process of designing instructions to guide AI models."
+    },
+    {
+        question: "What is a Prompt?",
+        options: ["An instruction given to an AI", "A computer virus", "A storage device", "A programming language"],
+        answer: 0,
+        explanation: "A prompt is an instruction or input provided to an AI model."
+    },
+    {
+        question: "What makes a good prompt?",
+        options: ["Clarity and specificity", "Unclear instructions", "Unrelated information", "Only random words"],
+        answer: 0,
+        explanation: "Clear and specific prompts help AI produce more relevant responses."
+    },
+    {
+        question: "What is Zero-Shot Prompting?",
+        options: ["Giving a task without examples", "Giving many examples", "Training a model from scratch", "Removing a prompt"],
+        answer: 0,
+        explanation: "Zero-Shot Prompting asks an AI to perform a task without providing examples."
+    },
+    {
+        question: "What is Few-Shot Prompting?",
+        options: ["Providing a few examples in the prompt", "Providing no instructions", "Deleting training data", "Changing computer hardware"],
+        answer: 0,
+        explanation: "Few-Shot Prompting provides a small number of examples to guide the AI."
+    },
+    {
+        question: "What is Chain-of-Thought Prompting?",
+        options: ["Encouraging structured, step-by-step problem solving", "Creating a computer network", "Compressing files", "Designing images only"],
+        answer: 0,
+        explanation: "Chain-of-Thought Prompting encourages an AI to approach complex tasks through intermediate reasoning steps."
+    },
+    {
+        question: "Why should we provide context in a prompt?",
+        options: ["To help AI understand the task", "To slow down the computer", "To delete information", "To change the screen size"],
+        answer: 0,
+        explanation: "Context gives the AI relevant background information for a more suitable response."
+    },
+    {
+        question: "What is Role Prompting?",
+        options: ["Asking AI to respond from a specified role", "Installing a new application", "Creating a database", "Changing a password"],
+        answer: 0,
+        explanation: "Role Prompting assigns a role, such as teacher or programmer, to guide the response style."
+    },
+    {
+        question: "What is an Iterative Prompt?",
+        options: ["A prompt improved through repeated changes", "A prompt with no instructions", "A hardware component", "A deleted prompt"],
+        answer: 0,
+        explanation: "Iterative Prompting improves results by testing and refining prompts."
+    },
+    {
+        question: "What is the main benefit of Prompt Engineering?",
+        options: ["Getting more relevant AI responses", "Increasing physical RAM", "Repairing hardware", "Improving internet speed"],
+        answer: 0,
+        explanation: "Prompt Engineering helps users communicate tasks more effectively to AI systems."
+    }
+],
+tools: [
+    {
+        question: "What are AI Tools?",
+        options: ["Applications that use AI technology", "Computer cables", "Storage devices", "Operating systems only"],
+        answer: 0,
+        explanation: "AI Tools are applications that use Artificial Intelligence to perform different tasks."
+    },
+    {
+        question: "Which tool is used for AI conversations?",
+        options: ["ChatGPT", "Notepad", "Paint", "Calculator"],
+        answer: 0,
+        explanation: "ChatGPT is an AI tool designed for conversations and text generation."
+    },
+    {
+        question: "Which tool is commonly used for AI image generation?",
+        options: ["DALL-E", "Excel", "Notepad", "File Explorer"],
+        answer: 0,
+        explanation: "DALL-E generates images from text descriptions."
+    },
+    {
+        question: "Which AI tool helps with programming?",
+        options: ["GitHub Copilot", "Paint", "VLC Player", "Calculator"],
+        answer: 0,
+        explanation: "GitHub Copilot assists developers with code suggestions and programming tasks."
+    },
+    {
+        question: "Which tool is used for AI-powered design?",
+        options: ["Canva", "Command Prompt", "Device Manager", "Task Manager"],
+        answer: 0,
+        explanation: "Canva provides AI-powered features for graphic design and content creation."
+    },
+    {
+        question: "What is Google Gemini?",
+        options: ["An AI assistant", "A programming language", "A computer processor", "A database"],
+        answer: 0,
+        explanation: "Google Gemini is an AI assistant that can help with text, images and other tasks."
+    },
+    {
+        question: "Which tool is used for AI video generation?",
+        options: ["Runway", "Notepad", "Calculator", "Paint"],
+        answer: 0,
+        explanation: "Runway provides AI-powered video generation and editing features."
+    },
+    {
+        question: "What is Hugging Face?",
+        options: ["A platform for AI models and tools", "A computer brand", "A web browser", "An operating system"],
+        answer: 0,
+        explanation: "Hugging Face provides a platform to explore, share and use AI models and datasets."
+    },
+    {
+        question: "Which tool can help create AI-generated music?",
+        options: ["Suno", "Excel", "Notepad", "File Explorer"],
+        answer: 0,
+        explanation: "Suno is an AI tool that can generate music from text descriptions."
+    },
+    {
+        question: "What should users check when using AI-generated information?",
+        options: ["Accuracy and reliability", "Only font size", "Screen brightness", "Keyboard colour"],
+        answer: 0,
+        explanation: "AI-generated information can contain mistakes, so important facts should be verified."
+    }
+]
+
+};
+
+        let questions = [
+            {
+                question: "What is Artificial Intelligence?",
+                options: [
+                    "A type of computer hardware",
+                    "Machines performing tasks that require human-like intelligence",
+                    "A programming language",
+                    "An operating system"
+                ],
+                answer: 1,
+                explanation: "AI enables machines to perform tasks that normally require human intelligence."
+            },
+            {
+                question: "Which of these is an example of AI?",
+                options: [
+                    "Traditional calculator",
+                    "Smart voice assistant",
+                    "Plain notebook",
+                    "Simple light bulb"
+                ],
+                answer: 1,
+                explanation: "Smart voice assistants use AI to understand and respond to voice commands."
+            },
+            {
+                question: "What is Machine Learning?",
+                options: [
+                    "A method where computers learn patterns from data",
+                    "A computer manufacturing process",
+                    "A type of keyboard",
+                    "A web browser"
+                ],
+                answer: 0,
+                explanation: "Machine Learning allows computers to learn patterns from data."
+            },
+            {
+                question: "Which language is widely used in AI development?",
+                options: [
+                    "HTML",
+                    "CSS",
+                    "Python",
+                    "XML"
+                ],
+                answer: 2,
+                explanation: "Python is widely used in AI because of its libraries and simple syntax."
+            },
+            {
+                question: "What is the full form of NLP?",
+                options: [
+                    "Natural Language Processing",
+                    "Network Learning Program",
+                    "New Language Protocol",
+                    "Natural Logic Programming"
+                ],
+                answer: 0,
+                explanation: "NLP stands for Natural Language Processing."
+            }
+        ];
+
+        const quiz = document.getElementById("quiz");
+
+       
+function renderQuiz() {
+    const quiz = document.getElementById("quiz");
+    quiz.innerHTML = "";
+
+    questions.forEach((q, index) => {
+        let html = `
+            <div class="quiz-card">
+                <div class="question-number">
+                    QUESTION ${index + 1} / ${questions.length}
+                </div>
+
+                <h3 class="question">${q.question}</h3>
+        `;
+
+        q.options.forEach((option, i) => {
+            html += `
+                <label class="option">
+                    <input type="radio"
+                           name="question${index}"
+                           value="${i}">
+                    ${option}
+                </label>
+            `;
+        });
+
+        html += `</div>`;
+        quiz.innerHTML += html;
+    });
+}
+questions = courseQuestions[document.getElementById("courseSelect").value];
+
+renderQuiz();
+document.getElementById("courseSelect").addEventListener("change", function () {
+
+    const selectedCourse = this.value;
+
+    questions = courseQuestions[selectedCourse];
+
+    renderQuiz();
+
+    document.getElementById("result").style.display = "none";
+    document.getElementById("submitBtn").style.display = "block";
+
+});
+
+        function submitQuiz() {
+            let score = 0;
+            let feedbackHTML = "";
+
+            questions.forEach((q, index) => {
+                const selected = document.querySelector(
+                    `input[name="question${index}"]:checked`
+                );
+
+                if (selected && Number(selected.value) === q.answer) {
+                    score++;
+
+                    feedbackHTML += `
+                        <p class="correct">
+                            Question ${index + 1}: Correct!
+                        </p>
+                    `;
+                } else {
+                    feedbackHTML += `
+                        <p class="wrong">
+                            Question ${index + 1}: Incorrect.
+                        </p>
+                    `;
+                }
+
+                feedbackHTML += `
+                    <p>${q.explanation}</p><br>
+                `;
+            });
+
+            const percentage = (score / questions.length) * 100;
+
+            document.getElementById("score").textContent =
+                `Your Score: ${score} / ${questions.length}`;
+
+            document.getElementById("percentage").textContent =
+                `Percentage: ${percentage}%`;
+
+            document.getElementById("feedback").innerHTML = feedbackHTML;
+
+            document.getElementById("result").style.display = "block";
+            document.getElementById("submitBtn").style.display = "none";
+
+            document.getElementById("result").scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+    </script>
+
+</body>
+</html>
